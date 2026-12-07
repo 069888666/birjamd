@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 20:57:27",
+  "updated_at": "2026-12-07 21:54:49",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -40,23 +40,6 @@
       "photos_count": 0,
       "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75290202"
-    },
-    {
-      "id": 52553288,
-      "dt": "2026-12-07 19:27:18",
-      "title": "Am nevoie de un băiat Lucru este oficial Detalii în privat",
-      "text": "Am nevoie de un băiat Lucru este oficial Detalii în privat",
-      "eval": "Вакансия с официальным трудоустройством, вид работ и график уточняйте в личке. Ориентир по рынку Кишинёва: подсобник/разнорабочий — 650–1000 лей/день, мастер — от 1000–1500 лей/день.",
-      "above_market": "",
-      "viber_note": "Viber: Mihai, 19:27, Лучшие Строители КИШИНЕВА",
-      "views": 2,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "viber",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52553288"
     },
     {
       "id": 14383282,
@@ -5973,6 +5956,23 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_80492716"
+    },
+    {
+      "id": 15839204,
+      "dt": "2026-11-26 11:40:00",
+      "title": "Este nevoie urgentă de un sudor, începând de mâine. Țevi de apă, metal. Chișinău Pla…",
+      "text": "Este nevoie urgentă de un sudor, începând de mâine. Țevi de apă, metal. Chișinău Plata: 1.000–1.500 de lei pe zi Требуется сварщик срочно , с завтрашнего дня . водопроводные трубы, металл. Кишинёв Оплата от 1000- 1.500 леев в день\n\n(Viber, Ален, 11:40)\n\nОценка бота:\n• Для исполнителя: сварка металлических водопроводных труб под давление требует высокого разряда; 1000 лей/день для трубника ниже рынка, тогда как 1500 лей/день — уже рабочая рыночная ставка (1400–2000 лей/день).\n• Для заказчика: срочный поиск в Кишинёве закрывается быстро только по верхней границе вилки (1400–1500 лей/день), так как хороших сварщиков на трубу мало.\n• Вердикт: Выгодно при фиксации верхней планки 1400–1500 лей/день и обеспечении расходниками.\n• Что учесть: диаметры труб, сложность доступа (неповоротные стыки в подвале/шахте у стены), тип сварки, чей сварочный аппарат и ежедневный ли расчёт.",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15839204"
     }
   ]
 }
