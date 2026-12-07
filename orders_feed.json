@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 14:55:49",
+  "updated_at": "2026-12-07 14:57:53",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,23 +24,6 @@
   ],
   "total": 350,
   "orders": [
-    {
-      "id": 78013743,
-      "dt": "2026-12-07 14:30:18",
-      "title": "Am nevoie de un pațan la sapat",
-      "text": "Am nevoie de un pațan la sapat",
-      "eval": "Земляные работы (копка вручную). Адекватная рыночная ставка — 750–1000 лей/день или по кубатуре (~300–450 лей/м³ в зависимости от грунта), уточняйте объём и оплату заранее.",
-      "above_market": "",
-      "viber_note": "Viber: Victor, 14:30, Лучшие Строители КИШИНЕВА",
-      "views": 2,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "viber",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78013743"
-    },
     {
       "id": 35824469,
       "dt": "2026-12-07 12:45:54",
@@ -5973,6 +5956,23 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_23273397"
+    },
+    {
+      "id": 38201947,
+      "dt": "2026-11-26 11:05:00",
+      "title": "Нужен разнорабочий",
+      "text": "Нужен разнорабочий\n\n(Viber, Andon Ala, 11:05)\n\nОценка бота:\n• Для исполнителя: базовый запрос на подсобные работы; среднерыночная оплата в Кишинёве — 700–900 лей/день (100–130 лей/час).\n• Для заказчика: прямой клиент, но без района, графика и суммы придётся отвечать на однотипные вопросы в ЛС.\n• Вердикт: Нейтрально — выгодно при ставке от 800 лей/день и расчёте вечером.\n• Что учесть: сектор города, улица или помещение, разовая смена или несколько дней и ежедневная оплата.",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "",
+      "views": 14,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_38201947"
     }
   ]
 }
