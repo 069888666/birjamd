@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 15:09:22",
+  "updated_at": "2026-12-07 15:41:08",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 29995611,
+      "dt": "2026-12-07 15:39:29",
+      "title": "Caut baeti bunii lucru. Scrietmi",
+      "text": "Caut baeti bunii lucru. Scrietmi",
+      "eval": "Вид работ и оплата не указаны. Рыночная ставка: 650–1000 лей/день для разнорабочих и от 1000–1500 лей/день (или сдельно) для мастеров — уточните фронт работ и условия в личке.",
+      "above_market": "",
+      "viber_note": "Viber: Maxim, 15:39",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29995611"
+    },
     {
       "id": 72475403,
       "dt": "2026-12-07 15:07:26",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_33108406"
-    },
-    {
-      "id": 23273397,
-      "dt": "2026-11-26 11:05:06",
-      "title": "Нужен разнорабочий",
-      "text": "Нужен разнорабочий",
-      "eval": "В объявлении не указаны детали и оплата; справедливая рыночная ставка для разнорабочего в Кишинёве составляет 650–1000 лей за смену (или 80–120 лей/час) в зависимости от тяжести работ.",
-      "above_market": "",
-      "viber_note": "Viber: Andon Ala, 11:05",
-      "views": 7,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_23273397"
     }
   ]
 }
