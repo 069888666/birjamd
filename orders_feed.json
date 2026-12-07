@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 15:41:08",
+  "updated_at": "2026-12-07 15:54:14",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -32,7 +32,7 @@
       "eval": "Вид работ и оплата не указаны. Рыночная ставка: 650–1000 лей/день для разнорабочих и от 1000–1500 лей/день (или сдельно) для мастеров — уточните фронт работ и условия в личке.",
       "above_market": "",
       "viber_note": "Viber: Maxim, 15:39",
-      "views": 0,
+      "views": 1,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
