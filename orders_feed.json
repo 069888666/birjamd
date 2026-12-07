@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 12:43:39",
+  "updated_at": "2026-12-07 12:47:43",
   "version": "v8.0-birja-web-pro",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 35824469,
+      "dt": "2026-12-07 12:45:54",
+      "title": "Bună ziua! Avem nevoie de un specialist care mi-aș putea ajuta cu această problemă",
+      "text": "Bună ziua! Avem nevoie de un specialist care mi-aș putea ajuta cu această problemă",
+      "eval": "Суть проблемы в тексте не указана (вероятно, была на фото), уточняйте задачу в личке. Разовый выезд мастера на мелкий ремонт в Кишинёве стоит от 400–700 лей, полный рабочий день специалиста — от 1000–1500 лей.",
+      "above_market": "",
+      "viber_note": "Viber: Andrey Doronicev, 12:45, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35824469"
+    },
     {
       "id": 72885412,
       "dt": "2026-12-07 12:13:24",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34878165"
-    },
-    {
-      "id": 86563122,
-      "dt": "2026-11-26 08:56:43",
-      "title": "Baeți la zidărie scrieți în privat",
-      "text": "Baeți la zidărie scrieți în privat",
-      "eval": "Расценки и объёмы в объявлении не указаны: по рынку Кишинёва кладка стен стоит в среднем 600–900 лей/м³ (перегородки — 150–250 лей/м²). При подённой оплате справедливая ставка квалифицированного каменщика составляет 1000–1500 лей/день, подсобника — 650–900 лей/день.",
-      "above_market": "",
-      "viber_note": "Viber: Cristi, 08:56",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86563122"
     }
   ]
 }
