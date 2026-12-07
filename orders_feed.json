@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 11:47:17",
+  "updated_at": "2026-12-07 11:51:20",
   "version": "v8.0-birja-web-pro",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -25,6 +25,23 @@
   "total": 350,
   "orders": [
     {
+      "id": 12046024,
+      "dt": "2026-12-07 11:45:29",
+      "title": "Добрый день Срочно Нужна бригада на бонд Обшить козырек навеса [номер в кнопке Конта…",
+      "text": "Добрый день Срочно Нужна бригада на бонд Обшить козырек навеса [номер в кнопке Контакты]",
+      "eval": "Бюджет не указан. Обшивка композитом (бондом) в Кишинёве стоит в среднем 250–450 лей/м² с учётом каркаса, либо договаривайтесь сдельно от 1000–1300 лей/день на мастера за мелкий срочный объём.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *18",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12046024"
+    },
+    {
       "id": 61715738,
       "dt": "2026-12-07 11:27:41",
       "title": "Buna ziua .Un baiat la lucru de mine pe mai mult timp ajutor la mester.De la 8-15 ..…",
@@ -32,7 +49,7 @@
       "eval": "Предложение в рынке: 700 лей за короткую смену 7 часов (8:00–15:00) в Страшенском районе — это адекватные 100 лей/час при стандартной ставке подсобника 650–1000 лей за полный день.",
       "above_market": "",
       "viber_note": "Viber: Grigore, 11:27, Лучшие Строители КИШИНЕВА",
-      "views": 2,
+      "views": 5,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_27481905"
-    },
-    {
-      "id": 19903266,
-      "dt": "2026-11-26 08:49:55",
-      "title": "CĂUTĂM BĂIEȚI PENTRU CONFECȚIONAREA ȘI MONTAREA UNUI ACOPERIȘ / COPERTINE METALICE!",
-      "text": "CĂUTĂM BĂIEȚI PENTRU CONFECȚIONAREA ȘI MONTAREA UNUI ACOPERIȘ / COPERTINE METALICE!\nAvem un obiect de realizat — trebuie confecționată și montată o copertină metalică. Din cauza zilelor scurte și a volumului de lucru, nu reușim să ne încadrăm în timp, de aceea căutăm băieți care sunt disponibili și doresc să preia această lucrare.\nNe înțelegem la condiții și plată. Dacă colaborarea decurge bine, avem și alte lucrări de copertine metalice pe care le putem oferi.\nNoi ne ocupăm de confecționarea și montarea construcțiilor metalice, deci avem și alte lucrări pe viitor.\nCei interesați, sunați la: [номер в кнопке Контакты]",
-      "eval": "Бюджет не указан — предлагается взять на субподряд изготовление и монтаж металлического навеса. Справедливая рыночная расценка за такие работы в Кишинёве составляет около 400–650 лей/м² (в зависимости от сложности ферм и типа покрытия) либо 1200–1600 лей/день на квалифицированного сварщика-монтажника.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 79 *** *77",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19903266"
     }
   ]
 }
