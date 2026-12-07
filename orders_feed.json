@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 19:25:33",
+  "updated_at": "2026-12-07 19:29:38",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 52553288,
+      "dt": "2026-12-07 19:27:18",
+      "title": "Am nevoie de un băiat Lucru este oficial Detalii în privat",
+      "text": "Am nevoie de un băiat Lucru este oficial Detalii în privat",
+      "eval": "Вакансия с официальным трудоустройством, вид работ и график уточняйте в личке. Ориентир по рынку Кишинёва: подсобник/разнорабочий — 650–1000 лей/день, мастер — от 1000–1500 лей/день.",
+      "above_market": "",
+      "viber_note": "Viber: Mihai, 19:27, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52553288"
+    },
     {
       "id": 14383282,
       "dt": "2026-12-07 19:23:52",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15839204"
-    },
-    {
-      "id": 38789752,
-      "dt": "2026-11-26 11:39:56",
-      "title": "Este nevoie urgentă de un sudor, începând de mâine. Țevi de apă, metal.",
-      "text": "Este nevoie urgentă de un sudor, începând de mâine. Țevi de apă, metal.\nChișinău\nPlata: 1.000–1.500 de lei pe zi\n\nТребуется сварщик срочно , с завтрашнего дня . водопроводные трубы, металл.\nКишинёв\nОплата от 1000- 1.500 леев в день",
-      "eval": "Предложенная ставка 1000–1500 лей/день соответствует рыночным расценкам Кишинёва, однако для ответственной сварки водопроводных труб под давлением адекватная оплата начинается от 1300–1500 лей/день (при условии предоставления оборудования и расходников заказчиком).",
-      "above_market": "",
-      "viber_note": "Viber: Ален, 11:39",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_38789752"
     }
   ]
 }
