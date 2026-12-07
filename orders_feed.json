@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-07 12:13:58",
+  "updated_at": "2026-12-07 12:18:09",
   "version": "v8.0-birja-web-pro",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 72885412,
+      "dt": "2026-12-07 12:13:24",
+      "title": "Am nevoie de un Maler pe două zile. Vopsim un pod și decorativa pe pereți gata în că…",
+      "text": "Am nevoie de un Maler pe două zile. Vopsim un pod și decorativa pe pereți gata în căldări. [номер в кнопке Контакты] Obiectul e în raionul Cantemir. Din Chișinău eu vă duc și vă aduc.",
+      "eval": "Для маляра с выездом в Кантемирский район адекватная оплата — 1200–1800 лей/день (либо 70–120 лей/м² за покраску потолка и 150–300 лей/м² за декоративку). Плюс заказа — трансфер из Кишинёва и обратно.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *01",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72885412"
+    },
     {
       "id": 43552403,
       "dt": "2026-12-07 12:05:57",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86563122"
-    },
-    {
-      "id": 93078359,
-      "dt": "2026-11-26 08:56:21",
-      "title": "Caut echipa de betoniști cu experiență care știu să citească bine desenul tehnic. O…",
-      "text": "Caut echipa de betoniști cu experiență care știu să citească bine desenul tehnic. O temelie la casa 11*11 cu blocuri FS în satul BAHMUT. Se achita la volum.\n[номер в кнопке Контакты] Ion\nNu citesc mesaje\nMAI JOS AVETI PROIECTUL",
-      "eval": "Расценки в объявлении не указаны; по рынку Молдовы монолитные работы по фундаменту (опалубка, вязка арматуры, приём бетона) оцениваются в среднем в 900–1300 лей/м³, а монтаж блоков ФБС — около 150–250 лей за штуку. Учитывая удалённость объекта (село Бахмут), бригаде стоит заранее согласовать по чертежам точный объём и компенсацию транспор",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 79 *** *76",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_93078359"
     }
   ]
 }
