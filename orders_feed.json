@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 14:34:46",
+  "updated_at": "2026-12-08 14:36:22",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 58899668,
+      "dt": "2026-12-08 14:33:51",
+      "title": "Se caută echipă pentru lucrări de canalizare! Este disponibil un obiect pentru execu…",
+      "text": "Se caută echipă pentru lucrări de canalizare! Este disponibil un obiect pentru executarea lucrărilor de canalizare, cu o lungime de aproximativ 7–11 km. * Tractorul și utilajele necesare sunt asigurate. * Este nevoie doar de executarea lucrărilor și respectarea pantelor (declivităților) conform proiectului. * Condițiile de colaborare și plata se discută. Persoanele sau echipele interesate mă pot contacta în privat pentru detalii.",
+      "eval": "Крупный объём по наружной канализации с техникой заказчика. Рыночная расценка на укладку труб с соблюдением уклонов — 80–160 лей/пог. м или 1000–1500 лей/день на специалиста; уточняйте диаметр и глубину.",
+      "above_market": "",
+      "viber_note": "Viber: Iura, 14:33, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_58899668"
+    },
     {
       "id": 58360229,
       "dt": "2026-12-08 14:18:38",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72515923"
-    },
-    {
-      "id": 90329924,
-      "dt": "2026-11-26 23:06:08",
-      "title": "Este nevoe de 3 baeti lucru pe 3-4 zile",
-      "text": "Este nevoe de 3 baeti lucru pe 3-4 zile",
-      "eval": "Характер работ и бюджет не указаны: для разнорабочих или подсобников рыночная ставка в Кишинёве составляет 650–1000 лей/день на человека (около 2000–4000 лей за 3–4 дня). Если предстоят тяжёлые физические или квалифицированные работы (демонтаж, бетон, фасад), справедливо запрашивать 1000–1300 лей в день.",
-      "above_market": "",
-      "viber_note": "Viber: Scoarța Marin, 23:06, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_90329924"
     }
   ]
 }
