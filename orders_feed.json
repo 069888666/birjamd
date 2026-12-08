@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 19:07:28",
+  "updated_at": "2026-12-08 20:05:39",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 17316510,
+      "dt": "2026-12-08 20:05:06",
+      "title": "Bună seara am nevoie de un preț pentru zidărie pereți din Brinxton în jur la 33 m3",
+      "text": "Bună seara am nevoie de un preț pentru zidărie pereți din Brinxton în jur la 33 m3",
+      "eval": "Рыночная расценка на кладку блоков Brikston — около 750–1000 лей/м³. Весь объём (33 м³) выйдет примерно в 25 000–33 000 лей в зависимости от этажности и сложности стен.",
+      "above_market": "",
+      "viber_note": "Viber: Nicolae, 20:05, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17316510"
+    },
     {
       "id": 75572094,
       "dt": "2026-12-08 18:32:50",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12196580"
-    },
-    {
-      "id": 15959496,
-      "dt": "2026-11-27 08:12:15",
-      "title": "Este nevoie urgentă de un sudor, începând de mâine. Țevi de apă, metal.",
-      "text": "Este nevoie urgentă de un sudor, începând de mâine. Țevi de apă, metal.\nChișinău\nPlata: 1.000–1.500 de lei pe zi\nТребуется сварщик срочно , с завтрашнего дня . водопроводные трубы, металл.\nКишинёв\nОплата от 1000- 1.500 леев в день",
-      "eval": "Предложенная ставка 1000–1500 лей/день находится в пределах рыночной нормы Кишинёва для сварщика по металлическим водопроводным трубам. С учётом срочности и требований к герметичности швов под давлением мастеру целесообразно ориентироваться на верхнюю границу вилки (1300–1500 лей/день), уточнив, чей сварочный аппарат и расходники.",
-      "above_market": "",
-      "viber_note": "Viber: Ален, 08:12, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15959496"
     }
   ]
 }
