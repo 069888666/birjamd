@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 10:47:39",
+  "updated_at": "2026-12-08 10:49:12",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 86717404,
+      "dt": "2026-12-08 10:46:06",
+      "title": "Salutare grup, am nevoie de un băiat sa facă un demontaj în baie. Buget 800 la zi.",
+      "text": "Salutare grup, am nevoie de un băiat sa facă un demontaj în baie. Buget 800 la zi.",
+      "eval": "Предложенная ставка 800 лей/день за демонтаж в санузле соответствует рынку Кишинёва (обычно 700–1000 лей/день). Уточните заранее, чей инструмент и входит ли в эту сумму вынос мусора.",
+      "above_market": "",
+      "viber_note": "Viber: Gheorghe Vitoroi, 10:46, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86717404"
+    },
     {
       "id": 19833553,
       "dt": "2026-12-08 10:43:20",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31140816"
-    },
-    {
-      "id": 37965797,
-      "dt": "2026-11-26 20:49:40",
-      "title": "Электрик Нанимаем электрика-монтажника. Выполнять электротехнические монтажные работ…",
-      "text": "Электрик Нанимаем электрика-монтажника. Выполнять электротехнические монтажные работы, проводить осмотр и выявлять неисправности, соблюдать применимые технические правила и процедуры.",
-      "eval": "Условия оплаты в объявлении не указаны; по рынку Кишинёва квалифицированный электрик-монтажник получает в среднем 1000–1600 лей/день (или 18 000–28 000 лей/мес в штате). При сдельной работе стандартный ориентир — около 120–180 лей за монтаж одной электроточки.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 68 *** *71",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37965797"
     }
   ]
 }
