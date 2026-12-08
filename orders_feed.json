@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 12:22:42",
+  "updated_at": "2026-12-08 12:31:49",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 20559541,
+      "dt": "2026-12-08 12:30:54",
+      "title": "Bună ziua este nevoie de doi băieți harnici de făcut curat într-un depozit detalii […",
+      "text": "Bună ziua este nevoie de doi băieți harnici de făcut curat într-un depozit detalii [номер в кнопке Контакты]",
+      "eval": "Работа для двух разнорабочих по уборке склада. Адекватная рыночная ставка в Кишинёве — 700–1000 лей/день на человека (или 90–120 лей/час), уточняйте объём работ и тяжесть грузов по телефону.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *56",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_20559541"
+    },
     {
       "id": 84732886,
       "dt": "2026-12-08 12:19:53",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_96152182"
-    },
-    {
-      "id": 49940629,
-      "dt": "2026-11-26 20:50:37",
-      "title": "Штукатур Приглашаем на работу штукатуров или бригады штукатуров для механизированной…",
-      "text": "Штукатур Приглашаем на работу штукатуров или бригады штукатуров для механизированной штукатурки. С опытом работы. Большие объемы работы. Звоните, на сообщения не отвечаем.",
-      "eval": "Расценка в объявлении не указана; рыночная оплата труда за механизированную штукатурку в Кишинёве на больших объёмах обычно составляет 100–140 лей/м² (на станции работодателя) или 130–170 лей/м² со своим оборудованием. При звонке уточняйте, входят ли в тариф установка маяков, глянцевание поверхности и подача мешков на этажи.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 78 *** *80",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_49940629"
     }
   ]
 }
