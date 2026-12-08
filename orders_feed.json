@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 11:07:42",
+  "updated_at": "2026-12-08 11:14:16",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -32,7 +32,7 @@
       "eval": "Предложенная ставка 800 лей/день за демонтаж в санузле соответствует рынку Кишинёва (обычно 700–1000 лей/день). Уточните заранее, чей инструмент и входит ли в эту сумму вынос мусора.",
       "above_market": "",
       "viber_note": "Viber: Gheorghe Vitoroi, 10:46, Лучшие Строители КИШИНЕВА",
-      "views": 0,
+      "views": 1,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
