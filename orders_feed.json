@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 23:21:55",
+  "updated_at": "2026-12-08 23:28:04",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 93762187,
+      "dt": "2026-12-08 23:25:41",
+      "title": "Bună seara Pe mîne dimineața,am nevoie de cineva cu un bus. Să duc o betonieră de la…",
+      "text": "Bună seara Pe mîne dimineața,am nevoie de cineva cu un bus. Să duc o betonieră de la Ialoveni pînă la durlești.",
+      "eval": "Перевозка бетономешалки бусом из Яловен в Дурлешты (~15 км). Рыночная стоимость такого рейса по пригороду составляет около 350–500 лей, плюс доплата при участии водителя в погрузке.",
+      "above_market": "",
+      "viber_note": "Viber: Vasea, 23:25, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_93762187"
+    },
     {
       "id": 99303547,
       "dt": "2026-12-08 23:20:44",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61416267"
-    },
-    {
-      "id": 87325007,
-      "dt": "2026-11-27 09:09:42",
-      "title": "Bună am nevoe de un băeat să ajute un meșter [номер в кнопке Контакты]",
-      "text": "Bună am nevoe de un băeat să ajute un meșter [номер в кнопке Контакты]",
-      "eval": "Требуется подсобник в помощь мастеру, однако условия и бюджет в объявлении не указаны. Справедливая рыночная ставка для помощника мастера в Кишинёве составляет 650–1000 лей за рабочий день в зависимости от специфики и тяжести работ.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 60 *** *24",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87325007"
     }
   ]
 }
