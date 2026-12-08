@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 13:22:40",
+  "updated_at": "2026-12-08 13:27:47",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 17105528,
+      "dt": "2026-12-08 13:26:45",
+      "title": "Bună grup ! Am nevoe pe mîne, de 2 băeţi tineri la ridicat materiale de construcţii…",
+      "text": "Bună grup ! Am nevoe pe mîne, de 2 băeţi tineri la ridicat materiale de construcţii , se achită 700 lei persoană ( Hora Vilage buiucani)",
+      "eval": "Ставка 700 лей/чел — на нижней границе рынка Кишинёва для грузчиков (обычно 700–1000 лей/день). Оплата адекватна только при небольшом объёме или рабочем лифте в ЖК Hora Village, при подъёме вручную по этажам просите больше.",
+      "above_market": "",
+      "viber_note": "Viber: Baltenco Alexandru, 13:26, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17105528"
+    },
     {
       "id": 36286534,
       "dt": "2026-12-08 13:02:02",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29704452"
-    },
-    {
-      "id": 48335625,
-      "dt": "2026-11-26 20:51:24",
-      "title": "buna seara !",
-      "text": "buna seara !\nam nevoie de un meșter, de montat panouri decorative 2440x1220x 3.8mm",
-      "eval": "Бюджет и количество панелей не указаны. Рыночная стоимость монтажа таких крупноформатных декоративных ПВХ-панелей на клей составляет около 150–250 лей/м² (450–750 лей за лист), а при малом объёме разумно договариваться на минимальный выезд от 1000–1200 лей.",
-      "above_market": "",
-      "viber_note": "Viber: Denis, 20:51, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48335625"
     }
   ]
 }
