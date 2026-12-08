@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 11:14:16",
+  "updated_at": "2026-12-08 11:28:24",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -25,6 +25,23 @@
   "total": 350,
   "orders": [
     {
+      "id": 74464895,
+      "dt": "2026-12-08 11:27:29",
+      "title": "2 baeti centru",
+      "text": "2 baeti centru",
+      "eval": "Срочный запрос на 2 подсобников/разнорабочих в сектор Центр. Условия и бюджет не указаны: уточняйте задачу, адекватная ставка по Кишинёву — 700–1000 лей/день на человека (или 90–120 лей/час).",
+      "above_market": "",
+      "viber_note": "Viber: Victor G🤼, 11:27, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74464895"
+    },
+    {
       "id": 86717404,
       "dt": "2026-12-08 10:46:06",
       "title": "Salutare grup, am nevoie de un băiat sa facă un demontaj în baie. Buget 800 la zi.",
@@ -32,7 +49,7 @@
       "eval": "Предложенная ставка 800 лей/день за демонтаж в санузле соответствует рынку Кишинёва (обычно 700–1000 лей/день). Уточните заранее, чей инструмент и входит ли в эту сумму вынос мусора.",
       "above_market": "",
       "viber_note": "Viber: Gheorghe Vitoroi, 10:46, Лучшие Строители КИШИНЕВА",
-      "views": 1,
+      "views": 2,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19016992"
-    },
-    {
-      "id": 31140816,
-      "dt": "2026-11-26 20:50:01",
-      "title": "Стяжка,стяжка пола, şapă mecanizată. Caut echipa la steasca sau Meşter riglă,(reişic…",
-      "text": "Стяжка,стяжка пола, şapă mecanizată. Caut echipa la steasca sau Meşter riglă,(reişic), elecopter,pompă",
-      "eval": "Оплата в объявлении не указана; по рынку Кишинёва мастера на механизированной стяжке (рейщик, оператор «вертолёта», оператор насоса) зарабатывают в среднем 1300–2500 лей за смену в зависимости от залитой квадратуры, либо сдельную ставку на бригаду около 45–65 лей/м² на оборудовании работодателя. Перед выходом уточните расценку за м² и сре",
-      "above_market": "",
-      "viber_note": "",
-      "views": 2,
-      "has_phone": true,
-      "phone_preview": "+373 68 *** *47",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31140816"
     }
   ]
 }
