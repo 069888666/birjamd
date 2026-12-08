@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 20:07:13",
+  "updated_at": "2026-12-08 20:10:16",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 44964803,
+      "dt": "2026-12-08 20:08:50",
+      "title": "2 baieti pe miine dimineața buiucani 08:30 - 16:30 / 800 lei De dorit sa fie cu mași…",
+      "text": "2 baieti pe miine dimineața buiucani 08:30 - 16:30 / 800 lei De dorit sa fie cu mașina se achita aparte pentru combustibil",
+      "eval": "Предложение 800 лей за 8-часовой день (100 лей/час) плюс топливо — ровно в рынке Кишинёва для подсобников (норма 650–1000 лей/день). Обязательно уточните заранее, указана ли ставка 800 лей за каждого человека.",
+      "above_market": "",
+      "viber_note": "Viber: Александр, 20:08, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44964803"
+    },
     {
       "id": 17316510,
       "dt": "2026-12-08 20:05:06",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87788618"
-    },
-    {
-      "id": 12196580,
-      "dt": "2026-11-27 08:16:27",
-      "title": "Нужны электрики,электромонтажники.Варианты сотрудничества:",
-      "text": "Нужны электрики,электромонтажники.Варианты сотрудничества:\n1)Постоянное трудоустройство\n2)аутсорс",
-      "eval": "Условия оплаты не указаны. Рыночная ставка квалифицированного электромонтажника в Кишинёве составляет около 1000–1600 лей/день, а при сдельной работе на аутсорсе — в среднем 120–180 лей за черновую точку (штробление и сборка щита считаются отдельно).",
-      "above_market": "",
-      "viber_note": "Viber: Михаил, 08:16, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12196580"
     }
   ]
 }
