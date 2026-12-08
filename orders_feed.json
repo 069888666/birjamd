@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 15:24:19",
+  "updated_at": "2026-12-08 15:31:23",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 89956280,
+      "dt": "2026-12-08 15:29:50",
+      "title": "Se oferă spre preluare obiect de canalizare! Este disponibil un obiect pentru execut…",
+      "text": "Se oferă spre preluare obiect de canalizare! Este disponibil un obiect pentru executarea lucrărilor de canalizare, cu un volum de aproximativ 7 000 metri liniari. * Tractorul și utilajele necesare sunt asigurate. * Este nevoie de o echipă care să execute lucrările și să respecte pantele conform proiectului. * Obiectul se transmite contra plată, iar condițiile de colaborare și achitare se discută în privat. Echipele interesate sunt rugate să mă contacteze în privat pentru detalii.",
+      "eval": "Крупный подряд на наружную канализацию (7000 м.п.) с техникой: рыночная ставка за укладку труб по уклону — 120–250 лей/м.п. или 1000–1500 лей/день специалисту. Объект передаётся за откат, фиксируйте условия договором.",
+      "above_market": "",
+      "viber_note": "Viber: Iura, 15:29",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89956280"
+    },
     {
       "id": 58899668,
       "dt": "2026-12-08 14:33:51",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52226395"
-    },
-    {
-      "id": 72515923,
-      "dt": "2026-11-27 06:45:31",
-      "title": "Нужен электросварщик на сегодня ,оплата 1500 лей",
-      "text": "Нужен электросварщик на сегодня ,оплата 1500 лей",
-      "eval": "Ставка 1500 лей за день для срочного вызова электросварщика — выгодное предложение, превышающее среднюю рыночную оплату по Кишинёву (обычно 1000–1200 лей/смена). Перед выездом уточните объём работ и предоставляются ли сварочный аппарат и расходники на объекте.",
-      "above_market": "🔥 ВЫШЕ РЫНКА (+300 лей)",
-      "viber_note": "Viber: Iacov, 06:45, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72515923"
     }
   ]
 }
