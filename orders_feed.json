@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 17:45:42",
+  "updated_at": "2026-12-08 18:34:04",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 75572094,
+      "dt": "2026-12-08 18:32:50",
+      "title": "Salutare Am nevoie de 2 băieți care cunosc în construcție,cu butoanele. De la 18+ To…",
+      "text": "Salutare Am nevoie de 2 băieți care cunosc în construcție,cu butoanele. De la 18+ Toate detaliile în privat vă rog..",
+      "eval": "Бюджет не указан. Для рабочих с опытом в стройке и бетонных работах рыночная ставка составляет 800–1200 лей/день (подсобникам — 650–1000 лей/день). Уточняйте точный объём и условия оплаты в личке.",
+      "above_market": "",
+      "viber_note": "Viber: 4DDDD, 18:32",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75572094"
+    },
     {
       "id": 66408041,
       "dt": "2026-12-08 17:04:25",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15959496"
-    },
-    {
-      "id": 24683118,
-      "dt": "2026-11-27 08:10:30",
-      "title": "Нужны 2 человека для маленькой пристройки из дерево.",
-      "text": "Нужны 2 человека для маленькой пристройки из дерево.",
-      "eval": "Бюджет не указан; за сборку деревянной пристройки адекватная рыночная ставка составляет 1000–1500 лей/день на каждого мастера с опытом плотницких работ, либо сдельная оплата за весь объём после уточнения размеров и конструктива.",
-      "above_market": "",
-      "viber_note": "Viber: Andon Ala, 08:10, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_24683118"
     }
   ]
 }
