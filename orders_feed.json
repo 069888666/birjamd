@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 10:13:39",
+  "updated_at": "2026-12-08 10:15:13",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 32621969,
+      "dt": "2026-12-08 10:12:09",
+      "title": "Angajăm inginer instalații termo-sanitare, cu experiență în acest domeniu, să cunoas…",
+      "text": "Angajăm inginer instalații termo-sanitare, cu experiență în acest domeniu, să cunoască pompele de căldură, cazanele pe lemne și restul lucrărilor ce e legat de această meserie. Persoana va conduce o echipă, de aceia trebuie să fie un specialist bun care să poată lua decizii importante. Salariu va incepe de la 30 000 mii lunar, și va crește în dependență de experiența persoanei, pentru detalii apelați [номер в кнопке Контакты] (Chișinău)",
+      "eval": "Рыночная ставка инженера-прораба по отоплению в Кишинёве — около 22 000–26 000 лей/мес (1000–1200 лей/день). Предложенный оклад от 30 000 лей/мес за руководство бригадой — выгодные условия выше рынка.",
+      "above_market": "🔥 ВЫШЕ РЫНКА (+5000 лей/мес к рынку)",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 78 *** *55",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_32621969"
+    },
     {
       "id": 12092950,
       "dt": "2026-12-08 10:10:31",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95698680"
-    },
-    {
-      "id": 74280435,
-      "dt": "2026-11-26 19:53:43",
-      "title": "Bună grup ! Am nevoe pe mîne de doi băeţi energişi la demolare în centru, 800 lei zi…",
-      "text": "Bună grup ! Am nevoe pe mîne de doi băeţi energişi la demolare în centru, 800 lei ziua.Pe viitor avem de lucru. [номер в кнопке Контакты]",
-      "eval": "Предложенная ставка 800 лей/день находится ровно в середине рыночной вилки Кишинёва для разнорабочих и подсобников (650–1000 лей/день). Оплата адекватная, но перед выездом рекомендуем уточнить тяжесть демонтажа и нужно ли вручную спускать мешки с мусором по этажам.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 68 *** *40",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74280435"
     }
   ]
 }
