@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 08:24:26",
+  "updated_at": "2026-12-08 08:36:08",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 37141823,
+      "dt": "2026-12-08 08:34:00",
+      "title": "Bună ziua am nevoe de un meșter pe azi [номер в кнопке Контакты]",
+      "text": "Bună ziua am nevoe de un meșter pe azi [номер в кнопке Контакты]",
+      "eval": "Срочный поиск мастера на сегодня без описания задачи. Уточняйте объём работ по телефону: по рынку Кишинёва ставка мастера составляет 1000–1500 лей/день, за разовый срочный выезд — от 500–800 лей.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 68 *** *17",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37141823"
+    },
     {
       "id": 76595623,
       "dt": "2026-12-08 08:22:00",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_59281047"
-    },
-    {
-      "id": 92702201,
-      "dt": "2026-11-26 12:03:54",
-      "title": "Salutare grup.Am nevoie de 6persoane la fatada ventilata.Detalii in privat",
-      "text": "Salutare grup.Am nevoie de 6persoane la fatada ventilata.Detalii in privat",
-      "eval": "Оплата в объявлении не указана; справедливая рыночная ставка на монтаж вентилируемого фасада в Кишинёве составляет 900–1300 лей/день на мастера либо 250–380 лей/м² в зависимости от сложности подсистемы и облицовки. В личных сообщениях обязательно уточните объём, этажность и входит ли в стоимость сборка лесов.",
-      "above_market": "",
-      "viber_note": "Viber: Иван, 12:03",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_92702201"
     }
   ]
 }
