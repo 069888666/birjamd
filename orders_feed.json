@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 08:22:53",
+  "updated_at": "2026-12-08 08:24:26",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 76595623,
+      "dt": "2026-12-08 08:22:00",
+      "title": "Buna ziua am nevoie de pus pavaj in Comrat cine ma poate ajuta ?",
+      "text": "Buna ziua am nevoie de pus pavaj in Comrat cine ma poate ajuta ?",
+      "eval": "Заказ на укладку брусчатки в Комрате, бюджет не указан. Рыночная расценка — 160–280 лей/м² (до 380 лей/м² с подготовкой основания), бордюры — 80–120 лей/п.м.; уточните объём и компенсацию выезда в регион.",
+      "above_market": "",
+      "viber_note": "Viber: Тулбу Андрей, 08:22, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76595623"
+    },
     {
       "id": 36674666,
       "dt": "2026-12-07 22:37:25",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_92702201"
-    },
-    {
-      "id": 80492716,
-      "dt": "2026-11-26 12:03:00",
-      "title": "Salutare grup.Am nevoie de 6persoane la fatada ventilata.Detalii in privat [номер в…",
-      "text": "Salutare grup.Am nevoie de 6persoane la fatada ventilata.Detalii in privat [номер в кнопке Контакты]\n\nОценка бота:\n• Для исполнителя: зимний объём по вентфасаду на бригаду из 6 человек (рынок Кишинёва — ~220–350 лей/м² или 1200–1700 лей/день мастеру), хорошая загрузка в холодный сезон.\n• Для заказчика: найти слаженное звено из 6 фасадчиков проще с прямым номером, но отсутствие цены за м² замедляет первичный отбор.\n• Вердикт: Потенциально выгодно для готовой бригады при фиксации рыночной расценки за м² и регулярных авансах.\n• Что учесть: тип облицовки и подсистемы, высотность, наличие лесов/люлек и работу напрямую с генподрядчиком или через посредника.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 60 *** *96",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_80492716"
     }
   ]
 }
