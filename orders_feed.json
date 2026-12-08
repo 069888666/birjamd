@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 10:40:24",
+  "updated_at": "2026-12-08 10:46:01",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 19833553,
+      "dt": "2026-12-08 10:43:20",
+      "title": "Здравствуйте,нужно шлифануть бетон ! Есть желающие?",
+      "text": "Здравствуйте,нужно шлифануть бетон ! Есть желающие?",
+      "eval": "Объём и бюджет не указаны. Рыночная расценка на шлифовку бетона в Кишинёве — около 80–180 лей/м² (или 1000–1500 лей за выезд на мелкий объём). Уточните площадь и чей инструмент с пылесосом.",
+      "above_market": "",
+      "viber_note": "Viber: Стас, 10:43, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19833553"
+    },
     {
       "id": 43985195,
       "dt": "2026-12-08 10:14:32",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37965797"
-    },
-    {
-      "id": 97256347,
-      "dt": "2026-11-26 20:24:55",
-      "title": "buna seara !",
-      "text": "buna seara !\nam nevoie de un meșter, de montat panouri din lemn 2440x1220x 3.8mm",
-      "eval": "Бюджет и общий объём работ не указаны. Справедливая рыночная цена за монтаж таких листовых панелей (площадь листа ~3 м²) в Кишинёве составляет 120–200 лей/м² (около 350–600 лей за лист) в зависимости от основания и подрезок, либо от 1000–1300 лей за минимальный выезд при малом объёме.",
-      "above_market": "",
-      "viber_note": "Viber: Denis, 20:24",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_97256347"
     }
   ]
 }
