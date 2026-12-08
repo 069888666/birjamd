@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 20:57:50",
+  "updated_at": "2026-12-08 22:08:45",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 34674590,
+      "dt": "2026-12-08 22:07:16",
+      "title": "Noroc am nevoie de 1 băiat pe mine Buicani",
+      "text": "Noroc am nevoie de 1 băiat pe mine Buicani",
+      "eval": "Требуется разнорабочий/подсобник на завтра в секторе Буюканы. Оплата не указана, адекватная рыночная ставка по Кишинёву составляет 700–1000 лей/день в зависимости от тяжести задач.",
+      "above_market": "",
+      "viber_note": "Viber: Nicolae, 22:07, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34674590"
+    },
     {
       "id": 44964803,
       "dt": "2026-12-08 20:08:50",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87325007"
-    },
-    {
-      "id": 87788618,
-      "dt": "2026-11-27 08:46:39",
-      "title": "La memorial, la pticică 1 băiat, acum 800 lei [номер в кнопке Контакты]",
-      "text": "La memorial, la pticică 1 băiat, acum 800 lei [номер в кнопке Контакты]",
-      "eval": "Предложенная ставка 800 лей для разнорабочего или подсобника в районе «Птички» / Мемориала полностью соответствует среднерыночной дневной оплате по Кишинёву (650–1000 лей/день). Перед выездом уточните характер работ и длительность смены.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 68 *** *40",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87788618"
     }
   ]
 }
