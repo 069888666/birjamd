@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-08 10:15:13",
+  "updated_at": "2026-12-08 10:16:51",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 43985195,
+      "dt": "2026-12-08 10:14:32",
+      "title": "Trebuie un băiat la lucru ajutor de meșter 600 lei ziua",
+      "text": "Trebuie un băiat la lucru ajutor de meșter 600 lei ziua",
+      "eval": "Ставка 600 лей/день немного ниже рынка для подсобника (обычно платят 650–1000 лей/день). Подойдёт, если день неполный, нагрузка умеренная или есть возможность обучаться у мастера.",
+      "above_market": "",
+      "viber_note": "Viber: Andrei, 10:14",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_43985195"
+    },
     {
       "id": 32621969,
       "dt": "2026-12-08 10:12:09",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_97256347"
-    },
-    {
-      "id": 95698680,
-      "dt": "2026-11-26 20:08:53",
-      "title": "Norok patani pe mâine la ora 8:00 pe loc meșterul Manole 7",
-      "text": "Norok patani pe mâine la ora 8:00 pe loc meșterul Manole 7\n———————————————\nSe achită pentru sac 3 lei.\nLucru constă în în plus saci cu grăunțe am nevoie de 5 patani\n———————————————\nNr: [номер в кнопке Контакты]",
-      "eval": "Сдельная ставка 3 лея за наполнение и погрузку мешка зерна — ниже рынка: чтобы выйти на стандартную дневную оплату грузчика (700–1000 лей/день), каждому придётся вручную набрать и перетаскать около 250–330 мешков. При ручной фасовке мешков по 30–50 кг справедливая расценка составляет 4–6 лей/мешок, поэтому заранее уточняйте вес мешков и с",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 60 *** *40",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95698680"
     }
   ]
 }
