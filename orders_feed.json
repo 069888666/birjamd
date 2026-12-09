@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 16:51:39",
+  "updated_at": "2026-12-09 16:53:16",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 29974920,
+      "dt": "2026-12-09 16:51:10",
+      "title": "Am nevoie de acoperit podeaua calda cu сухая стяшка 75 m la dumbrava .astept oferte…",
+      "text": "Am nevoie de acoperit podeaua calda cu сухая стяшка 75 m la dumbrava .astept oferte in privat",
+      "eval": "Полусухая стяжка (75 м² в Думбраве): только работа стоит ~90–130 лей/м² (около 6800–9700 лей за объём), под ключ с материалом — ~230–300 лей/м². Уточните толщину слоя и кто закупает материалы.",
+      "above_market": "",
+      "viber_note": "Viber: Dima, 16:51, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29974920"
+    },
     {
       "id": 51803237,
       "dt": "2026-12-09 16:29:33",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29471836"
-    },
-    {
-      "id": 14620875,
-      "dt": "2026-11-27 19:46:43",
-      "title": "Pe mine am nevoie de 3 pățani la Cimișlia care cunosc tencuială achit 700-800 pe zi…",
-      "text": "Pe mine am nevoie de 3 pățani la Cimișlia care cunosc tencuială achit 700-800 pe zi nu-i metraj mărunțișuri la coloane și arcos [номер в кнопке Контакты] achitarea seară",
-      "eval": "Предложенная оплата 700–800 лей/день за штукатурку колонн и откосов в Чимишлии заметно ниже рынка и соответствует ставке обычного подсобника. Для мастеров со знанием штукатурных работ на сложных элементах (колонны, откосы) адекватная ставка составляет 1000–1400 лей/день плюс расходы на дорогу.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 76 *** *22",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_14620875"
     }
   ]
 }
