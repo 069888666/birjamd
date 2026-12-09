@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 20:58:22",
+  "updated_at": "2026-12-09 21:08:58",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 17501350,
+      "dt": "2026-12-09 21:07:12",
+      "title": "Bună caut un băiat care cunoaște lucru cu căldura sunt mai multe obiecte pentru deta…",
+      "text": "Bună caut un băiat care cunoaște lucru cu căldura sunt mai multe obiecte pentru detalii scrieți in privat",
+      "eval": "Оплата не указана. По рынку Кишинёва монтаж отопления оценивается в 1000–1500 лей/день для мастера либо сдельно: 450–700 лей за точку и 120–180 лей/м² за тёплый пол.",
+      "above_market": "",
+      "viber_note": "Viber: Beregoi Mihail, 21:07, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17501350"
+    },
     {
       "id": 87061213,
       "dt": "2026-12-09 19:49:59",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_99318610"
-    },
-    {
-      "id": 51740293,
-      "dt": "2026-11-28 04:28:00",
-      "title": "Avem nevoie de electro sudori Salariul de la 20000",
-      "text": "Avem nevoie de electro sudori Salariul de la 20000\n\n(Viber, Igor, 04:28)\n\nОценка: постоянная вакансия электросварщика — бюджетный среднерыночный оклад штатного сварщика в Кишинёве при графике 5/2 составляет 18 000–22 000 лей/мес (~900–1000 лей/смена); работодатель предлагает от 20 000 лей.\nЧто хорошо для соискателя: стабильная круглогодичная зарплата от 20 000 лей в зимний сезон без простоев и поиска разовых заказов.\nЧто хорошо для заказчика: штатная ставка обходится предприятию выгоднее разовых вызовов сварщиков по 1500 лей/день и закрывает кадровый вопрос надолго.\nВердикт: надёжный рыночный вариант на зиму — уточните в ЛС график смен, отапливаемый ли цех и официальное трудоустройство.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_51740293"
     }
   ]
 }
