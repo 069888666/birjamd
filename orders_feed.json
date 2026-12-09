@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 21:48:38",
+  "updated_at": "2026-12-09 21:50:14",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 33692393,
+      "dt": "2026-12-09 21:48:35",
+      "title": "Salutare , am nevoie de ajutor , achit 700 lei de la 08:30-16:30 , facem masa , din…",
+      "text": "Salutare , am nevoie de ajutor , achit 700 lei de la 08:30-16:30 , facem masa , din partea mea o plăcintă și o cafea , lucru reprezintă să curățim niște tui , și să facem curat , lucru afară !",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "Viber: Cristian, 21:48",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_33692393"
+    },
     {
       "id": 55266555,
       "dt": "2026-12-09 21:25:49",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86392014"
-    },
-    {
-      "id": 47916892,
-      "dt": "2026-11-28 08:00:36",
-      "title": "Buna am nevoie de un baet harnic pina",
-      "text": "Buna am nevoie de un baet harnic pina",
-      "eval": "Объявление неполное, характер работ и оплата не указаны. Стандартная рыночная ставка для подсобника или разнорабочего в Кишинёве составляет 650–1000 лей за полный день (или 80–120 лей/час, но не менее 300–400 лей за короткий выезд).",
-      "above_market": "",
-      "viber_note": "Viber: Sirbuandri, 08:00, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_47916892"
     }
   ]
 }
