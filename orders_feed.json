@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 12:54:12",
+  "updated_at": "2026-12-09 13:11:16",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 70321701,
+      "dt": "2026-12-09 13:08:53",
+      "title": "Salutare, trebuie 2 băieți de ridicat 30 saci 30 kg și 20 de 25 kg la etajul 6. Achi…",
+      "text": "Salutare, trebuie 2 băieți de ridicat 30 saci 30 kg și 20 de 25 kg la etajul 6. Achitare cîte 500 lei de băiat, lucru va fi pe o oră două maxim. Scriți mesaj în privat",
+      "eval": "Подъём 50 мешков (1,4 т) на 6 этаж: предложенные 500 лей/чел за 1–2 часа — выгодная оплата при наличии лифта и в пределах рынка при подъёме вручную (норма грузчика 80–120 лей/час или 650–1000 лей/день).",
+      "above_market": "",
+      "viber_note": "Viber: Mihai Martin, 13:08",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_70321701"
+    },
     {
       "id": 71577291,
       "dt": "2026-12-09 12:45:55",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_82940163"
-    },
-    {
-      "id": 56320226,
-      "dt": "2026-11-27 13:54:25",
-      "title": "Добрый день нужен высотник для утипления фасада",
-      "text": "Добрый день нужен высотник для утипления фасада",
-      "eval": "Объём и бюджет в объявлении не указаны. Рыночная расценка на утепление фасада в Кишинёве составляет 250–380 лей/м², однако для высотных работ методом промышленного альпинизма ставка обычно выше — около 350–550 лей/м² (или от 1200–1800 лей/день) в зависимости от сложности и этажности.",
-      "above_market": "",
-      "viber_note": "Viber: Serghei, 13:54, Лучшие Строители КИШИНЕВА",
-      "views": 3,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56320226"
     }
   ]
 }
