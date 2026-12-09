@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 13:57:23",
+  "updated_at": "2026-12-09 13:58:57",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 61194157,
+      "dt": "2026-12-09 13:56:09",
+      "title": "Sunt aici companii sau brigada care face curat (cleanig in apartamente ) Apartamentu…",
+      "text": "Sunt aici companii sau brigada care face curat (cleanig in apartamente ) Apartamentului e amenajat cu mobila trebuie de făcut curat general",
+      "eval": "Генеральная уборка меблированной квартиры в Кишинёве оценивается в среднем по 35–60 лей/м² (обычно 1500–3000 лей за объект в зависимости от площади и сложности). Бюджет не указан, уточняйте квадратуру.",
+      "above_market": "",
+      "viber_note": "Viber: Alexandru, 13:56, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61194157"
+    },
     {
       "id": 27586782,
       "dt": "2026-12-09 13:55:11",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_47392058"
-    },
-    {
-      "id": 24424816,
-      "dt": "2026-11-27 16:21:56",
-      "title": "На 9 вечера могут твои ребята поднять декоративные панели в Молл",
-      "text": "На 9 вечера могут твои ребята поднять декоративные панели в Молл\nРабота на час\nОплата 800 лей",
-      "eval": "Очень выгодная вечерняя подработка: 800 лей за 1 час подъёма панелей (даже на двоих это по 400 лей за час работы при стандартном минимальном вызове 150–200 лей/чел). Ставка примерно вдвое выше рыночной за счёт вечернего графика работы торгового центра.",
-      "above_market": "🔥 ВЫШЕ РЫНКА (+400 лей)",
-      "viber_note": "Viber: MG, 16:21, Лучшие Строители КИШИНЕВА",
-      "views": 4,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_24424816"
     }
   ]
 }
