@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 11:54:05",
+  "updated_at": "2026-12-09 12:05:14",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 32112456,
+      "dt": "2026-12-09 12:02:45",
+      "title": "1 baiat la bardar pe o ora maxim 2 de lucru 300-350 lei",
+      "text": "1 baiat la bardar pe o ora maxim 2 de lucru 300-350 lei",
+      "eval": "Для разовой подработки на 1–2 часа в Бардаре предложение 300–350 лей вполне адекватное (стандартная ставка 80–120 лей/час, но минимальный выезд стоит от 250–300 лей). Выгодно для тех, кто живёт поблизости.",
+      "above_market": "",
+      "viber_note": "Viber: Eduard, 12:02",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_32112456"
+    },
     {
       "id": 55807624,
       "dt": "2026-12-09 11:21:32",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87831945"
-    },
-    {
-      "id": 31849206,
-      "dt": "2026-11-27 11:56:00",
-      "title": "Caut băieți responsabili pentru tencuială mecanizată, pe termen lung și metraj mare.…",
-      "text": "Caut băieți responsabili pentru tencuială mecanizată, pe termen lung și metraj mare. Cine este interesat, sunați [номер в кнопке Контакты]\n\n(Viber, Neceaev Daniel, 11:56)\n\nОценка: механизированная штукатурка на большом объёме — бюджетная среднерыночная сдельная оплата звена на станции работодателя составляет 70–95 лей/м² за работу (около 1200–1600 лей/день опытному мастеру на объёме).\nЧто хорошо для соискателя: большой метраж и долгосрочная зимняя работа внутри помещений с высокой дневной выработкой на станции.\nЧто хорошо для заказчика: набор постоянного звена снижает простои оборудования и стабилизирует качество на потоке.\nВердикт: сильное предложение для штукатуров с опытом на механизации — по телефону уточните тариф за м², состав звена и периодичность закрытия объёмов.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 61 *** *64",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31849206"
     }
   ]
 }
