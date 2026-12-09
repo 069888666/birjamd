@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 08:14:21",
+  "updated_at": "2026-12-09 08:22:55",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 68059394,
+      "dt": "2026-12-09 08:21:45",
+      "title": "Bună ziua am nevoe de un meșter pe mai multe zile lucru cu betonul [номер в кнопке К…",
+      "text": "Bună ziua am nevoe de un meșter pe mai multe zile lucru cu betonul [номер в кнопке Контакты]",
+      "eval": "Оплата не указана. Для мастера по бетонным работам рыночная ставка — 1000–1500 лей/день (или 700–1200 лей/м³ сдельно). Уточните объём, способ замеса/подачи бетона и входит ли монтаж опалубки.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 68 *** *17",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68059394"
+    },
     {
       "id": 95401999,
       "dt": "2026-12-09 08:12:35",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_10790820"
-    },
-    {
-      "id": 32264704,
-      "dt": "2026-11-27 09:59:53",
-      "title": "Машинист экскаватора Мы ищем опытного специалиста на долгосрочную позицию (обустройс…",
-      "text": "Машинист экскаватора Мы ищем опытного специалиста на долгосрочную позицию (обустройство территории, тротуар, водоснабжение, канализация, газопроводы, оптоволоконные линии связи и т. д.).",
-      "eval": "Ставка в вакансии не указана. По рынку Кишинёва и Молдовы опытный машинист экскаватора на инженерных сетях и благоустройстве получает в среднем 1000–1500 лей за смену (или от 20 000 до 30 000 лей в месяц при постоянной загрузке).",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 78 *** *27",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_32264704"
     }
   ]
 }
