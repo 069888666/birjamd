@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 14:25:24",
+  "updated_at": "2026-12-09 14:26:57",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -25,6 +25,23 @@
   "total": 350,
   "orders": [
     {
+      "id": 17647115,
+      "dt": "2026-12-09 14:24:55",
+      "title": "Caut băieți profesioniști care cunosc sa fac scari din beton mozaic",
+      "text": "Caut băieți profesioniști care cunosc sa fac scari din beton mozaic",
+      "eval": "Специализированный заказ на лестницы из мозаичного бетона. Рыночная расценка по Кишинёву — от 1000 до 1800 лей за ступень (заливка и шлифовка мозаики) в зависимости от геометрии и объёма.",
+      "above_market": "",
+      "viber_note": "Viber: Dima, 14:24, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17647115"
+    },
+    {
       "id": 78224297,
       "dt": "2026-12-09 14:01:59",
       "title": "5 băieți uzinelor 100/1 la ora 17:00 130 ora",
@@ -32,7 +49,7 @@
       "eval": "Ставка 130 лей/час немного выше обычного рынка для грузчиков и подсобников (80–120 лей/час). Хороший тариф для вечернего выезда, но заранее уточните характер работы и минимальное количество оплачиваемых часов.",
       "above_market": "",
       "viber_note": "Viber: VS, 14:01",
-      "views": 4,
+      "views": 5,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61830492"
-    },
-    {
-      "id": 57905534,
-      "dt": "2026-11-27 18:18:00",
-      "title": "Добрый вечер ! На завтра нужен электросварщик ,оплата 1500 лей",
-      "text": "Добрый вечер ! На завтра нужен электросварщик ,оплата 1500 лей",
-      "eval": "Ставка 1500 лей за день для электросварщика — выгодное предложение за срочный выход, так как средняя дневная оплата сварщика по Кишинёву составляет около 1100–1250 лей. Перед выездом стоит уточнить объём работ и нужно ли брать свой сварочный аппарат с расходниками.",
-      "above_market": "🔥 ВЫШЕ РЫНКА (+250–350 лей)",
-      "viber_note": "Viber: Iacov, 18:18, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_57905534"
     }
   ]
 }
