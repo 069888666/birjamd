@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 11:16:22",
+  "updated_at": "2026-12-09 11:22:57",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 55807624,
+      "dt": "2026-12-09 11:21:32",
+      "title": "trebuie un baiat tinar la lucru 1000 lei pe zi va rog scrieti virsta si numarul vost…",
+      "text": "trebuie un baiat tinar la lucru 1000 lei pe zi va rog scrieti virsta si numarul vostru telefon",
+      "eval": "Предложенная ставка 1000 лей/день — отличная оплата по верхней границе рынка для разнорабочего или подсобника (обычно 650–1000 лей/день). Перед выездом уточните характер работ, локацию и длительность смены.",
+      "above_market": "",
+      "viber_note": "Viber: ZZ, 11:21",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55807624"
+    },
     {
       "id": 87900104,
       "dt": "2026-12-09 10:01:30",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31849206"
-    },
-    {
-      "id": 98915174,
-      "dt": "2026-11-27 11:30:50",
-      "title": "Noroc băieți cine se ocupă cu suhaia steasca?",
-      "text": "Noroc băieți cine se ocupă cu suhaia steasca?",
-      "eval": "Запрос на устройство полусухой стяжки пола без указания объёма и бюджета. По рынку Кишинёва стоимость полусухой стяжки составляет в среднем 90–140 лей/м² только за работу (или 220–300 лей/м² под ключ с материалами в зависимости от толщины слоя и этажа).",
-      "above_market": "",
-      "viber_note": "Viber: Nicolae, 11:30, Лучшие Строители КИШИНЕВА",
-      "views": 2,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_98915174"
     }
   ]
 }
