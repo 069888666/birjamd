@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 15:19:59",
+  "updated_at": "2026-12-09 15:35:08",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,23 +24,6 @@
   ],
   "total": 350,
   "orders": [
-    {
-      "id": 52589748,
-      "dt": "2026-12-09 15:18:22",
-      "title": "Avem nevoie de un băiat acum la Buicani vechi , de adus în ogradă niște Fortan , for…",
-      "text": "Avem nevoie de un băiat acum la Buicani vechi , de adus în ogradă niște Fortan , fortanul este în stradă . Lucru pe vreo 3-4 ore maxim . 500 lei oferim",
-      "eval": "Переноска фортана (3–4 часа, срочный выезд): предложенные 500 лей (~125–165 лей/час) — хорошая рыночная оплата за полдня тяжёлой работы при стандартной ставке грузчика 650–1000 лей за полный день.",
-      "above_market": "",
-      "viber_note": "Viber: Elena Lupascu, 15:18",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "viber",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52589748"
-    },
     {
       "id": 17647115,
       "dt": "2026-12-09 14:24:55",
@@ -5973,6 +5956,23 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_28735886"
+    },
+    {
+      "id": 61830492,
+      "dt": "2026-11-27 18:18:00",
+      "title": "Добрый вечер ! На завтра нужен электросварщик ,оплата 1500 лей",
+      "text": "Добрый вечер ! На завтра нужен электросварщик ,оплата 1500 лей\n\n(Viber, Iacov, 18:18)\n\nОценка: разовая смена квалифицированного электросварщика — бюджетный среднерыночный ориентир составляет 1200–1400 лей/день; заказчик сразу предлагает 1500 лей.\nЧто хорошо для соискателя: честная ставка 1500 лей по верхней границе рынка озвучена сразу без торга вслепую.\nЧто хорошо для заказчика: привлекательная дневная оплата позволяет быстро закрыть срочную сварку опытным специалистом за один выход.\nВердикт: крепкое выгодное предложение — в личке уточните район, характер конструкций и чей сварочный инвертор с расходниками.",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61830492"
     }
   ]
 }
