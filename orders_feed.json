@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 09:11:50",
+  "updated_at": "2026-12-09 09:30:55",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -25,21 +25,21 @@
   "total": 350,
   "orders": [
     {
-      "id": 28098944,
-      "dt": "2026-12-09 09:10:48",
-      "title": "Buna trebue un ajutor la mester lucru usor ne bei lejacevo 700 ziua trebu de amu str…",
-      "text": "Buna trebue un ajutor la mester lucru usor ne bei lejacevo 700 ziua trebu de amu strada izmail sunat [номер в кнопке Контакты]",
-      "eval": "Ставка 700 лей/день для подсобника находится у нижней границы рынка Кишинёва (650–1000 лей/день). Для лёгкой работы или неполного дня при срочном выходе условия вполне приемлемые.",
+      "id": 76725628,
+      "dt": "2026-12-09 09:28:15",
+      "title": "Buna ziua, am nevoie de doi tencuitori, lată la zi, seara banii 1000l",
+      "text": "Buna ziua, am nevoie de doi tencuitori, lată la zi, seara banii 1000l",
+      "eval": "Ставка 1000 лей/день с расчётом каждый вечер — стандартный рыночный уровень для штукатура (обычно 900–1300 лей/день либо 120–180 лей/м²). Уточните норму выработки и есть ли подсобник на замес.",
       "above_market": "",
-      "viber_note": "",
+      "viber_note": "Viber: Igor, 09:28, Лучшие Строители КИШИНЕВА",
       "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 76 *** *41",
+      "has_phone": false,
+      "phone_preview": "",
       "open_phone": "",
       "is_advertiser": false,
       "photos_count": 0,
       "source": "viber",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_28098944"
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76725628"
     },
     {
       "id": 60826832,
