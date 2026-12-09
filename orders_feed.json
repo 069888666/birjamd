@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 12:45:50",
+  "updated_at": "2026-12-09 12:48:57",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 71577291,
+      "dt": "2026-12-09 12:45:55",
+      "title": "Am nevoie urgent de un băiat harnic să facă o gaură în pămînt pentru un inel. Se ach…",
+      "text": "Am nevoie urgent de un băiat harnic să facă o gaură în pămînt pentru un inel. Se achită 150 ora Zona Telecentru",
+      "eval": "Ставка 150 лей/час выше стандартных 80–120 лей/час для разнорабочих, что выгодно и оправдано срочной копкой грунта. При сдельной оплате яма под одно кольцо обходится в среднем в 600–1000 лей.",
+      "above_market": "",
+      "viber_note": "Viber: RBM, 12:45, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_71577291"
+    },
     {
       "id": 69859130,
       "dt": "2026-12-09 12:05:03",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56320226"
-    },
-    {
-      "id": 36184925,
-      "dt": "2026-11-27 13:54:00",
-      "title": "Добрый день нужен высотник для утипления фасада",
-      "text": "Добрый день нужен высотник для утипления фасада\n\n(Viber, Serghei, 13:54)\n\nОценка: наружное утепление фасада методом промышленного альпинизма — бюджетный среднерыночный тариф высотника с верёвок составляет 350–450 лей/м² за комплекс работ (минимальный разовый вывес — от 2000–2500 лей).\nЧто хорошо для соискателя: узкопрофильная высотная задача без конкуренции со стороны обычных бригад с лесов и с высокой ставкой за квадрат.\nЧто хорошо для заказчика: точечное утепление квартиры на высоте без затрат на аренду, доставку и монтаж лесов или автовышки.\nВердикт: хороший профильный заказ для промальпиниста, но из-за конца ноября сразу уточните площадь, этаж и температурный режим под мокрые смеси.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_36184925"
     }
   ]
 }
