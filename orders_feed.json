@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 07:21:55",
+  "updated_at": "2026-12-09 08:01:40",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 77817205,
+      "dt": "2026-12-09 08:00:47",
+      "title": "Buna am nevoie de un băiat grenoble cuza vodă 600 lei pina seara",
+      "text": "Buna am nevoie de un băiat grenoble cuza vodă 600 lei pina seara",
+      "eval": "Предложенные 600 лей чуть ниже стандартной дневной ставки разнорабочего по Кишинёву (650–1000 лей/день). Оплата адекватна, если работа нетяжёлая или рассчитана на неполный день (5–6 часов).",
+      "above_market": "",
+      "viber_note": "Viber: Vitalie, 08:00, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_77817205"
+    },
     {
       "id": 93762187,
       "dt": "2026-12-08 23:25:41",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_71624216"
-    },
-    {
-      "id": 61416267,
-      "dt": "2026-11-27 09:59:16",
-      "title": "Diriginte de șantier licențiat terasamente DIRIGINTE DE ȘANTIER Beneficii pentru per…",
-      "text": "Diriginte de șantier licențiat terasamente DIRIGINTE DE ȘANTIER Beneficii pentru personalul companiei: - Remunerare motivantă - Pachet social integral - Climat de lucru plăcut - Perspective de viitor atrăgătoare - Premii in dependență de rezultate Responsabilități: - Să organizeze activitatea de producere şi administrativă a construcţiei; - Să asigure efectuarea sarcinilor de producere, darea în exploatare a construcţiei în termenii stabiliţi, - Să asigure respectarea etapelor tehnologice de efectuare a lucrărilor pe şantier - Să întocmească cererea utilajului de construcţii, transportului, metodelor de mecanizare, detaliilor, uneltelor şi să asigure folosirea eficientă a acestora; - Să ducă evidenţa lucrărilor efectuate, să întocmească documentaţia tehnică; - ținerea evidenței lucrărilor executate, elaborarea documentației tehnice; - organizarea șantierelor de construcții si conducerea echipelor de muncitori; - asigurarea respectării termenelor și calității lucrărilor de construcții; - responsabil, punctual, dinamic. Cerințe: - Certificat de atestare - Orice studii în domeniu construcției - Experienţă de muncă în funcţia de Diriginte de șantier - Cunoașterea calculatorului - Limbile posedate- Româna și Rusă Salariul se negociază în rezultatul interviului",
-      "eval": "Зарплата в вакансии не указана и обсуждается по итогам собеседования. Для аттестованного прораба (diriginte de șantier) по земляным работам с полным ведением техдокументации адекватная рыночная ставка в Кишинёве составляет 20 000–35 000 лей/месяц плюс премии за сдачу объектов.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 79 *** *17",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61416267"
     }
   ]
 }
