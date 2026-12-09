@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 21:37:14",
+  "updated_at": "2026-12-09 21:38:49",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -32,7 +32,7 @@
       "eval": "Требуются два разнорабочих/подсобника, но детали и оплата не указаны. Адекватная рыночная ставка — 650–1000 лей/день на человека (или 80–120 лей/час) в зависимости от тяжести работ.",
       "above_market": "",
       "viber_note": "Viber: Radu Lunca srl, 21:25",
-      "views": 0,
+      "views": 1,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
