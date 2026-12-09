@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 12:06:48",
+  "updated_at": "2026-12-09 12:08:22",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 69859130,
+      "dt": "2026-12-09 12:05:03",
+      "title": "Salut grup! Am nevoie de băieți care sămi facă un țarc din săndvici de 4m pe 6metri…",
+      "text": "Salut grup! Am nevoie de băieți care sămi facă un țarc din săndvici de 4m pe 6metri .Cine e desponibel scriți . Mulțumesc frumos am găsit deja.",
+      "eval": "Монтаж конструкции 4×6 м из сэндвич-панелей: по рынку сборка стоит ~200–350 лей/м² панели (или 1000–1400 лей/день за каркас и монтаж). Цена не указана, при этом автор дописал, что уже нашёл мастеров.",
+      "above_market": "",
+      "viber_note": "Viber: Vasile, 12:05, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_69859130"
+    },
     {
       "id": 32112456,
       "dt": "2026-12-09 12:02:45",
@@ -49,7 +66,7 @@
       "eval": "Предложенная ставка 1000 лей/день — отличная оплата по верхней границе рынка для разнорабочего или подсобника (обычно 650–1000 лей/день). Перед выездом уточните характер работ, локацию и длительность смены.",
       "above_market": "",
       "viber_note": "Viber: ZZ, 11:21",
-      "views": 5,
+      "views": 6,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_36184925"
-    },
-    {
-      "id": 87831945,
-      "dt": "2026-11-27 11:56:16",
-      "title": "Caut băieți responsabili pentru tencuială mecanizată, pe termen lung și metraj mare.…",
-      "text": "Caut băieți responsabili pentru tencuială mecanizată, pe termen lung și metraj mare. Cine este interesat, sunați [номер в кнопке Контакты]",
-      "eval": "Расценка в объявлении не указана; рыночная оплата труда на механизированной штукатурке в Кишинёве составляет в среднем 80–130 лей/м² (в зависимости от того, чьё оборудование используется, и толщины слоя). При выходе на большие объёмы заранее уточняйте сдельный тариф за квадрат, этажность и график расчёта.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 61 *** *64",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87831945"
     }
   ]
 }
