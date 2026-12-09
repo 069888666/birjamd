@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 16:25:44",
+  "updated_at": "2026-12-09 16:32:23",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 51803237,
+      "dt": "2026-12-09 16:29:33",
+      "title": "Urgent urgent în patan la lucru la taiet cu bulgarca motoare achit bine [номер в кно…",
+      "text": "Urgent urgent în patan la lucru la taiet cu bulgarca motoare achit bine [номер в кнопке Контакты]",
+      "eval": "Резка и разборка электродвигателей болгаркой — физически непростая работа с инструментом, рыночная ставка в Кишинёве составляет 800–1200 лей/день. Точная сумма не указана, заранее уточните оплату за смену или объём.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 69 *** *53",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_51803237"
+    },
     {
       "id": 13856639,
       "dt": "2026-12-09 15:44:46",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_14620875"
-    },
-    {
-      "id": 75920384,
-      "dt": "2026-11-27 19:46:00",
-      "title": "Pe mine am nevoie de 3 pățani la Cimișlia care cunosc tencuială achit 700-800 pe zi…",
-      "text": "Pe mine am nevoie de 3 pățani la Cimișlia care cunosc tencuială achit 700-800 pe zi nu-i metraj mărunțișuri la coloane și arcos [номер в кнопке Контакты] achitarea seară\n\n(Viber, Ivan, 19:46)\n\nОценка: штукатурная доводка колонн, арок и откосов в г. Чимишлия для 3 человек — бюджетная среднерыночная ставка мастера на мелких узлах составляет 950–1100 лей/день (в Кишинёве от 1100–1300 лей/день или по погонным метрам); заказчик предлагает 700–800 лей/день.\nЧто хорошо для соискателя: гарантированный расчёт каждый вечер на руки и спокойный темп без гонки за квадратурой.\nЧто хорошо для заказчика: подённая оплата 700–800 лей обходится заметно дешевле сдельной расценки за погонный метр откосов и колонн.\nВердикт: ниже рынка для штукатура — ехать из других районов невыгодно, подойдёт только местным ребятам из Чимишлии при расчёте по 800 лей вечером.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 76 *** *22",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75920384"
     }
   ]
 }
