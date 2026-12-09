@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 21:08:58",
+  "updated_at": "2026-12-09 21:28:39",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 55266555,
+      "dt": "2026-12-09 21:25:49",
+      "title": "Am nevoie de 2 baieti harnici",
+      "text": "Am nevoie de 2 baieti harnici",
+      "eval": "Требуются два разнорабочих/подсобника, но детали и оплата не указаны. Адекватная рыночная ставка — 650–1000 лей/день на человека (или 80–120 лей/час) в зависимости от тяжести работ.",
+      "above_market": "",
+      "viber_note": "Viber: Radu Lunca srl, 21:25",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55266555"
+    },
     {
       "id": 17501350,
       "dt": "2026-12-09 21:07:12",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_47916892"
-    },
-    {
-      "id": 99318610,
-      "dt": "2026-11-28 04:28:39",
-      "title": "Avem nevoie de electro sudori",
-      "text": "Avem nevoie de electro sudori\nSalariul de la 20000",
-      "eval": "Зарплата электросварщика от 20 000 лей/мес (около 900–1000 лей за смену при стандартной пятидневке) соответствует среднему рыночному уровню по Кишинёву. Перед выходом стоит уточнить график работы, условия на объекте и выплачивается ли указанная сумма чистыми на руки.",
-      "above_market": "",
-      "viber_note": "Viber: Igor, 04:28, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_99318610"
     }
   ]
 }
