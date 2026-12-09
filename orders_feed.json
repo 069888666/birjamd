@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-09 09:30:55",
+  "updated_at": "2026-12-09 09:43:31",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 92645492,
+      "dt": "2026-12-09 09:41:01",
+      "title": "Trebue o echipă de zidari cu BCA",
+      "text": "Trebue o echipă de zidari cu BCA",
+      "eval": "Требуется бригада каменщиков для кладки газоблока (BCA). Рыночная расценка в Кишинёве — около 550–750 лей/м³ (или 150–220 лей/м² за перегородки); уточните объём и кто поднимает материал.",
+      "above_market": "",
+      "viber_note": "Viber: sv, 09:41, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_92645492"
+    },
     {
       "id": 76725628,
       "dt": "2026-12-09 09:28:15",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_98097494"
-    },
-    {
-      "id": 57181986,
-      "dt": "2026-11-27 10:45:38",
-      "title": "День добрый нужно два человека выкопать 6 ям в черноземе Мирены. Оплата 700 лей на ч…",
-      "text": "День добрый нужно два человека выкопать 6 ям в черноземе Мирены. Оплата 700 лей на человека обьем работы на один день",
-      "eval": "Предложенная ставка 700 лей/день находится у нижней границы рынка: за ручную копку с выездом в пригород обычно платят 800–1000 лей/день (или 350–500 лей/м³). Перед согласием стоит уточнить глубину и объём ям, а также оплату дороги до Мерен.",
-      "above_market": "",
-      "viber_note": "Viber: Даниил, 10:45, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_57181986"
     }
   ]
 }
