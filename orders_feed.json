@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 07:24:35",
+  "updated_at": "2026-12-10 07:43:48",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -25,13 +25,13 @@
   "total": 350,
   "orders": [
     {
-      "id": 94382670,
-      "dt": "2026-12-10 07:23:33",
-      "title": "Trebu un băiat de pe cioaca la ora 8 de descărcat o fură",
-      "text": "Trebu un băiat de pe cioaca la ora 8 de descărcat o fură",
-      "eval": "Разгрузка фуры на Чеканах к 8:00, бюджет не указан. Рыночная ставка грузчика — 100–150 лей/час или 400–800 лей на человека за фуру в зависимости от веса и типа груза.",
+      "id": 95242082,
+      "dt": "2026-12-10 07:41:11",
+      "title": "Trebu un baiat la lucru, 650 lei ziua, achitatea vinerea lucru e usor",
+      "text": "Trebu un baiat la lucru, 650 lei ziua, achitatea vinerea lucru e usor",
+      "eval": "Ставка 650 лей/день — нижняя граница рынка для подсобника (обычно платят 650–1000 лей/день), что приемлемо только для реально лёгкой работы. Учтите, что расчёт не ежедневный, а по пятницам.",
       "above_market": "",
-      "viber_note": "Viber: Valeriu, 07:23, Лучшие Строители КИШИНЕВА",
+      "viber_note": "Viber: g1ku, 07:41",
       "views": 0,
       "has_phone": false,
       "phone_preview": "",
@@ -39,7 +39,7 @@
       "is_advertiser": false,
       "photos_count": 0,
       "source": "viber",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_94382670"
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95242082"
     },
     {
       "id": 33692393,
