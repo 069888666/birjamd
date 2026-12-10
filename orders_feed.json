@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 13:16:23",
+  "updated_at": "2026-12-10 13:46:05",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 16769365,
+      "dt": "2026-12-10 13:44:30",
+      "title": "Salut am nevoie de doi trei baieti la lucru in cimislia achitarea la zi 750-800, luc…",
+      "text": "Salut am nevoie de doi trei baieti la lucru in cimislia achitarea la zi 750-800, lucru consta in facut careva lucrati dupa tencuiala ,de indreptat colturi de facut zatirca la pereti !",
+      "eval": "Ставка 750–800 лей/день адекватна для района (Чимишлия) для подсобника с навыками. Квалифицированным мастерам на выведение углов и затирку штукатурки обычно платят от 900–1200 лей/день либо сдельно за м².",
+      "above_market": "",
+      "viber_note": "Viber: Ivan, 13:44, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_16769365"
+    },
     {
       "id": 73800067,
       "dt": "2026-12-10 12:58:40",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63130153"
-    },
-    {
-      "id": 52686099,
-      "dt": "2026-11-28 10:31:45",
-      "title": "Нужны рабочие на штукатурку или делать откосы в чимишлии звоните [номер в кнопке Кон…",
-      "text": "Нужны рабочие на штукатурку или делать откосы в чимишлии звоните [номер в кнопке Контакты]",
-      "eval": "Расценки в объявлении не указаны; по рынку штукатурка по маякам стоит 120–180 лей/м², а устройство откосов — 120–200 лей за погонный метр (или 1000–1400 лей/день для мастера). Поскольку объект находится в Чимишлии, мастерам из Кишинёва стоит заранее оговорить оплату дорожных расходов или проживание.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 79 *** *07",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52686099"
     }
   ]
 }
