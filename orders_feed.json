@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 07:56:25",
+  "updated_at": "2026-12-10 08:05:04",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,40 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 21379370,
+      "dt": "2026-12-10 08:03:38",
+      "title": "Caut sudor la semi-automat (MIG/MAG) în Chișinău Lucru permanent, atelier + deplasăr…",
+      "text": "Caut sudor la semi-automat (MIG/MAG) în Chișinău Lucru permanent, atelier + deplasări la montaj. Sudarea carcaselor, fermelor, mangalelor și construcțiilor metalice. Sunați la numărul [номер в кнопке Контакты]",
+      "eval": "Зарплата не указана. Для сварщика MIG/MAG (металлоконструкции и выездной монтаж в Кишинёве) рыночный ориентир — 1000–1600 лей/день или 18 000–28 000 лей/мес; уточняйте условия сдельщины и доплату за выезды.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *03",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_21379370"
+    },
+    {
+      "id": 81568763,
+      "dt": "2026-12-10 08:02:51",
+      "title": "Ищу сварщика на полуавтомат (MIG/MAG) в Кишинев Работа постоянная, цех + выезды на м…",
+      "text": "Ищу сварщика на полуавтомат (MIG/MAG) в Кишинев Работа постоянная, цех + выезды на монтаж. Сварка каркасов, ферм, мангалов и металлоконструкций. звоните на номер [номер в кнопке Контакты]",
+      "eval": "Зарплата не указана. Рыночная ставка сварщика MIG/MAG в Кишинёве (цех + выезды на монтаж) — около 1000–1500 лей/смена или 18 000–28 000 лей/мес в зависимости от объёмов.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *03",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_81568763"
+    },
     {
       "id": 44258672,
       "dt": "2026-12-10 07:54:12",
@@ -5939,40 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78204916"
-    },
-    {
-      "id": 56411717,
-      "dt": "2026-11-28 10:09:24",
-      "title": "Bună ziua",
-      "text": "Bună ziua\nAvem nevoie de un bus\nAzi\nTrebuie de dus un dulap dezasamblat\nCiocana",
-      "eval": "Бюджет не указан. Справедливая рыночная цена за подачу буса и перевозку разобранного шкафа по Кишинёву составляет 300–500 лей, а если потребуется помощь с погрузкой и подъёмом на этаж — ещё плюс 150–300 лей.",
-      "above_market": "",
-      "viber_note": "Viber: Stas Andoni, 10:09, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56411717"
-    },
-    {
-      "id": 34910285,
-      "dt": "2026-11-28 10:09:00",
-      "title": "Bună ziua Avem nevoie de un bus Azi Trebuie de dus un dulap dezasamblat Ciocana",
-      "text": "Bună ziua Avem nevoie de un bus Azi Trebuie de dus un dulap dezasamblat Ciocana\n\n(Viber, Stas Andoni, 10:09)\n\nОценка: перевозка разобранного шкафа на грузовом бусе (Чеканы) — бюджетный среднерыночный тариф по району составляет 250–350 лей за машину (с помощью водителя при погрузке/подъёме — 400–550 лей).\nЧто хорошо для соискателя: шкаф уже разобран в плоские пачки, минимальный расход времени и топлива при поездке по Чеканам.\nЧто хорошо для заказчика: предварительная разборка мебели экономит деньги на габаритном транспорте и грузчиках.\nВердикт: лёгкий быстрый заказ для владельца буса на Чеканах — уточните конечный адрес доставки и нужна ли помощь с заносом на этаж.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34910285"
     }
   ]
 }
