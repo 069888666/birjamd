@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 10:19:53",
+  "updated_at": "2026-12-10 10:25:30",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 38373344,
+      "dt": "2026-12-10 10:23:52",
+      "title": "Am nevoie de 2 hamali Bubuieci pe 2 ore jumate, 100 lei la ora [номер в кнопке Конта…",
+      "text": "Am nevoie de 2 hamali Bubuieci pe 2 ore jumate, 100 lei la ora [номер в кнопке Контакты]",
+      "eval": "Предложенные 100 лей/час (250 лей за 2,5 часа на человека) соответствуют стандартной рыночной ставке грузчика (80–120 лей/час). Для короткого выезда в пригород Бубуечь это адекватный минимальный бюджет.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 76 *** *46",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_38373344"
+    },
     {
       "id": 86938058,
       "dt": "2026-12-10 09:13:29",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56411717"
-    },
-    {
-      "id": 34910285,
-      "dt": "2026-11-28 10:09:00",
-      "title": "Bună ziua Avem nevoie de un bus Azi Trebuie de dus un dulap dezasamblat Ciocana",
-      "text": "Bună ziua Avem nevoie de un bus Azi Trebuie de dus un dulap dezasamblat Ciocana\n\n(Viber, Stas Andoni, 10:09)\n\nОценка: перевозка разобранного шкафа на грузовом бусе (Чеканы) — бюджетный среднерыночный тариф по району составляет 250–350 лей за машину (с помощью водителя при погрузке/подъёме — 400–550 лей).\nЧто хорошо для соискателя: шкаф уже разобран в плоские пачки, минимальный расход времени и топлива при поездке по Чеканам.\nЧто хорошо для заказчика: предварительная разборка мебели экономит деньги на габаритном транспорте и грузчиках.\nВердикт: лёгкий быстрый заказ для владельца буса на Чеканах — уточните конечный адрес доставки и нужна ли помощь с заносом на этаж.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34910285"
     }
   ]
 }
