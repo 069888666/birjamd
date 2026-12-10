@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 19:54:11",
+  "updated_at": "2026-12-10 20:01:48",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 91934426,
+      "dt": "2026-12-10 20:00:08",
+      "title": "Am nevoie 2 persoane la asigurare cu pămînt a cablurilor electric , 750 lei zi",
+      "text": "Am nevoie 2 persoane la asigurare cu pămînt a cablurilor electric , 750 lei zi",
+      "eval": "Подсобные и земляные работы (засыпка электрокабеля грунтом). Ставка 750 лей/день находится в пределах базового рынка (650–1000 лей/день), адекватна при умеренной нагрузке и рыхлом грунте.",
+      "above_market": "",
+      "viber_note": "Viber: Igor, 20:00, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91934426"
+    },
     {
       "id": 25190760,
       "dt": "2026-12-10 19:36:50",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_27491068"
-    },
-    {
-      "id": 53918402,
-      "dt": "2026-11-28 17:35:00",
-      "title": "Caut un meșter care poate face padon cu trap pentru o cabină de duș",
-      "text": "Caut un meșter care poate face padon cu trap pentru o cabină de duș\n\n(Viber, Valeriu, 17:35)\n\nОценка: изготовление строительного душевого поддона с монтажом трапа (разуклонка, гидроизоляция, облицовка плиткой) — бюджетная среднерыночная цена узла под ключ по работе составляет 2500–3500 лей.\nЧто хорошо для соискателя: компактный хорошо оплачиваемый узел на 2–3 коротких заезда с паузами на сушку, удобно совмещать с основным ремонтом.\nЧто хорошо для заказчика: можно нанять аккуратного плиточника точечно на самый ответственный мокрый узел без заказа ремонта всей ванной.\nВердикт: выгодный небольшой заказ для опытного плиточника — уточните в ЛС высоту канализационного отвода и куплен ли уже трап.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_53918402"
     }
   ]
 }
