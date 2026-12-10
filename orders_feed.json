@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 19:37:36",
+  "updated_at": "2026-12-10 19:39:18",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 25190760,
+      "dt": "2026-12-10 19:36:50",
+      "title": "Băieți salut am nevoie pe mâine de un Băiat maler lucru de o zi ceva de astupat cana…",
+      "text": "Băieți salut am nevoie pe mâine de un Băiat maler lucru de o zi ceva de astupat canale după electric oleacă șpacleovcă niști gruntovcă navastroi, instrumente nu trebuie. Botanica, 800 lei e cald🌞 cine dorește let's go. Numai Maler să fie nu Santehnic😄.",
+      "eval": "Предлагают 800 лей/день за мелкую малярку (заделка штроб, шпаклёвка, грунтовка) хозяйским инструментом. Ставка мастера обычно 900–1200 лей/день, но для несложной смены в тёплом новострое оплата адекватная.",
+      "above_market": "",
+      "viber_note": "Viber: Eugen, 19:36, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_25190760"
+    },
     {
       "id": 12608859,
       "dt": "2026-12-10 19:34:24",
@@ -49,7 +66,7 @@
       "eval": "Предложенные 800 лей/день — стандартная рыночная ставка для подсобника или разнорабочего в Кишинёве (обычно 650–1000 лей/день). Заранее уточните характер работы, адрес и длительность смены.",
       "above_market": "",
       "viber_note": "Viber: Alexandru, 19:30, Лучшие Строители КИШИНЕВА",
-      "views": 0,
+      "views": 3,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_53918402"
-    },
-    {
-      "id": 89490550,
-      "dt": "2026-11-28 16:54:22",
-      "title": "Нужен на завтра парень загрузить кирпич с одной стены на часа2 работы",
-      "text": "Нужен на завтра парень загрузить кирпич с одной стены на часа2 работы",
-      "eval": "Оплата в объявлении не указана. С учётом короткого выезда на 2 часа и физической тяжести погрузки кирпича справедливая рыночная цена составит около 300–450 лей за вызов (зависит от этажности и расстояния до машины).",
-      "above_market": "",
-      "viber_note": "",
-      "views": 3,
-      "has_phone": true,
-      "phone_preview": "+373 60 *** *89",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89490550"
     }
   ]
 }
