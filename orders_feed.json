@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 23:18:11",
+  "updated_at": "2026-12-11 00:19:55",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 99372471,
+      "dt": "2026-12-11 00:19:13",
+      "title": "Am nevoie de 2 băieți ca hamali, pe mine toată ziua ,avem de încărcat mașini de cusu…",
+      "text": "Am nevoie de 2 băieți ca hamali, pe mine toată ziua ,avem de încărcat mașini de cusut , mese dulapuri,totul la casă la sol",
+      "eval": "Погрузка мебели и швейных машин на весь день (частный дом на земле, без этажей). Адекватная рыночная ставка для грузчика — 750–1000 лей/день на человека; бюджет в объявлении не указан.",
+      "above_market": "",
+      "viber_note": "Viber: Liliana Cebanu, 00:19",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_99372471"
+    },
     {
       "id": 59370197,
       "dt": "2026-12-10 21:08:54",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67386634"
-    },
-    {
-      "id": 78301101,
-      "dt": "2026-11-29 08:23:00",
-      "title": "Здравствуйте, нужен плиточник Срочно 🚨",
-      "text": "Здравствуйте, нужен плиточник Срочно 🚨\n\nViber Стас 08:23 Лучшие строители Молдовы\n\nОценка бота для соискателя: Рыночная ставка укладки плитки по Кишинёву — от 220–300 лей/м² (за срочность и малый объём возможна договорная надбавка).\nОценка бота для клиента: Срочный поиск без указания квадратуры и района — мастера назовут цену по верхней границе рынка или за день работы (от 1200–1500 лей).\nВыгодность для соискателя: Средняя / Высокая (срочный заказ позволяет договориться на хорошую ставку, но нужно уточнять объём).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 2,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301101"
     }
   ]
 }
