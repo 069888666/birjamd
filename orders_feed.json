@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 10:40:16",
+  "updated_at": "2026-12-10 10:41:50",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -25,6 +25,23 @@
   "total": 350,
   "orders": [
     {
+      "id": 16105311,
+      "dt": "2026-12-10 10:38:04",
+      "title": "Se cauta exacavatorist, angajare oficiala. Detalii la telefon : [номер в кнопке Конт…",
+      "text": "Se cauta exacavatorist, angajare oficiala. Detalii la telefon : [номер в кнопке Контакты]",
+      "eval": "Вакансия машиниста экскаватора с официальным трудоустройством. Зарплата не указана; рыночная ставка оператора в Молдове составляет 1100–1600 лей/смена (22 000–32 000 лей/мес). Уточняйте тип техники и график по телефону.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *45",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_16105311"
+    },
+    {
       "id": 38373344,
       "dt": "2026-12-10 10:23:52",
       "title": "Am nevoie de 2 hamali Bubuieci pe 2 ore jumate, 100 lei la ora [номер в кнопке Конта…",
@@ -32,7 +49,7 @@
       "eval": "Предложенные 100 лей/час (250 лей за 2,5 часа на человека) соответствуют стандартной рыночной ставке грузчика (80–120 лей/час). Для короткого выезда в пригород Бубуечь это адекватный минимальный бюджет.",
       "above_market": "",
       "viber_note": "",
-      "views": 1,
+      "views": 2,
       "has_phone": true,
       "phone_preview": "+373 76 *** *46",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78204916"
-    },
-    {
-      "id": 56411717,
-      "dt": "2026-11-28 10:09:24",
-      "title": "Bună ziua",
-      "text": "Bună ziua\nAvem nevoie de un bus\nAzi\nTrebuie de dus un dulap dezasamblat\nCiocana",
-      "eval": "Бюджет не указан. Справедливая рыночная цена за подачу буса и перевозку разобранного шкафа по Кишинёву составляет 300–500 лей, а если потребуется помощь с погрузкой и подъёмом на этаж — ещё плюс 150–300 лей.",
-      "above_market": "",
-      "viber_note": "Viber: Stas Andoni, 10:09, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56411717"
     }
   ]
 }
