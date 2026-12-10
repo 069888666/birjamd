@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 19:02:14",
+  "updated_at": "2026-12-10 19:17:36",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -25,6 +25,23 @@
   "total": 350,
   "orders": [
     {
+      "id": 24290677,
+      "dt": "2026-12-10 19:10:35",
+      "title": "На завтра нужны 2 ребят на разгрузку плитки,3-4 часа работы",
+      "text": "На завтра нужны 2 ребят на разгрузку плитки,3-4 часа работы",
+      "eval": "Бюджет не указан. За разгрузку плитки на 3–4 часа адекватная оплата в Кишинёве — 450–600 лей на человека (около 120–150 лей/час с учётом тяжёлого веса и короткого выезда).",
+      "above_market": "",
+      "viber_note": "Viber: Виктор, 19:10, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_24290677"
+    },
+    {
       "id": 52238707,
       "dt": "2026-12-10 18:58:22",
       "title": "Caut oameni la lucru în depozit hamali [номер в кнопке Контакты]",
@@ -32,7 +49,7 @@
       "eval": "Стандартная оплата труда грузчика на складе в Кишинёве составляет 650–1000 лей за смену (или 80–120 лей/час). Уточните график работы, тяжесть грузов и условия выплат (ежедневно или помесячно).",
       "above_market": "",
       "viber_note": "",
-      "views": 0,
+      "views": 3,
       "has_phone": true,
       "phone_preview": "+373 76 *** *46",
       "open_phone": "",
@@ -202,7 +219,7 @@
       "eval": "Срочная работа болгаркой (разборка электродвигателей на медь) на 3 дня. Рыночная ставка за работу с инструментом — 800–1200 лей/день; уточняйте точный бюджет и чьи расходники по телефону.",
       "above_market": "",
       "viber_note": "",
-      "views": 3,
+      "views": 4,
       "has_phone": true,
       "phone_preview": "+373 69 *** *53",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_88969074"
-    },
-    {
-      "id": 89384187,
-      "dt": "2026-11-28 12:32:55",
-      "title": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire",
-      "text": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire\nCalitate nu trebuie\nÎi angar\nOfer 60lei m2\nSau 700lei ziu",
-      "eval": "Предложенные 60 лей/м² за черновую цементно-песчаную штукатурку без маяков и требований к качеству — на нижней границе рынка (обычно 75–100 лей/м²), но на большом объёме в ангаре сдельная оплата выгоднее. Дневная ставка 700 лей/день соответствует уровню подсобника, тогда как для штукатура норма составляет 1000–1300 лей/день.",
-      "above_market": "",
-      "viber_note": "Viber: Vasea, 12:32, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89384187"
     }
   ]
 }
