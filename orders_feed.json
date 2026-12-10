@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 14:37:52",
+  "updated_at": "2026-12-10 16:12:19",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,40 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 68157905,
+      "dt": "2026-12-10 16:11:25",
+      "title": "МЕБЕЛЬНАЯ ФАБРИКА ПРИГЛАШАЕТ НА РАБОТУ! В связи с расширением производства ищем квал…",
+      "text": "МЕБЕЛЬНАЯ ФАБРИКА ПРИГЛАШАЕТ НА РАБОТУ! В связи с расширением производства ищем квалифицированных специалистов с профессиональным опытом работы. Открытые вакансии: 🔹 Мастер по обивке мягкой мебели (обивщик) 🔹 Мастер по изготовлению мебельных каркасов 🔹 Специалист по работе с поролоном 🔹 Техник по производству мягкой мебели Требования к кандидатам: * Профессиональная квалификация по соответствующей специальности. * Опыт работы в мебельном производстве. * Ответственность и профессиональный подход к работе. Мы предлагаем: 💰 Зарплата от 15 000 MDL. 🕘 График работы: с 09:00 до 17:00. 🤝 Стабильная работа и дружный коллектив. 📞 Для дополнительной информации: 079022216 📍 Адрес: str. Sarmizegetusa 28/3 Присоединяйтесь к нашей команде!",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+37379022216",
+      "open_phone": "37379022216",
+      "is_advertiser": true,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68157905"
+    },
+    {
+      "id": 79529495,
+      "dt": "2026-12-10 16:11:24",
+      "title": "FABRICA DE MOBILĂ ANGAJEAZĂ PERSONAL! În legătură cu extinderea activității, căutăm…",
+      "text": "FABRICA DE MOBILĂ ANGAJEAZĂ PERSONAL! În legătură cu extinderea activității, căutăm specialiști calificați, cu experiență profesională în domeniu. Posturi vacante: 🔹 Tapițer mobilă moale 🔹 Confecționer cadre și structuri pentru mobilier 🔹 Specialist în prelucrarea buretelui (spumei poliuretanice) 🔹 Tehnician în producția mobilierului tapițat Cerințe față de candidați: * Calificare profesională în domeniul corespunzător. * Experiență profesională în producția de mobilă. * Responsabilitate și seriozitate la locul de muncă. Oferim: 💰 Salariu începând de la 15.000 MDL. 🕘 Program de lucru: 09:00–17:00. 🤝 Loc de muncă stabil și colectiv prietenos. 📞 Pentru mai multe detalii: 079022216 📍 Adresa: str. Sarmizegetusa 28/3 Vă așteptăm în echipa noastră!",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+37379022216",
+      "open_phone": "37379022216",
+      "is_advertiser": true,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79529495"
+    },
     {
       "id": 16769365,
       "dt": "2026-12-10 13:44:30",
@@ -5939,40 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74485724"
-    },
-    {
-      "id": 39823272,
-      "dt": "2026-11-28 12:21:46",
-      "title": "Гипсокартонщик Нужен гипсокартонщик или помощник, хорошие условия для серьезных люде…",
-      "text": "Гипсокартонщик Нужен гипсокартонщик или помощник, хорошие условия для серьезных людей",
-      "eval": "Оплата в объявлении не указана. По рынку Кишинёва монтаж гипсокартона оценивается в среднем в 140–250 лей/м² (или 1000–1400 лей/день для мастера), а дневная ставка помощника составляет 700–1000 лей.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": true,
-      "phone_preview": "+373 78 *** *49",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_39823272"
-    },
-    {
-      "id": 63130153,
-      "dt": "2026-11-28 10:59:25",
-      "title": "Trebuie un băiat acum ciocana pe o oră",
-      "text": "Trebuie un băiat acum ciocana pe o oră",
-      "eval": "Оплата в объявлении не указана. При стандартной ставке подсобника 80–120 лей/час за срочный разовый выезд всего на 1 час в сектор Чеканы разумно просить минималку 150–250 лей с учётом времени на дорогу и тяжести работ.",
-      "above_market": "",
-      "viber_note": "Viber: Vitalie, 10:59, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63130153"
     }
   ]
 }
