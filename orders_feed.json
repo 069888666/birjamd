@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 12:53:29",
+  "updated_at": "2026-12-10 13:00:32",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 73800067,
+      "dt": "2026-12-10 12:58:40",
+      "title": "Caut o persoană să-mi monteze un tv pe perete.[номер в кнопке Контакты]",
+      "text": "Caut o persoană să-mi monteze un tv pe perete.[номер в кнопке Контакты]",
+      "eval": "Разовый выезд на монтаж телевизора на стену. Рыночная цена такой услуги в Кишинёве — 300–500 лей в зависимости от диагонали ТВ и материала стены (бетон, котелец или гипсокартон).",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 61 *** *18",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73800067"
+    },
     {
       "id": 93864721,
       "dt": "2026-12-10 12:49:24",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52686099"
-    },
-    {
-      "id": 48603608,
-      "dt": "2026-11-28 10:31:16",
-      "title": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m",
-      "text": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m",
-      "eval": "Крупный объём штукатурных работ (2000 м²) в Чимишлии, однако расценка в объявлении не указана. Справедливая рыночная цена за работу на таком объёме составляет около 110–170 лей/м² (в зависимости от машинного или ручного способа), также на выезде важно уточнить условия проживания и компенсацию транспорта.",
-      "above_market": "",
-      "viber_note": "Viber: Ivan, 10:31, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48603608"
     }
   ]
 }
