@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 17:33:01",
+  "updated_at": "2026-12-10 18:10:22",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 13354053,
+      "dt": "2026-12-10 18:09:22",
+      "title": "3 baieti pe maine la pod la telecentru, de mutat un cazan 120 ora",
+      "text": "3 baieti pe maine la pod la telecentru, de mutat un cazan 120 ora",
+      "eval": "Ставка 120 лей/час — достойная рыночная оплата для грузчиков (норма 80–120 лей/час). Так как перенос котла может занять всего 1–2 часа, заранее уточните минимальную оплату за выезд (обычно от 250–300 лей/чел).",
+      "above_market": "",
+      "viber_note": "Viber: Mihai, 18:09",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_13354053"
+    },
     {
       "id": 80457725,
       "dt": "2026-12-10 17:10:41",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89384187"
-    },
-    {
-      "id": 19384726,
-      "dt": "2026-11-28 12:32:00",
-      "title": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire Calit…",
-      "text": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire Calitate nu trebuie Îi angar Ofer 60lei m2 Sau 700lei ziu\n\n(Viber, Vasea, 12:32)\n\nОценка: тонкослойная черновая цементно-песчаная обмазка стен ангара по плоскости без маяков — бюджетный среднерыночный ориентир на простую протяжку составляет 70–90 лей/м² или 900–1100 лей/день; заказчик предлагает 60 лей/м² либо 700 лей/день.\nЧто хорошо для соискателя: не требуют уровня и чистового качества — на ровной кладке с готовым раствором быстрый штукатур на сделке по 60 лей/м² может нагнать 20–25 м² за смену (1200–1500 лей).\nЧто хорошо для заказчика: минимальный бюджет на оштукатуривание ангара и понятный выбор между сделкой и дневной ставкой.\nВердикт: подёнка 700 лей/день для штукатура слишком низкая, поэтому заходить имеет смысл только на сдельную оплату 60 лей/м², проверив подачу готового раствора.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19384726"
     }
   ]
 }
