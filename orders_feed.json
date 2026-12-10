@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 10:43:55",
+  "updated_at": "2026-12-10 10:52:03",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 83480418,
+      "dt": "2026-12-10 10:50:03",
+      "title": "Norok treb az urgent un patan care știe să taie cu bulgarca motoare electrice și să…",
+      "text": "Norok treb az urgent un patan care știe să taie cu bulgarca motoare electrice și să scoată arama din ele plătesc bine la mine acasa sunati nu scriti de lucru pe vrio 3 zile [номер в кнопке Контакты]",
+      "eval": "Срочная работа болгаркой (разборка электродвигателей на медь) на 3 дня. Рыночная ставка за работу с инструментом — 800–1200 лей/день; уточняйте точный бюджет и чьи расходники по телефону.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 69 *** *53",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_83480418"
+    },
     {
       "id": 16105311,
       "dt": "2026-12-10 10:38:04",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75891455"
-    },
-    {
-      "id": 78204916,
-      "dt": "2026-11-28 10:16:00",
-      "title": "Нужен один Hamal ,к 13 ,Рышкановка ,150 лей в час .",
-      "text": "Нужен один Hamal ,к 13 ,Рышкановка ,150 лей в час .\n\n(Viber, I3ukTop, 10:16)\n\nОценка: почасовая работа грузчика на Рышкановке — бюджетная рыночная ставка составляет 120–150 лей/час (при коротком выходе на 1 час обычно действует минималка за приезд 200–250 лей); заказчик даёт 150 лей/час.\nЧто хорошо для соискателя: честный верх почасового тарифа 150 лей/час и удобная транспортная доступность Рышкановки.\nЧто хорошо для заказчика: оплата строго по часам позволяет не переплачивать полную дневную ставку за локальный объём работ.\nВердикт: выгодно, если работы хотя бы на 2–4 часа (300–600 лей); ради одного часа стоит откликаться тем, кто живёт рядом на Рышкановке.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 7,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78204916"
     }
   ]
 }
