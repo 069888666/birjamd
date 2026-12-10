@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-10 20:17:51",
+  "updated_at": "2026-12-10 20:19:54",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 18865629,
+      "dt": "2026-12-10 20:17:19",
+      "title": "Am nevoie de un baiat pe mâine la lucru de trasat cablu pentru camere de supravegher…",
+      "text": "Am nevoie de un baiat pe mâine la lucru de trasat cablu pentru camere de supraveghere! 700 lei achit ziua ! Plecam de la ciocana inspre Hincesti, de dorit să fie cineva care săl iau comod cu mașina sau sa iasă la traseu la ora 07:30-08:00",
+      "eval": "Ставка 700 лей/день находится у нижней границы рынка для подсобника (норма 650–1000 лей/день). Работа нетяжёлая (протяжка кабеля) и есть трансфер с Чекан на Хынчешты, но с учётом выезда за город оплата скромная.",
+      "above_market": "",
+      "viber_note": "Viber: Vasile Novac, 20:17",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_18865629"
+    },
     {
       "id": 83904233,
       "dt": "2026-12-10 20:05:05",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56888691"
-    },
-    {
-      "id": 97560072,
-      "dt": "2026-11-28 17:50:46",
-      "title": "Добрый вечер.",
-      "text": "Добрый вечер.\nНужен мастер который чинит двери(пластиковые)",
-      "eval": "Бюджет не указан; в Кишинёве выезд мастера и стандартная регулировка пластиковой двери стоят 300–500 лей, а более сложный ремонт с переклинкой створки или заменой замка/петель — 500–900 лей (без учёта стоимости запчастей). Рекомендуется заранее запросить фото или видео поломки, чтобы взять нужную фурнитуру.",
-      "above_market": "",
-      "viber_note": "Viber: Олег Карауш, 17:50, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_97560072"
     }
   ]
 }
