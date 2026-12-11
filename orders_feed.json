@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 10:01:11",
+  "updated_at": "2026-12-11 10:06:20",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 84761656,
+      "dt": "2026-12-11 10:05:11",
+      "title": "Un baiat la demolat, daca veniti acum pana la 5 800 lei",
+      "text": "Un baiat la demolat, daca veniti acum pana la 5 800 lei",
+      "eval": "Предлагают 800 лей за работу на демонтаже до 17:00. Оплата полностью соответствует рынку Кишинёва (норма для подсобника 650–1000 лей/день), а с учётом неполного дня условия вполне адекватные.",
+      "above_market": "",
+      "viber_note": "Viber: Ceban Gabriel, 10:05, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_84761656"
+    },
     {
       "id": 96652646,
       "dt": "2026-12-11 09:55:40",
@@ -49,7 +66,7 @@
       "eval": "Оплата не указана. По рынку на дорожных и бетонных работах дневная ставка составляет 800–1300 лей/чел, либо сдельно: укладка брусчатки ~180–280 лей/м², установка бордюра ~80–140 лей/п.м.",
       "above_market": "",
       "viber_note": "",
-      "views": 0,
+      "views": 1,
       "has_phone": true,
       "phone_preview": "+373 69 *** *66",
       "open_phone": "",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91238650"
-    },
-    {
-      "id": 37989950,
-      "dt": "2026-11-29 21:19:58",
-      "title": "Bună seara mîine dimineață am nevoie de doi băieți să fac curat în ogradă să stringe…",
-      "text": "Bună seara mîine dimineață am nevoie de doi băieți să fac curat în ogradă să stringem gunoiul și încărcat în gunoiește\nBăieți harnici achit 600 lei de dimineață",
-      "eval": "Если 600 лей платят каждому за утреннюю смену на 4–5 часов, то ставка вполне адекватная, но для полного рабочего дня разнорабочего в Кишинёве это ниже средней планки (обычно 650–900 лей/день). Обязательно уточните перед выездом, указана ли сумма на одного человека или на двоих, а также примерный объём и вес мусора.",
-      "above_market": "",
-      "viber_note": "Viber: Anastasyone, 21:19",
-      "views": 4,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37989950"
     }
   ]
 }
