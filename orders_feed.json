@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 07:43:28",
+  "updated_at": "2026-12-11 07:56:35",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 65678027,
+      "dt": "2026-12-11 07:54:03",
+      "title": "Bună ziua , avem nevoie de un meșter pe astăzi , la cofrat coloane , se cofrează cu…",
+      "text": "Bună ziua , avem nevoie de un meșter pe astăzi , la cofrat coloane , se cofrează cu fanera finscaea",
+      "eval": "Срочный вызов мастера на монтаж опалубки колонн из финской фанеры. Адекватная ставка опытного монолитчика при срочном выходе «на сегодня» — 1100–1500 лей/день (либо сдельно за погонный метр/колонну).",
+      "above_market": "",
+      "viber_note": "Viber: MP, 07:54, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65678027"
+    },
     {
       "id": 81856702,
       "dt": "2026-12-11 07:36:01",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_22908910"
-    },
-    {
-      "id": 78301103,
-      "dt": "2026-11-29 12:36:00",
-      "title": "Buna ziua. Este vreo persoană care poate sami repare conditionerul, nu are freon",
-      "text": "Buna ziua. Este vreo persoană care poate sami repare conditionerul, nu are freon\n\nViber Maricika 12:36 Лучшие строители Молдовы\n\nОценка бота для соискателя: Диагностика утечки, вакуумирование и дозаправка фреоном по рынку Кишинёва приносят от 600 до 1200 лей за выезд (1–2 часа работы).\nОценка бота для клиента: Стандартная стоимость заправки с поиском причины утечки — 700–1200 лей (если потребуется пайка трассы — дороже).\nВыгодность для соискателя: Высокая (быстрый сервисный выезд с хорошей часовой маржой при наличии оборудования).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301103"
     }
   ]
 }
