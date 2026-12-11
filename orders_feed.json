@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 09:49:30",
+  "updated_at": "2026-12-11 09:58:08",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 96652646,
+      "dt": "2026-12-11 09:55:40",
+      "title": "Este nevoie de un baeat la Durlesti 100 lei ora Pentru 4/5. Ore Ajutor De meșter. Sc…",
+      "text": "Este nevoie de un baeat la Durlesti 100 lei ora Pentru 4/5. Ore Ajutor De meșter. Scrieți în privat.",
+      "eval": "Ставка 100 лей/час (400–500 лей за 4–5 часов) соответствует рынку Кишинёва для подсобника (норма 80–120 лей/час). Адекватный вариант подработки на полдня для тех, кто находится рядом с Дурлештами.",
+      "above_market": "",
+      "viber_note": "Viber: Vasea, 09:55, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_96652646"
+    },
     {
       "id": 64081781,
       "dt": "2026-12-11 09:48:19",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37989950"
-    },
-    {
-      "id": 35378777,
-      "dt": "2026-11-29 20:39:43",
-      "title": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si a…",
-      "text": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si alte lucrari pe santier !\n700 lei ziua\n[номер в кнопке Контакты] Oleg",
-      "eval": "Предложенная ставка 700 лей/день за вынос строймусора в контейнер и подсобные работы на стройплощадке находится у нижней границы рынка Кишинёва (обычно разнорабочим платят 650–1000 лей/день). Оплата приемлема при умеренной нагрузке без тяжёлого спуска мешков по этажам вручную.",
-      "above_market": "",
-      "viber_note": "",
-      "views": 3,
-      "has_phone": true,
-      "phone_preview": "+373 69 *** *74",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35378777"
     }
   ]
 }
