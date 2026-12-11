@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 08:11:19",
+  "updated_at": "2026-12-11 08:21:27",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,23 +24,6 @@
   ],
   "total": 350,
   "orders": [
-    {
-      "id": 59428271,
-      "dt": "2026-12-11 08:07:29",
-      "title": "3 baeți fura 110 sculianca",
-      "text": "3 baeți fura 110 sculianca",
-      "eval": "Требуются 3 грузчика на фуру (Скулянка). Ставка 110 лей/час — хорошая рыночная оплата (норма 80–120 лей/час); заранее уточните характер груза и минимальное количество оплачиваемых часов.",
-      "above_market": "",
-      "viber_note": "Viber: Ion Jony, 08:07, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "viber",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_59428271"
-    },
     {
       "id": 65678027,
       "dt": "2026-12-11 07:54:03",
@@ -5973,6 +5956,23 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34752318"
+    },
+    {
+      "id": 22908910,
+      "dt": "2026-11-29 16:46:41",
+      "title": "Este nevoe de 2 patsobnisi pe perioada lunga achitare 700 lei odat la 2 saptamini [н…",
+      "text": "Este nevoe de 2 patsobnisi pe perioada lunga achitare 700 lei odat la 2 saptamini [номер в кнопке Контакты]",
+      "eval": "Предложенная ставка 700 лей/день находится у нижней границы рынка Кишинёва для подсобников (обычно 650–1000 лей/день), что приемлемо при гарантированной долгосрочной загрузке. Учитывая расчёт раз в две недели, рекомендуется заранее уточнить тяжесть работ и надёжность работодателя.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *96",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_22908910"
     }
   ]
 }
