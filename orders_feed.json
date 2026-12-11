@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 15:23:59",
+  "updated_at": "2026-12-11 15:29:03",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 34316745,
+      "dt": "2026-12-11 15:27:31",
+      "title": "Am nevoie de un electric sa instalee 3 lustre",
+      "text": "Am nevoie de un electric sa instalee 3 lustre",
+      "eval": "Мелкий заказ на монтаж 3 люстр. Рыночная расценка в Кишинёве — около 200–350 лей за штуку в зависимости от сложности сборки и типа потолка (в сумме ориентируйтесь на 600–1000 лей за выезд).",
+      "above_market": "",
+      "viber_note": "Viber: Mihai Mihail, 15:27, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34316745"
+    },
     {
       "id": 62944280,
       "dt": "2026-12-11 15:04:41",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_26819152"
-    },
-    {
-      "id": 78301114,
-      "dt": "2026-11-30 10:26:00",
-      "title": "ANGAJĂM SUDOR - CHIȘINĂU Angajăm sudor pe termen lung, pentru lucru permanent în ate…",
-      "text": "ANGAJĂM SUDOR - CHIȘINĂU Angajăm sudor pe termen lung, pentru lucru permanent în atelier în Chișinău. Cerințe: • Experiență în sudură semiautomată (MIG/MAG) • Citirea desenelor tehnice • Seriozitate, punctualitate și respectarea termenelor de livrare Ce oferim: • Salariu de la 23.000 lei/lună • Sau plată în acord (la bucată), în funcție de volumul de lucru • Program stabil: luni - vineri, 08:30 - 17:00 • Lucru permanent, volum constant de comenzi • Plată la timp! [номер в кнопке Контакты]\n\nViber Яков 10:26 Лучшие строители Молдовы\n\nОценка бота для соискателя: От 23 000 лей/мес (около 1050+ лей/смена) или сдельная оплата при графике 5/2 с 08:30 до 17:00 в тёплом цеху — уверенное рыночное предложение.\nОценка бота для клиента: Чёткие требования (MIG/MAG + чтение чертежей) подкреплены конкурентной зарплатой выше среднего по цехам.\nВыгодность для соискателя: Высокая (нормированный 8-часовой график 5/2, работа в помещении и прозрачная оплата от 23 000 лей).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": true,
-      "phone_preview": "+373 79 *** *03",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301114"
     }
   ]
 }
