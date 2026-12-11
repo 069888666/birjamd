@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 13:14:16",
+  "updated_at": "2026-12-11 13:20:53",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,40 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 44287694,
+      "dt": "2026-12-11 13:18:48",
+      "title": "Un băiat de încărcat 3 uși de steklopachet în mașină care îi mai aproape de supraten…",
+      "text": "Un băiat de încărcat 3 uși de steklopachet în mașină care îi mai aproape de supraten Petricani 150 lei",
+      "eval": "Быстрая подработка на 15–20 минут (погрузка 3 дверей ПВХ), выгодно только тем, кто уже находится рядом с Supraten на Петриканах. Оплата 150 лей адекватна для мелкой разовой помощи без затрат времени на дорогу.",
+      "above_market": "",
+      "viber_note": "Viber: Dumitru, 13:18",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44287694"
+    },
+    {
+      "id": 15799564,
+      "dt": "2026-12-11 13:18:25",
+      "title": "2 baieti centru azi",
+      "text": "2 baieti centru azi",
+      "eval": "Срочный вызов для 2 разнорабочих/подсобников в Центр на сегодня. Рыночная ставка — 700–1000 лей/день на человека (или 90–120 лей/час), перед выездом уточните вид работ и длительность смены.",
+      "above_market": "",
+      "viber_note": "Viber: Alexandru, 13:18, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15799564"
+    },
     {
       "id": 19216000,
       "dt": "2026-12-11 13:11:55",
@@ -5939,40 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73910462"
-    },
-    {
-      "id": 78301108,
-      "dt": "2026-11-30 08:36:00",
-      "title": "Salutare, noi extindem atelierul de confecții metalice sunt meșteri sudori pe aici î…",
-      "text": "Salutare, noi extindem atelierul de confecții metalice sunt meșteri sudori pe aici în Chișinău?\n\nViber Vadim 08:36 Лучшие строители Молдовы\n\nОценка бота для соискателя: Постоянная работа сварщиком в цеху металлоконструкций в Кишинёве оценивается по рынку от 18 000 – 25 000 лей/мес (или 900–1300 лей/смена).\nОценка бота для клиента: Прямой поиск мастеров под расширение цеха без указания вилки зарплаты — придётся конкурировать с открытыми вакансиями от 23 000 лей.\nВыгодность для соискателя: Средняя (стабильная работа под крышей, но условия оплаты требуют уточнения).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301108"
-    },
-    {
-      "id": 60060199,
-      "dt": "2026-11-30 08:02:31",
-      "title": "❗❗❗Ремонт квартир под ключ. Качественно и в срок!❗❗❗",
-      "text": "❗❗❗Ремонт квартир под ключ. Качественно и в срок!❗❗❗\nМечтаете о ремонте без головной боли? Меня зовут Михаил, и я занимаюсь комплексной отделкой квартир и домов уже более 15 лет.\n🔴 Беру на себя всё: от демонтажа старых перегородок до чистовой установки розеток. Вам не нужно искать пять разных бригад — за всё качество отвечаю я! 🔴\nЧто я предлагаю:\n✅ Полный цикл: Электрика, сантехника, штукатурка, стяжка, плитка, обои, ламинат.\n✅ Помощь с материалами: Подскажу, на чем можно сэкономить, а на чем категорически нельзя.\n✅ Чистота: После себя оставляю порядок!\n✅ Соблюдаю «закон о тишине» (соседи будут спокойны).\n✅ Оплата поэтапная — только за выполненный результат.\n📱 Пишите в личные сообщения! Проконсультирую и при необходимости приеду на замер бесплатно в удобное для вас время!",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "Viber: A.P., 08:02, Лучшие Строители КИШИНЕВА",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_60060199"
     }
   ]
 }
