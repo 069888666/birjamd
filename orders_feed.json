@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 09:47:19",
+  "updated_at": "2026-12-11 09:49:30",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 64081781,
+      "dt": "2026-12-11 09:48:19",
+      "title": "Caut echipa 6 persoane. Pe lucru permanent. Lucrări la drumuri, trotuare, lucrări de…",
+      "text": "Caut echipa 6 persoane. Pe lucru permanent. Lucrări la drumuri, trotuare, lucrări de beton, bordure, pavaj, excavări ect. Tel. [номер в кнопке Контакты]",
+      "eval": "Оплата не указана. По рынку на дорожных и бетонных работах дневная ставка составляет 800–1300 лей/чел, либо сдельно: укладка брусчатки ~180–280 лей/м², установка бордюра ~80–140 лей/п.м.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 69 *** *66",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_64081781"
+    },
     {
       "id": 30703630,
       "dt": "2026-12-11 09:46:04",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35378777"
-    },
-    {
-      "id": 78301105,
-      "dt": "2026-11-29 20:39:00",
-      "title": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si a…",
-      "text": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si alte lucrari pe santier ! 700 lei ziua [номер в кнопке Контакты] Oleg\n\nViber Oleg 20:39 Лучшие строители Молдовы\n\nОценка бота для соискателя: Предложено 700 лей/день за вынос строймусора в контейнер и подсобные работы (рыночная норма на тяжёлой подсобке — 700–800 лей).\nОценка бота для клиента: Бюджет 700 лей находится на нижней границе рынка Кишинёва — выгодно для закрытия разовой смены.\nВыгодность для соискателя: Низкая / Средняя (физически тяжёлая работа с мусором по минимальной дневной ставке без обеда).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 4,
-      "has_phone": true,
-      "phone_preview": "+373 69 *** *74",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301105"
     }
   ]
 }
