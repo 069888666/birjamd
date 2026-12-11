@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 07:21:22",
+  "updated_at": "2026-12-11 07:36:40",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 81856702,
+      "dt": "2026-12-11 07:36:01",
+      "title": "Trebuie un baet ora 9.30 la abiom 500 lei",
+      "text": "Trebuie un baet ora 9.30 la abiom 500 lei",
+      "eval": "Ставка 500 лей «на объём» адекватна, только если работы максимум на 3–5 часов. Для полного дня это ниже рынка (норма подсобника — 650–1000 лей/день), поэтому заранее уточните точный фронт работ.",
+      "above_market": "",
+      "viber_note": "Viber: Niku Dranicer, 07:36",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_81856702"
+    },
     {
       "id": 30391364,
       "dt": "2026-12-11 07:07:31",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301103"
-    },
-    {
-      "id": 78301102,
-      "dt": "2026-11-29 11:10:00",
-      "title": "Caut un mester pentru montarea unui tavan",
-      "text": "Caut un mester pentru montarea unui tavan\n\nViber Dumitru 11:10 Лучшие строители Молдовы\n\nОценка бота для соискателя: Монтаж потолка (ГКЛ или натяжной) оценивается по низу рынка от 150–220 лей/м², на малом объёме — фикс от 1000–1500 лей.\nОценка бота для клиента: Не указаны площадь и тип потолка; ориентировочный бюджет по рынку — от 180–250 лей/м² только за работу.\nВыгодность для соискателя: Средняя (зависит от площади и типа конструкции).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301102"
     }
   ]
 }
