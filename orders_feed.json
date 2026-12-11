@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 09:14:00",
+  "updated_at": "2026-12-11 09:27:11",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 68107188,
+      "dt": "2026-12-11 09:25:06",
+      "title": "Bună ziua.Am nevoie de o echipa cu tencuială mecanizat",
+      "text": "Bună ziua.Am nevoie de o echipa cu tencuială mecanizat",
+      "eval": "Требуется бригада на машинную штукатурку. Рыночная расценка по Кишинёву: 110–160 лей/м² только за работу (или 220–290 лей/м² с материалом), уточняйте объём и подготовку стен.",
+      "above_market": "",
+      "viber_note": "Viber: Jitaruc Sergiu, 09:25, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68107188"
+    },
     {
       "id": 73894986,
       "dt": "2026-12-11 08:42:50",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301104"
-    },
-    {
-      "id": 67817621,
-      "dt": "2026-11-29 19:06:38",
-      "title": "Bună seara , am nevoie pe mîine de 2 băieți la Sculeanca",
-      "text": "Bună seara , am nevoie pe mîine de 2 băieți la Sculeanca\nAjutori de meșter nui lucru greu\nDe la 8:30 -16:00 - 800 lei",
-      "eval": "Предложенная ставка 800 лей за 7,5 часов нетяжёлой подсобной работы (около 105–115 лей/час) — хорошая рыночная оплата по Кишинёву, при условии, что сумма указана на каждого человека.",
-      "above_market": "",
-      "viber_note": "Viber: Александр, 19:06, Лучшие Строители КИШИНЕВА",
-      "views": 4,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67817621"
     }
   ]
 }
