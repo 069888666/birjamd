@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 09:36:38",
+  "updated_at": "2026-12-11 09:47:19",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 30703630,
+      "dt": "2026-12-11 09:46:04",
+      "title": "1baiat azi centru 700ziua",
+      "text": "1baiat azi centru 700ziua",
+      "eval": "Предложенная ставка 700 лей/день находится у нижней границы рынка для подсобника в Кишинёве (обычно 650–1000 лей/день). Подойдёт для несложной помощи, но для тяжёлой работы или срочного выезда оплата скромная.",
+      "above_market": "",
+      "viber_note": "Viber: Alexandru, 09:46, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30703630"
+    },
     {
       "id": 68107188,
       "dt": "2026-12-11 09:25:06",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301105"
-    },
-    {
-      "id": 78301104,
-      "dt": "2026-11-29 19:50:00",
-      "title": "O cameră de făcut reparație la cheie. Rigips + finisaj. Dacă este o persoană sau dou…",
-      "text": "O cameră de făcut reparație la cheie. Rigips + finisaj. Dacă este o persoană sau două, scrieți și prețul aproximativ. 25 m2 pe podea undeva. Ghipsocarton + pod pereți + finisaj plus vopsirea + laminat de așezat.\n\nViber Oleg 19:50 Лучшие строители Молдовы\n\nОценка бота для соискателя: Комплекс по комнате 25 м² по полу (стены около 55–65 м²): ГКЛ, шпаклёвка, покраска и ламинат дадут по низу рынка около 22 000 – 32 000 лей за весь объём на 1–2 мастеров.\nОценка бота для клиента: Чётко расписан состав работ; адекватный рыночный бюджет за труд составит 900–1300 лей/м² по полу.\nВыгодность для соискателя: Высокая (хороший комплексный объём в одном помещении на 1,5–2 недели работы).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301104"
     }
   ]
 }
