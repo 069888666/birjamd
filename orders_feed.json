@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 11:58:24",
+  "updated_at": "2026-12-11 12:20:02",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 17419564,
+      "dt": "2026-12-11 12:17:58",
+      "title": "Am nevoie de santenhnic de schimbat stoiaku în apartament şi toate cumunicaţiile pin…",
+      "text": "Am nevoie de santenhnic de schimbat stoiaku în apartament şi toate cumunicaţiile pin la calorifere.",
+      "eval": "Бюджет не указан. Замена стояка в Кишинёве оценивается в 1200–2500 лей, а разводка труб к радиаторам — по 500–800 лей за точку (в среднем 3000–6000 лей за всю работу в зависимости от числа комнат).",
+      "above_market": "",
+      "viber_note": "Viber: Ivan, 12:17, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17419564"
+    },
     {
       "id": 94660847,
       "dt": "2026-12-11 11:46:30",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_97058407"
-    },
-    {
-      "id": 58533832,
-      "dt": "2026-11-29 23:43:49",
-      "title": "Электрик на осу нужен",
-      "text": "Электрик на осу нужен",
-      "eval": "Детали заказа и бюджет не указаны. В Кишинёве разовый вызов электрика для диагностики или мелкого ремонта стоит в среднем 300–600 лей, а при работе на полный день рыночная ставка мастера составляет около 1000–1500 лей.",
-      "above_market": "",
-      "viber_note": "Viber: Iurii, 23:43",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_58533832"
     }
   ]
 }
