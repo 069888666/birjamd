@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 14:56:47",
+  "updated_at": "2026-12-11 15:00:59",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 95247998,
+      "dt": "2026-12-11 15:00:13",
+      "title": "Salut 2 baieți din poșta veche pe mine la 7 dimineața de încărcat 2 dulapuri 120 lei…",
+      "text": "Salut 2 baieți din poșta veche pe mine la 7 dimineața de încărcat 2 dulapuri 120 lei ora [номер в кнопке Контакты]",
+      "eval": "Ставка 120 лей/час — по верхней границе рынка для грузчиков (80–120 лей/час). Так как объём разовый (2 шкафа на 7 утра), стоит заранее обговорить минималку за выезд (обычно от 200–250 лей на человека).",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *43",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95247998"
+    },
     {
       "id": 17946282,
       "dt": "2026-12-11 14:54:08",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76851092"
-    },
-    {
-      "id": 78301112,
-      "dt": "2026-11-30 09:37:00",
-      "title": "Buna ziua am nevoie de o doamnă sau domn la maleca. În orașul Călărași dar meșteri d…",
-      "text": "Buna ziua am nevoie de o doamnă sau domn la maleca. În orașul Călărași dar meșteri detalii la Nr [номер в кнопке Контакты]\n\nViber Dan 09:37 Лучшие строители Молдовы\n\nОценка бота для соискателя: Малярные работы в Калараше по низу рынка — от 90–140 лей/м² (шпаклёвка + покраска — от 150–200 лей/м²).\nОценка бота для клиента: Удобно найти мастера из Калараша или окрестностей без переплаты за транспорт из Кишинёва.\nВыгодность для соискателя: Средняя (хороший вариант для местных мастеров из Калараша).",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "",
-      "views": 2,
-      "has_phone": true,
-      "phone_preview": "+373 60 *** *01",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301112"
     }
   ]
 }
