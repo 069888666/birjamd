@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 06:19:36",
+  "updated_at": "2026-12-11 07:06:52",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 79708642,
+      "dt": "2026-12-11 07:05:09",
+      "title": "1baiat centru 800ziua",
+      "text": "1baiat centru 800ziua",
+      "eval": "Ставка 800 лей/день за подсобника в Центре соответствует среднему рынку Кишинёва (обычно 650–1000 лей/день). Перед выездом уточните тяжесть работы и длительность смены.",
+      "above_market": "",
+      "viber_note": "Viber: Alexandru, 07:05",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79708642"
+    },
     {
       "id": 99372471,
       "dt": "2026-12-11 00:19:13",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_26386127"
-    },
-    {
-      "id": 67386634,
-      "dt": "2026-11-29 08:23:56",
-      "title": "Здравствуйте, нужен плиточник",
-      "text": "Здравствуйте, нужен плиточник\nСрочно 🚨",
-      "eval": "Рыночная расценка на укладку плитки в Кишинёве составляет в среднем 250–380 лей/м² в зависимости от формата и подготовки основания. С учётом срочности перед выездом уточните объём работ: на мелкий заказ выгоднее договариваться на фиксированную ставку от 1000–1500 лей за выход.",
-      "above_market": "",
-      "viber_note": "Viber: Стас, 08:23, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67386634"
     }
   ]
 }
