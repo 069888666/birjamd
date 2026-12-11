@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 10:27:35",
+  "updated_at": "2026-12-11 11:48:50",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 94660847,
+      "dt": "2026-12-11 11:46:30",
+      "title": "Am nevoe deon baeat in centru urgent",
+      "text": "Am nevoe deon baeat in centru urgent",
+      "eval": "Срочный поиск подсобника или грузчика в Центре, задачи и бюджет не указаны. Рыночная ставка разнорабочего — 700–1000 лей/день (или 90–120 лей/час, за короткий срочный выезд — от 400 лей).",
+      "above_market": "",
+      "viber_note": "Viber: Nicu, 11:46",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_94660847"
+    },
     {
       "id": 84761656,
       "dt": "2026-12-11 10:05:11",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_58533832"
-    },
-    {
-      "id": 91238650,
-      "dt": "2026-11-29 22:14:15",
-      "title": "Hai băieți să facem curățenie",
-      "text": "Hai băieți să facem curățenie",
-      "eval": "В сообщении не указаны ни объём уборки, ни локация, ни предлагаемый бюджет. Справедливая рыночная оплата за уборку территории или вынос строймусора в Кишинёве составляет 80–120 лей/час либо 650–1000 лей за полный рабочий день.",
-      "above_market": "",
-      "viber_note": "Viber: Gheorghe Cojocaru, 22:14",
-      "views": 1,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91238650"
     }
   ]
 }
