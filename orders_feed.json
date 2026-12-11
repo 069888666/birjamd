@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-11 18:28:52",
+  "updated_at": "2026-12-11 19:16:59",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -32,7 +32,7 @@
       "eval": "Заказ на услуги электрика на один рабочий день, бюджет не указан. Рыночная ставка квалифицированного мастера составляет 1000–1600 лей/день либо сдельная оплата по точкам (уточняйте объём работ).",
       "above_market": "",
       "viber_note": "Viber: Liliana Cebanu, 16:55",
-      "views": 2,
+      "views": 3,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
