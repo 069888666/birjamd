@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-12 13:26:39",
+  "updated_at": "2026-12-12 14:14:23",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,25 @@
   ],
   "total": 400,
   "orders": [
+    {
+      "id": 88703166,
+      "dt": "2026-12-12 14:12:46",
+      "title": "Trebuie 3 băieți de dus un divan din masina la primul etaj. La ciocana, ora 6 .150 l…",
+      "text": "Trebuie 3 băieți de dus un divan din masina la primul etaj. La ciocana, ora 6 .150 lei.",
+      "eval": "Разовая подработка грузчикам на 15 минут. Если 150 лей каждому — адекватная ставка для тех, кто рядом на Чеканах (рынок мелкого выезда 150–250 лей/чел), если 150 лей на троих — слишком мало.",
+      "above_market": "",
+      "viber_note": "Viber: A S, 14:12",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_88703166"
+    },
     {
       "id": 55269744,
       "dt": "2026-12-12 11:37:29",
@@ -7604,25 +7623,6 @@
       "is_advertiser": false,
       "photos_count": 0,
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65038291"
-    },
-    {
-      "id": 42619385,
-      "dt": "2026-11-28 10:30:00",
-      "title": "Добрый день надо подключть электроплиту Евролюкс Кто может сделать",
-      "text": "Добрый день надо подключть электроплиту Евролюкс Кто может сделать\n\nОценка: подключение бытовой электроплиты к готовой силовой точке — бюджетный среднерыночный выезд электрика по Кишинёву составляет 350–500 лей за работу без материалов (если требуется тянуть отдельную линию от щитка — от 800–1200 лей).\nЧто хорошо для соискателя: чистая квартирная заявка на 30–40 минут без пыли, штробления и тяжёлого инструмента.\nЧто хорошо для заказчика: грамотная коммутация перемычек на клеммнике мастером бережёт новую технику и сохраняет гарантию производителя.\nВердикт: удобный быстрый заказ для электрика — заранее попросите фото розетки и клеммной колодки плиты, чтобы захватить нужную вилку и кабель.",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "Viber: Lidia, 10:30",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "tel_url": "",
-      "viber_url": "",
-      "whatsapp_url": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42619385"
     }
   ]
 }
