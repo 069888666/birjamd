@@ -751,15 +751,14 @@
   
   
   
-  
-  
   <!-- # HTML-ГЛАВА 2 | КЛИЕНТСКОЕ ЯДРО ВИТРИНЫ: БЕЗОПАСНОЕ ХРАНИЛИЩЕ IFRAME, ПОИСК RU↔RO, ПОДАЧА T611=3 И ПУЛЬС WEB_PING -->
   <!-- Концепция проекта: Участники, строители и заказчики — самые лучшие! -->
   <script>
     (function () {
       "use strict";
 
-      var DEFAULT_GATEWAY_URL = "https://script.google.com/macros/s/AKfycbxBKnqWy5gMeGJtXuNLl8hOL3651j_ChnSsfqx5kC9enVqEEVR2bXERFrqSdnAB0JjnPw/exec";
+      var DEFAULT_GATEWAY_URL = "https://script.google.com/macros/s/AKfycbwZlmOiWl2lxlOfNmVXF0z3HYhk0AL0KYmNPs3VX-EPVHSTXZRvsqqJs4-USikIuYvohg/exec";
+      var GITHUB_FEED_ABS_URL = "https://069888666.github.io/birjamd/orders_feed.json";
       var DEFAULT_BOT_USERNAME = "BirjaStroy_bot";
       var PAGE_CHUNK_SIZE = 30;
 
@@ -1022,11 +1021,11 @@
 
       function escapeHtml(s) {
         return String(s === null || s === undefined ? "" : s)
-          .replace(/&/g, "&")
-          .replace(/</g, "<")
-          .replace(/>/g, ">")
-          .replace(/"/g, """)
-          .replace(/'/g, "'");
+          .replace(/&/g, "\x26amp;")
+          .replace(/</g, "\x26lt;")
+          .replace(/>/g, "\x26gt;")
+          .replace(/"/g, "\x26quot;")
+          .replace(/'/g, "\x26#39;");
       }
 
       function encodeUtf8Base64Url(str) {
@@ -1040,20 +1039,50 @@
         }
       }
 
+      function fetchOrdersFeedWithFallback(bust) {
+        var hostLow = String((window.location && window.location.hostname) || "").toLowerCase();
+        var isGhHost = hostLow.indexOf("github.io") >= 0;
+        var urls = isGhHost
+          ? ["orders_feed.json?t=" + bust, GITHUB_FEED_ABS_URL + "?t=" + bust]
+          : [GITHUB_FEED_ABS_URL + "?t=" + bust, "orders_feed.json?t=" + bust];
+        var gw = STATE.gatewayUrl || DEFAULT_GATEWAY_URL;
+        if (gw && gw.indexOf("https://script.google.com/macros/s/") === 0) {
+          urls.push(gw + (gw.indexOf("?") >= 0 ? "&" : "?") + "action=public_orders_feed&t=" + bust);
+        }
+        var idx = 0;
+        function tryNext() {
+          if (idx >= urls.length) return Promise.reject(new Error("all_feeds_failed"));
+          var u = urls[idx++];
+          return fetch(u, { cache: "no-store" })
+            .then(function (resp) {
+              if (!resp.ok) throw new Error("HTTP " + resp.status);
+              return resp.json();
+            })
+            .then(function (data) {
+              if (!data || typeof data !== "object" || !Array.isArray(data.orders)) {
+                throw new Error("invalid_feed");
+              }
+              return data;
+            })
+            .catch(function () {
+              return tryNext();
+            });
+        }
+        return tryNext();
+      }
+
       // HTML-Глава 2, функция №01 из 04 в этой главе | Уникальный номер: 201
       function loadFeedAndApplyConfig() {
-        // Загружает orders_feed.json без кэширования, применяет живые ссылки бота/групп/шлюза,
-        // обновляет локализацию RU/RO и запускает фоновый пульс посетителей web_ping.
+        // Загружает orders_feed.json с резервными источниками (относительный путь GitHub Pages -> абсолютный URL -> шлюз /exec),
+        // применяет живые ссылки бота/групп/шлюза, обновляет локализацию RU/RO и запускает пульс посетителей web_ping.
         // Участники, строители и заказчики — самые лучшие!
         applyLanguageLabels();
-        var bustUrl = "orders_feed.json?t=" + Math.floor(Date.now() / 30000);
-        fetch(bustUrl, { cache: "no-store" })
-          .then(function (resp) {
-            if (!resp.ok) throw new Error("HTTP " + resp.status);
-            return resp.json();
-          })
+        startVisitorHeartbeat();
+        var bust = Math.floor(Date.now() / 20000);
+        fetchOrdersFeedWithFallback(bust)
           .then(function (feed) {
             if (!feed || typeof feed !== "object") return;
+            var prevGw = STATE.gatewayUrl;
             if (feed.gateway_url && String(feed.gateway_url).indexOf("https://script.google.com/macros/s/") === 0) {
               STATE.gatewayUrl = String(feed.gateway_url).trim();
             }
@@ -1121,12 +1150,13 @@
 
             applyLanguageLabels();
             filterAndRenderOrders(true);
-            startVisitorHeartbeat();
+            if (STATE.gatewayUrl !== prevGw) {
+              startVisitorHeartbeat();
+            }
           })
           .catch(function () {
             var cntEl = document.getElementById("ordersCounterText");
             if (cntEl) cntEl.textContent = I18N[STATE.lang].emptyTitle;
-            startVisitorHeartbeat();
           });
       }
       // Конец HTML-Глава 2, функция №01 из 04 в этой главе | Уникальный номер: 201C
@@ -1578,7 +1608,7 @@
             }
 
             safeStoreSet("birja_last_phone", phone373);
-            var authorName = String(nmEl ? nmEl.value : "").replace(/[\r\n<>]+/g, " ").trim().slice(0, 48);
+            var authorName = String(nmEl ? nmEl.value : "").replace(/[\r\n\x3c\x3e]+/g, " ").trim().slice(0, 48);
             var fullOrderText = authorName ? (rawBody + "\n(" + authorName + ")") : rawBody;
 
             if (subBtn) {
