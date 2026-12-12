@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "updated_at": "2026-12-12 13:25:13",
+  "updated_at": "2026-12-12 13:26:39",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
   "bot_url": "https://t.me/BirjaStroy_bot",
   "gateway_url": "https://script.google.com/macros/s/AKfycbwZlmOiWl2lxlOfNmVXF0z3HYhk0AL0KYmNPs3VX-EPVHSTXZRvsqqJs4-USikIuYvohg/exec",
   "public_site_url": "https://sites.google.com/view/birjamd/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0",
+  "github_pages_url": "https://069888666.github.io/birjamd/",
   "community_tg_url": "https://t.me/stroy373",
+  "community_tg_group_label": "Группа заказов @stroy373",
   "community_tg_folder_url": "",
   "community_viber_url": "https://invite.viber.com/?g2=AQAiP%2FBlCEC7Pk1pBXJFmQFzO%2BASgXwcgk%2BeGOnTM6jksIp6j91KAAa34Ba7HU0H",
+  "max_days": 30,
+  "collapse_chars": 320,
+  "form_max_per_hour": 2,
   "groups": [
     {
       "addr": "@stroy373",
       "title": "Лучшие Строители Молдовы",
       "url": "https://t.me/stroy373"
-    },
-    {
-      "addr": "@bookingmd",
-      "title": "КВАРТИРЫ В КИШИНЕВЕ ПОСУТОЧНО/ПОЧАСОВО",
-      "url": "https://t.me/bookingmd"
     }
   ],
-  "total": 350,
+  "total": 400,
   "orders": [
     {
       "id": 55269744,
@@ -36,9 +36,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55269744"
     },
     {
@@ -53,9 +55,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_22807479"
     },
     {
@@ -70,9 +74,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_23015218"
     },
     {
@@ -87,9 +93,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *58",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61547925"
     },
     {
@@ -104,9 +112,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37906817"
     },
     {
@@ -121,9 +131,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_45686660"
     },
     {
@@ -138,9 +150,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87538894"
     },
     {
@@ -155,9 +169,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35841299"
     },
     {
@@ -172,9 +188,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_98363885"
     },
     {
@@ -189,9 +207,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34316745"
     },
     {
@@ -206,9 +226,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *49",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_62944280"
     },
     {
@@ -223,9 +245,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17946282"
     },
     {
@@ -240,9 +264,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_22686889"
     },
     {
@@ -257,9 +283,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_83977383"
     },
     {
@@ -274,9 +302,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30504625"
     },
     {
@@ -291,9 +321,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_82346064"
     },
     {
@@ -308,9 +340,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44287694"
     },
     {
@@ -325,9 +359,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15799564"
     },
     {
@@ -342,9 +378,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19216000"
     },
     {
@@ -359,9 +397,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_36246804"
     },
     {
@@ -376,9 +416,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_36896961"
     },
     {
@@ -393,9 +435,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_43805650"
     },
     {
@@ -410,9 +454,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17419564"
     },
     {
@@ -427,9 +473,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_94660847"
     },
     {
@@ -444,9 +492,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_84761656"
     },
     {
@@ -461,9 +511,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_96652646"
     },
     {
@@ -478,9 +530,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *66",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_64081781"
     },
     {
@@ -495,9 +549,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30703630"
     },
     {
@@ -512,9 +568,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68107188"
     },
     {
@@ -529,9 +587,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73894986"
     },
     {
@@ -546,9 +606,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_39856594"
     },
     {
@@ -563,9 +625,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65678027"
     },
     {
@@ -580,9 +644,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_81856702"
     },
     {
@@ -597,9 +663,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30391364"
     },
     {
@@ -614,9 +682,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79708642"
     },
     {
@@ -631,9 +701,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_99372471"
     },
     {
@@ -648,9 +720,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_59370197"
     },
     {
@@ -665,9 +739,11 @@
       "has_phone": true,
       "phone_preview": "+373 67 *** *22",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "bot",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30144574"
     },
     {
@@ -682,9 +758,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_18865629"
     },
     {
@@ -699,9 +777,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *79",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_83904233"
     },
     {
@@ -716,9 +796,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91934426"
     },
     {
@@ -733,9 +815,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_25190760"
     },
     {
@@ -750,9 +834,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *28",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12608859"
     },
     {
@@ -767,9 +853,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63610310"
     },
     {
@@ -784,9 +872,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_24290677"
     },
     {
@@ -801,9 +891,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *46",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52238707"
     },
     {
@@ -818,9 +910,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_80457725"
     },
     {
@@ -835,9 +929,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *21",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19022111"
     },
     {
@@ -852,9 +948,11 @@
       "has_phone": true,
       "phone_preview": "+37379022216",
       "open_phone": "37379022216",
+      "tel_url": "tel:+37379022216",
+      "viber_url": "https://script.google.com/macros/s/AKfycbwZlmOiWl2lxlOfNmVXF0z3HYhk0AL0KYmNPs3VX-EPVHSTXZRvsqqJs4-USikIuYvohg/exec?action=viber_chat&phone=37379022216",
+      "whatsapp_url": "https://wa.me/37379022216",
       "is_advertiser": true,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68157905"
     },
     {
@@ -869,9 +967,11 @@
       "has_phone": true,
       "phone_preview": "+37379022216",
       "open_phone": "37379022216",
+      "tel_url": "tel:+37379022216",
+      "viber_url": "https://script.google.com/macros/s/AKfycbwZlmOiWl2lxlOfNmVXF0z3HYhk0AL0KYmNPs3VX-EPVHSTXZRvsqqJs4-USikIuYvohg/exec?action=viber_chat&phone=37379022216",
+      "whatsapp_url": "https://wa.me/37379022216",
       "is_advertiser": true,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79529495"
     },
     {
@@ -886,9 +986,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_16769365"
     },
     {
@@ -903,9 +1005,11 @@
       "has_phone": true,
       "phone_preview": "+373 61 *** *18",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73800067"
     },
     {
@@ -920,9 +1024,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_93864721"
     },
     {
@@ -937,9 +1043,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78607510"
     },
     {
@@ -954,9 +1062,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_10788379"
     },
     {
@@ -971,9 +1081,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *45",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_16105311"
     },
     {
@@ -988,9 +1100,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *46",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_38373344"
     },
     {
@@ -1005,9 +1119,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *94",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86938058"
     },
     {
@@ -1022,9 +1138,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *52",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_46660914"
     },
     {
@@ -1039,9 +1157,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73345661"
     },
     {
@@ -1056,9 +1176,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87375639"
     },
     {
@@ -1073,9 +1195,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *03",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_21379370"
     },
     {
@@ -1090,9 +1214,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *03",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_81568763"
     },
     {
@@ -1107,9 +1233,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44258672"
     },
     {
@@ -1124,9 +1252,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95242082"
     },
     {
@@ -1141,9 +1271,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_33692393"
     },
     {
@@ -1158,9 +1290,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55266555"
     },
     {
@@ -1175,9 +1309,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17501350"
     },
     {
@@ -1192,9 +1328,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *49",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87061213"
     },
     {
@@ -1209,9 +1347,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30768195"
     },
     {
@@ -1226,9 +1366,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *41",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_41665466"
     },
     {
@@ -1243,9 +1385,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_92695896"
     },
     {
@@ -1260,9 +1404,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29974920"
     },
     {
@@ -1277,9 +1423,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *53",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_51803237"
     },
     {
@@ -1294,9 +1442,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_13856639"
     },
     {
@@ -1311,9 +1461,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37358077"
     },
     {
@@ -1328,9 +1480,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17647115"
     },
     {
@@ -1345,9 +1499,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78224297"
     },
     {
@@ -1362,9 +1518,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61194157"
     },
     {
@@ -1379,9 +1537,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_27586782"
     },
     {
@@ -1396,9 +1556,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_70321701"
     },
     {
@@ -1413,9 +1575,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_71577291"
     },
     {
@@ -1430,9 +1594,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_69859130"
     },
     {
@@ -1447,9 +1613,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_32112456"
     },
     {
@@ -1464,9 +1632,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55807624"
     },
     {
@@ -1481,9 +1651,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44276625"
     },
     {
@@ -1498,9 +1670,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_92645492"
     },
     {
@@ -1515,9 +1689,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76725628"
     },
     {
@@ -1532,9 +1708,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *54",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_60826832"
     },
     {
@@ -1549,9 +1727,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79064362"
     },
     {
@@ -1566,9 +1746,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *17",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68059394"
     },
     {
@@ -1583,9 +1765,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *67",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95401999"
     },
     {
@@ -1600,9 +1784,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_77817205"
     },
     {
@@ -1617,9 +1803,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_93762187"
     },
     {
@@ -1634,9 +1822,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_99303547"
     },
     {
@@ -1651,9 +1841,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44964803"
     },
     {
@@ -1668,9 +1860,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17316510"
     },
     {
@@ -1685,9 +1879,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75572094"
     },
     {
@@ -1702,9 +1898,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_46672270"
     },
     {
@@ -1719,9 +1917,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89956280"
     },
     {
@@ -1736,9 +1936,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_58899668"
     },
     {
@@ -1753,9 +1955,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_58360229"
     },
     {
@@ -1770,9 +1974,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_17105528"
     },
     {
@@ -1787,9 +1993,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_36286534"
     },
     {
@@ -1804,9 +2012,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_18211414"
     },
     {
@@ -1821,9 +2031,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *56",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_20559541"
     },
     {
@@ -1838,9 +2050,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_84732886"
     },
     {
@@ -1855,9 +2069,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74464895"
     },
     {
@@ -1872,9 +2088,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86717404"
     },
     {
@@ -1889,9 +2107,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19833553"
     },
     {
@@ -1906,9 +2126,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_43985195"
     },
     {
@@ -1923,9 +2145,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *55",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_32621969"
     },
     {
@@ -1940,9 +2164,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12092950"
     },
     {
@@ -1957,9 +2183,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *58",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68083052"
     },
     {
@@ -1974,9 +2202,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_54019638"
     },
     {
@@ -1991,9 +2221,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *17",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37141823"
     },
     {
@@ -2008,9 +2240,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76595623"
     },
     {
@@ -2025,9 +2259,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_62738409"
     },
     {
@@ -2042,9 +2278,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_36674666"
     },
     {
@@ -2059,9 +2297,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89402751"
     },
     {
@@ -2076,9 +2316,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75290202"
     },
     {
@@ -2093,9 +2335,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_14383282"
     },
     {
@@ -2110,9 +2354,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_27310893"
     },
     {
@@ -2127,9 +2373,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37509312"
     },
     {
@@ -2144,9 +2392,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31649285"
     },
     {
@@ -2161,9 +2411,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_66836332"
     },
     {
@@ -2178,9 +2430,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72475403"
     },
     {
@@ -2195,9 +2449,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75918342"
     },
     {
@@ -2212,9 +2468,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48205917"
     },
     {
@@ -2229,9 +2487,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35824469"
     },
     {
@@ -2246,9 +2506,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *01",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72885412"
     },
     {
@@ -2263,9 +2525,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *11",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_43552403"
     },
     {
@@ -2280,9 +2544,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *18",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12046024"
     },
     {
@@ -2297,9 +2563,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61715738"
     },
     {
@@ -2314,9 +2582,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *39",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78942660"
     },
     {
@@ -2331,9 +2601,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *35",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35335866"
     },
     {
@@ -2348,9 +2620,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30023784"
     },
     {
@@ -2365,9 +2639,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_49192401"
     },
     {
@@ -2382,9 +2658,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_46903712"
     },
     {
@@ -2399,9 +2677,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *53",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30022814"
     },
     {
@@ -2416,9 +2696,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86126736"
     },
     {
@@ -2433,9 +2715,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_84619325"
     },
     {
@@ -2450,9 +2734,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_49322266"
     },
     {
@@ -2467,9 +2753,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37294058"
     },
     {
@@ -2484,9 +2772,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74983577"
     },
     {
@@ -2501,9 +2791,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_32434594"
     },
     {
@@ -2518,9 +2810,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91462837"
     },
     {
@@ -2535,9 +2829,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "viber",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_66514201"
     },
     {
@@ -2552,9 +2848,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65038194"
     },
     {
@@ -2569,9 +2867,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *12",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_69293270"
     },
     {
@@ -2586,9 +2886,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *48",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30340683"
     },
     {
@@ -2603,9 +2905,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *74",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74389881"
     },
     {
@@ -2620,9 +2924,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *01",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_32041021"
     },
     {
@@ -2637,9 +2943,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63234312"
     },
     {
@@ -2654,9 +2962,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31917557"
     },
     {
@@ -2671,9 +2981,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52303504"
     },
     {
@@ -2688,9 +3000,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_28471956"
     },
     {
@@ -2705,9 +3019,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79745096"
     },
     {
@@ -2722,9 +3038,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73920481"
     },
     {
@@ -2739,9 +3057,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42260274"
     },
     {
@@ -2756,9 +3076,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_90213018"
     },
     {
@@ -2773,9 +3095,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_33773802"
     },
     {
@@ -2790,9 +3114,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "999",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_51849203"
     },
     {
@@ -2807,9 +3133,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55413886"
     },
     {
@@ -2824,9 +3152,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *84",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_85383015"
     },
     {
@@ -2841,9 +3171,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65573787"
     },
     {
@@ -2858,9 +3190,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_49573010"
     },
     {
@@ -2875,9 +3209,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *24",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86433297"
     },
     {
@@ -2892,9 +3228,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_20266059"
     },
     {
@@ -2909,9 +3247,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68202292"
     },
     {
@@ -2926,9 +3266,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15794472"
     },
     {
@@ -2943,9 +3285,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_49371682"
     },
     {
@@ -2960,9 +3304,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15508867"
     },
     {
@@ -2977,9 +3323,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65362877"
     },
     {
@@ -2994,9 +3342,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_82504719"
     },
     {
@@ -3011,9 +3361,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_64183927"
     },
     {
@@ -3028,9 +3380,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42816593"
     },
     {
@@ -3045,9 +3399,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_80781435"
     },
     {
@@ -3062,9 +3418,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_69482037"
     },
     {
@@ -3079,9 +3437,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *36",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_16683798"
     },
     {
@@ -3096,9 +3456,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *81",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78425311"
     },
     {
@@ -3113,9 +3475,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *73",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56842027"
     },
     {
@@ -3130,9 +3494,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31759468"
     },
     {
@@ -3147,9 +3513,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_57672954"
     },
     {
@@ -3164,9 +3532,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_25289688"
     },
     {
@@ -3181,9 +3551,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86420915"
     },
     {
@@ -3198,9 +3570,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72332153"
     },
     {
@@ -3215,9 +3589,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_53917284"
     },
     {
@@ -3232,9 +3608,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72048591"
     },
     {
@@ -3249,9 +3627,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_18639402"
     },
     {
@@ -3266,9 +3646,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_96664668"
     },
     {
@@ -3283,9 +3665,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_47291836"
     },
     {
@@ -3300,9 +3684,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67108181"
     },
     {
@@ -3317,9 +3703,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95104728"
     },
     {
@@ -3334,9 +3722,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *81",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91885497"
     },
     {
@@ -3351,9 +3741,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34685586"
     },
     {
@@ -3368,9 +3760,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63829104"
     },
     {
@@ -3385,9 +3779,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *55",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89905170"
     },
     {
@@ -3402,9 +3798,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_83503146"
     },
     {
@@ -3419,9 +3817,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *60",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_98154091"
     },
     {
@@ -3436,9 +3836,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_84019375"
     },
     {
@@ -3453,9 +3855,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *85",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44321028"
     },
     {
@@ -3470,9 +3874,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_53342796"
     },
     {
@@ -3487,9 +3893,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *59",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73581559"
     },
     {
@@ -3504,9 +3912,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *98",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55402149"
     },
     {
@@ -3521,9 +3931,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_80342026"
     },
     {
@@ -3538,9 +3950,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56283941"
     },
     {
@@ -3555,9 +3969,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_71940582"
     },
     {
@@ -3572,9 +3988,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72180064"
     },
     {
@@ -3589,9 +4007,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_38626697"
     },
     {
@@ -3606,9 +4026,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_86907954"
     },
     {
@@ -3623,9 +4045,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *57",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_60548845"
     },
     {
@@ -3640,9 +4064,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_22275715"
     },
     {
@@ -3657,9 +4083,11 @@
       "has_phone": true,
       "phone_preview": "+373 67 *** *22",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_90304215"
     },
     {
@@ -3674,9 +4102,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29443707"
     },
     {
@@ -3691,9 +4121,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *03",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30643289"
     },
     {
@@ -3708,9 +4140,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *03",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_62010662"
     },
     {
@@ -3725,9 +4159,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63223440"
     },
     {
@@ -3742,9 +4178,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_80545204"
     },
     {
@@ -3759,9 +4197,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *64",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52004954"
     },
     {
@@ -3776,9 +4216,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_21349794"
     },
     {
@@ -3793,9 +4235,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_27519408"
     },
     {
@@ -3810,9 +4254,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_88430900"
     },
     {
@@ -3827,9 +4273,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_60284937"
     },
     {
@@ -3844,9 +4292,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_83950271"
     },
     {
@@ -3861,9 +4311,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *44",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_50430288"
     },
     {
@@ -3878,9 +4330,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_47392122"
     },
     {
@@ -3895,9 +4349,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61767814"
     },
     {
@@ -3912,9 +4368,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74004874"
     },
     {
@@ -3929,9 +4387,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_14729583"
     },
     {
@@ -3946,9 +4406,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_26518827"
     },
     {
@@ -3963,9 +4425,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52839164"
     },
     {
@@ -3980,9 +4444,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_50060918"
     },
     {
@@ -3997,9 +4463,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76402915"
     },
     {
@@ -4014,9 +4482,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68315094"
     },
     {
@@ -4031,9 +4501,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_60554942"
     },
     {
@@ -4048,9 +4520,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_39184726"
     },
     {
@@ -4065,9 +4539,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_93423343"
     },
     {
@@ -4082,9 +4558,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_46092835"
     },
     {
@@ -4099,9 +4577,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *57",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56386254"
     },
     {
@@ -4116,9 +4596,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63126770"
     },
     {
@@ -4133,9 +4615,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_88516349"
     },
     {
@@ -4150,9 +4634,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *53",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_98413371"
     },
     {
@@ -4167,9 +4653,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *18",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19331543"
     },
     {
@@ -4184,9 +4672,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67639030"
     },
     {
@@ -4201,9 +4691,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63074928"
     },
     {
@@ -4218,9 +4710,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *51",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35160896"
     },
     {
@@ -4235,9 +4729,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *19",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72501341"
     },
     {
@@ -4252,9 +4748,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29894342"
     },
     {
@@ -4269,9 +4767,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_45902817"
     },
     {
@@ -4286,9 +4786,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42279886"
     },
     {
@@ -4303,9 +4805,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74193682"
     },
     {
@@ -4320,9 +4824,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_70258676"
     },
     {
@@ -4337,9 +4843,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_26859401"
     },
     {
@@ -4354,9 +4862,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *00",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30739306"
     },
     {
@@ -4371,9 +4881,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *53",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_70931922"
     },
     {
@@ -4388,9 +4900,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_30622096"
     },
     {
@@ -4405,9 +4919,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_70723205"
     },
     {
@@ -4422,9 +4938,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *87",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_82987699"
     },
     {
@@ -4439,9 +4957,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_64030348"
     },
     {
@@ -4456,9 +4976,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_90427163"
     },
     {
@@ -4473,9 +4995,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *52",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_21555548"
     },
     {
@@ -4490,9 +5014,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42581385"
     },
     {
@@ -4507,9 +5033,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_57381946"
     },
     {
@@ -4524,9 +5052,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_62539041"
     },
     {
@@ -4541,9 +5071,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19463827"
     },
     {
@@ -4558,9 +5090,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_82715394"
     },
     {
@@ -4575,9 +5109,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_41322672"
     },
     {
@@ -4592,9 +5128,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_64920518"
     },
     {
@@ -4609,9 +5147,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78069750"
     },
     {
@@ -4626,9 +5166,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91686272"
     },
     {
@@ -4643,9 +5185,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31648295"
     },
     {
@@ -4660,9 +5204,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_64287925"
     },
     {
@@ -4677,9 +5223,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42168395"
     },
     {
@@ -4694,9 +5242,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *29",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_95974940"
     },
     {
@@ -4711,9 +5261,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *29",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87446446"
     },
     {
@@ -4728,9 +5280,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *29",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79532112"
     },
     {
@@ -4745,9 +5299,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37807853"
     },
     {
@@ -4762,9 +5318,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_80508006"
     },
     {
@@ -4779,9 +5337,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_43850912"
     },
     {
@@ -4796,9 +5356,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_69160607"
     },
     {
@@ -4813,9 +5375,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_16719288"
     },
     {
@@ -4830,9 +5394,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *29",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35240608"
     },
     {
@@ -4847,9 +5413,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *29",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31130449"
     },
     {
@@ -4864,9 +5432,11 @@
       "has_phone": true,
       "phone_preview": "+373 79 *** *75",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_31948693"
     },
     {
@@ -4881,9 +5451,11 @@
       "has_phone": true,
       "phone_preview": "+373 67 *** *83",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_43210754"
     },
     {
@@ -4898,9 +5470,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_10259326"
     },
     {
@@ -4915,9 +5489,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72619045"
     },
     {
@@ -4932,9 +5508,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_15948372"
     },
     {
@@ -4949,9 +5527,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_53572093"
     },
     {
@@ -4966,9 +5546,11 @@
       "has_phone": true,
       "phone_preview": "+373 67 *** *07",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_72634426"
     },
     {
@@ -4983,9 +5565,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_69869897"
     },
     {
@@ -5000,9 +5584,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_68203941"
     },
     {
@@ -5017,9 +5603,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *55",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12553381"
     },
     {
@@ -5034,9 +5622,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_82647034"
     },
     {
@@ -5051,9 +5641,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_94728156"
     },
     {
@@ -5068,9 +5660,11 @@
       "has_phone": true,
       "phone_preview": "+373 67 *** *57",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_18474863"
     },
     {
@@ -5085,9 +5679,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55316086"
     },
     {
@@ -5102,9 +5698,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_36174829"
     },
     {
@@ -5119,9 +5717,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_23945662"
     },
     {
@@ -5136,9 +5736,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_50937281"
     },
     {
@@ -5153,9 +5755,11 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *87",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_45962194"
     },
     {
@@ -5170,9 +5774,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_11667005"
     },
     {
@@ -5187,9 +5793,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_83462059"
     },
     {
@@ -5204,9 +5812,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44983367"
     },
     {
@@ -5221,9 +5831,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_25819473"
     },
     {
@@ -5238,9 +5850,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_44987261"
     },
     {
@@ -5255,9 +5869,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_23267287"
     },
     {
@@ -5272,9 +5888,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_13752371"
     },
     {
@@ -5289,9 +5907,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_79305164"
     },
     {
@@ -5306,9 +5926,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35042439"
     },
     {
@@ -5323,9 +5945,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_41950827"
     },
     {
@@ -5340,9 +5964,11 @@
       "has_phone": true,
       "phone_preview": "+373 68 *** *22",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_70896819"
     },
     {
@@ -5357,9 +5983,11 @@
       "has_phone": true,
       "phone_preview": "+373 69 *** *77",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37988882"
     },
     {
@@ -5374,9 +6002,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *53",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_28817946"
     },
     {
@@ -5391,9 +6021,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *53",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_75041347"
     },
     {
@@ -5408,9 +6040,11 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *55",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_40393197"
     },
     {
@@ -5425,26 +6059,30 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48962170"
     },
     {
       "id": 78301128,
       "dt": "2026-11-30 19:15:00",
       "title": "Am nevoie de reparație la cheie ! 2 3 băieți la obiect 12 mp reparație la cheie Sant…",
-      "text": "Am nevoie de reparație la cheie ! 2 3 băieți la obiect 12 mp reparație la cheie Santehnica electrica malearca vopsire montaj tehnică mobilă etc Ciocana\n\nViber Maxim Chetrușca 19:15 Лучшие строители Молдовы\n\nОценка бота для соискателя: Полный ремонт под ключ малогабаритного объекта 12 м² (смарт-студия / кухня-санузел) с инженерией и сборкой мебели на Чеканах — по низу рынка от 20 000 до 32 000 лей за комплекс работ.\nОценка бота для клиента: На площади 12 м² с сантехникой и электрикой цена за м² по полу всегда выше стандартной квартирной (от 140–220 €/м² за труд), при этом 3 мастерам там будет тесно — оптимально 1–2 универсала.\nВыгодность для соискателя: Средняя / Высокая (высокая плотность дорогих узлов на малом метраже, лучше заходить вдвоём, чтобы не делить чек на троих).",
-      "eval": "",
+      "text": "Am nevoie de reparație la cheie ! 2 3 băieți la obiect 12 mp reparație la cheie Santehnica electrica malearca vopsire montaj tehnică mobilă etc Ciocana\n\nViber Maxim Chetrușca 19:15 Лучшие строители Молдовы",
+      "eval": "Полный ремонт под ключ малогабаритного объекта 12 м² (смарт-студия / кухня-санузел) с инженерией и сборкой мебели на Чеканах — по низу рынка от 20 000 до 32 000 лей за комплекс работ. Оценка бота для клиента: На площади 12 м² с сантехникой и электрикой цена за м² по полу всегда выше стандартной квартирной (от 140–220 €/м² за труд), при эт",
       "above_market": "",
       "viber_note": "",
       "views": 0,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301128"
     },
     {
@@ -5459,9 +6097,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67294183"
     },
     {
@@ -5476,9 +6116,11 @@
       "has_phone": true,
       "phone_preview": "+373 76 *** *51",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_11282977"
     },
     {
@@ -5493,26 +6135,30 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_96525928"
     },
     {
       "id": 78301127,
       "dt": "2026-11-30 18:53:00",
       "title": "Am nevoie de o echipă de 3 băieți care știu să facă canalizare plătit la metru linia…",
-      "text": "Am nevoie de o echipă de 3 băieți care știu să facă canalizare plătit la metru liniar pe mult timp\n\nViber Cristian 18:53 Лучшие строители Молдовы\n\nОценка бота для соискателя: Наружная канализация с оплатой за погонный метр на длительный срок (при механизированной копке укладка/подушка/монтаж — от 120–250 лей/п.м., с ручной копкой — от 350–600 лей/п.м.).\nОценка бота для клиента: Сдельная оплата за погонаж защищает бюджет заказчика от простоев и мотивирует звено на объём.\nВыгодность для соискателя: Высокая (длительный объём для сработанной тройки со сдельной выработкой выше дневной ставки).",
-      "eval": "",
+      "text": "Am nevoie de o echipă de 3 băieți care știu să facă canalizare plătit la metru liniar pe mult timp\n\nViber Cristian 18:53 Лучшие строители Молдовы",
+      "eval": "Наружная канализация с оплатой за погонный метр на длительный срок (при механизированной копке укладка/подушка/монтаж — от 120–250 лей/п.м., с ручной копкой — от 350–600 лей/п.м.). Оценка бота для клиента: Сдельная оплата за погонаж защищает бюджет заказчика от простоев и мотивирует звено на объём. Выгодность для соискателя: Высокая (длит",
       "above_market": "",
       "viber_note": "",
       "views": 2,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301127"
     },
     {
@@ -5527,9 +6173,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_18736492"
     },
     {
@@ -5544,26 +6192,30 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_59617505"
     },
     {
       "id": 78301126,
       "dt": "2026-11-30 18:49:00",
       "title": "Am nevoie de 2 băieți pentru maine la scos niște vechituri dintr-un apartament",
-      "text": "Am nevoie de 2 băieți pentru maine la scos niște vechituri dintr-un apartament\n\nViber Maxim Chetrușca 18:49 Лучшие строители Молдовы\n\nОценка бота для соискателя: Вынос старой мебели и хлама из квартиры — по рынку 600–800 лей/чел за полдня-день (или почасово 120–150 лей/час на грузчика в зависимости от этажа и лифта).\nОценка бота для клиента: Разовый демонтаж/вынос силами двух подсобников обойдётся в 1000–1600 лей за труд.\nВыгодность для соискателя: Средняя (простая понятная подработка, обычно закрывается быстрее полной смены).",
-      "eval": "",
+      "text": "Am nevoie de 2 băieți pentru maine la scos niște vechituri dintr-un apartament\n\nViber Maxim Chetrușca 18:49 Лучшие строители Молдовы",
+      "eval": "Вынос старой мебели и хлама из квартиры — по рынку 600–800 лей/чел за полдня-день (или почасово 120–150 лей/час на грузчика в зависимости от этажа и лифта). Оценка бота для клиента: Разовый демонтаж/вынос силами двух подсобников обойдётся в 1000–1600 лей за труд. Выгодность для соискателя: Средняя (простая понятная подработка, обычно закр",
       "above_market": "",
       "viber_note": "",
       "views": 2,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301126"
     },
     {
@@ -5578,9 +6230,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_54082931"
     },
     {
@@ -5595,43 +6249,49 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_92615048"
     },
     {
       "id": 78301125,
       "dt": "2026-11-30 18:24:00",
       "title": "Caut electric urgent pe azi seara.s.Riscanovca",
-      "text": "Caut electric urgent pe azi seara.s.Riscanovca\n\nViber A.G 18:24 Лучшие строители Молдовы\n\nОценка бота для соискателя: Срочный вечерний аварийный выезд электрика на Рышкановку оценивается по рынку от 500–800 лей за выезд и диагностику + устранение неисправности (итого 700–1200 лей за 1–2 часа).\nОценка бота для клиента: За вечернюю срочность действует повышенный тариф аварийного вызова.\nВыгодность для соискателя: Высокая (быстрый вечерний заработок для мастера рядом с Рышкановкой).",
-      "eval": "",
+      "text": "Caut electric urgent pe azi seara.s.Riscanovca\n\nViber A.G 18:24 Лучшие строители Молдовы",
+      "eval": "Срочный вечерний аварийный выезд электрика на Рышкановку оценивается по рынку от 500–800 лей за выезд и диагностику + устранение неисправности (итого 700–1200 лей за 1–2 часа). Оценка бота для клиента: За вечернюю срочность действует повышенный тариф аварийного вызова. Выгодность для соискателя: Высокая (быстрый вечерний заработок для мас",
       "above_market": "",
       "viber_note": "",
       "views": 0,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301125"
     },
     {
       "id": 78301124,
       "dt": "2026-11-30 18:16:00",
       "title": "Bună ziua! Am câteva uși din MDF la care s-a deteriorat pelicula după un incendiu. A…",
-      "text": "Bună ziua! Am câteva uși din MDF la care s-a deteriorat pelicula după un incendiu. Aș vrea să le păstrez căci doar pelicula a avut de suferit iar tocurile/cutiile vechi au fost deja demontate. Dacă sunt pe aici meșteri să-mi spună dacă e posibil de scos pelicula veche și a aplica una nouă? Puteți face și monta tocuri/ cutiile noi, în aceeași nuanță, potrivite pe ușile existente? Si care as fi prețul pentru reînfolierea unei uși, pentru toc/ cutie și pentru montaj. Mulțumesc!\n\nViber Marina Focsa ☯️ 18:16 Лучшие строители Молдовы\n\nОценка бота для соискателя: Снятие обгоревшей ПВХ-плёнки, реставрация/покраска или перетяжка полотен + изготовление новых коробок в тон и монтаж выйдут от 1800–2800 лей за дверь.\nОценка бота для клиента: Восстановление МДФ после пожара с индивидуальным изготовлением коробок часто выходит по цене новых бюджетных дверей МДФ (2500–3500 лей в сборе).\nВыгодность для соискателя: Низкая / Средняя (нестандартный трудоёмкий заказ с запахом гари и риском рекламаций — выгодно только реставраторам и столярным цехам при высокой наценке).",
-      "eval": "",
+      "text": "Bună ziua! Am câteva uși din MDF la care s-a deteriorat pelicula după un incendiu. Aș vrea să le păstrez căci doar pelicula a avut de suferit iar tocurile/cutiile vechi au fost deja demontate. Dacă sunt pe aici meșteri să-mi spună dacă e posibil de scos pelicula veche și a aplica una nouă? Puteți face și monta tocuri/ cutiile noi, în aceeași nuanță, potrivite pe ușile existente? Si care as fi prețul pentru reînfolierea unei uși, pentru toc/ cutie și pentru montaj. Mulțumesc!\n\nViber Marina Focsa ☯️ 18:16 Лучшие строители Молдовы",
+      "eval": "Снятие обгоревшей ПВХ-плёнки, реставрация/покраска или перетяжка полотен + изготовление новых коробок в тон и монтаж выйдут от 1800–2800 лей за дверь. Оценка бота для клиента: Восстановление МДФ после пожара с индивидуальным изготовлением коробок часто выходит по цене новых бюджетных дверей МДФ (2500–3500 лей в сборе). Выгодность для соис",
       "above_market": "",
       "viber_note": "",
       "views": 0,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301124"
     },
     {
@@ -5646,9 +6306,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37491628"
     },
     {
@@ -5663,9 +6325,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_12013380"
     },
     {
@@ -5680,9 +6344,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_85027394"
     },
     {
@@ -5697,9 +6363,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_58536706"
     },
     {
@@ -5714,26 +6382,30 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_11719519"
     },
     {
       "id": 78301121,
       "dt": "2026-11-30 16:49:00",
       "title": "Требуются бетонщики на небольшой объем работ",
-      "text": "Требуются бетонщики на небольшой объем работ\n\nViber Иван 16:49 Лучшие строители Молдовы\n\nОценка бота для соискателя: Бетонные работы на малом объёме считаются не по кубатуре, а с минимальной ставкой за выход — от 1000–1300 лей/день на человека (или от 900–1200 лей/м³ при готовом бетоне).\nОценка бота для клиента: На малый объём сложнее найти бригаду по стандартной кубатуре — придётся платить за смену или фиксированную сумму за узел.\nВыгодность для соискателя: Средняя (подходит как быстрая подработка на 1–2 дня между крупными объектами).",
-      "eval": "",
+      "text": "Требуются бетонщики на небольшой объем работ\n\nViber Иван 16:49 Лучшие строители Молдовы",
+      "eval": "Бетонные работы на малом объёме считаются не по кубатуре, а с минимальной ставкой за выход — от 1000–1300 лей/день на человека (или от 900–1200 лей/м³ при готовом бетоне). Оценка бота для клиента: На малый объём сложнее найти бригаду по стандартной кубатуре — придётся платить за смену или фиксированную сумму за узел. Выгодность для соиска",
       "above_market": "",
       "viber_note": "",
       "views": 1,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301121"
     },
     {
@@ -5748,9 +6420,11 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_61849205"
     },
     {
@@ -5765,26 +6439,30 @@
       "has_phone": true,
       "phone_preview": "+373 78 *** *55",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_71671068"
     },
     {
       "id": 78301120,
       "dt": "2026-11-30 16:47:00",
       "title": "Căutăm tâmplari cu experiență prelucrarea lemnul masiv, facem scaune🪑și mese, atelie…",
-      "text": "Căutăm tâmplari cu experiență prelucrarea lemnul masiv, facem scaune🪑și mese, atelierul se află în Sireț, salariu de la 15 000 mii și poate crește în funcție de experiență. Pentru detalii apelați [номер в кнопке Контакты]\n\nViber TRUSTERA 16:47 Лучшие строители Молдовы\n\nОценка бота для соискателя: Зарплата от 15 000 лей/мес для опытного столяра по массиву с учётом проезда в Сирец — по нижней границе рынка (опытные мебельщики по массиву в Кишинёве получают 18 000 – 25 000 лей).\nОценка бота для клиента: Для цеха в пригороде стартовая планка от 15 000 лей экономна, но опытные мастера будут просить пересмотр вверх сразу после пробы.\nВыгодность для соискателя: Средняя (постоянная работа в цеху круглый год, особенно удобно жителям Сиреца, Гидигича и Страшенского направления).",
-      "eval": "",
+      "text": "Căutăm tâmplari cu experiență prelucrarea lemnul masiv, facem scaune🪑și mese, atelierul se află în Sireț, salariu de la 15 000 mii și poate crește în funcție de experiență. Pentru detalii apelați [номер в кнопке Контакты]\n\nViber TRUSTERA 16:47 Лучшие строители Молдовы",
+      "eval": "Зарплата от 15 000 лей/мес для опытного столяра по массиву с учётом проезда в Сирец — по нижней границе рынка (опытные мебельщики по массиву в Кишинёве получают 18 000 – 25 000 лей). Оценка бота для клиента: Для цеха в пригороде стартовая планка от 15 000 лей экономна, но опытные мастера будут просить пересмотр вверх сразу после пробы. Вы",
       "above_market": "",
       "viber_note": "",
       "views": 0,
       "has_phone": true,
       "phone_preview": "+373 78 *** *55",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301120"
     },
     {
@@ -5799,9 +6477,11 @@
       "has_phone": true,
       "phone_preview": "+373 67 *** *57",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_28859227"
     },
     {
@@ -5816,26 +6496,30 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_66684513"
     },
     {
       "id": 78301119,
       "dt": "2026-11-30 15:45:00",
       "title": "Salutare Caut echipa la construit un gard la Vulcănești Este loc de trai hrană tot S…",
-      "text": "Salutare Caut echipa la construit un gard la Vulcănești Este loc de trai hrană tot Sunați și ne înțelegem la acest număr [номер в кнопке Контакты]\n\nViber Tehnica Agricola Buna 15:45 Лучшие строители Молдовы\n\nОценка бота для соискателя: Строительство забора на выезде в Вулканештах с полным обеспечением (жильё + питание); сдельная оплата зависит от материала (кладка/бетон/профнастил — от 350–700 лей/п.м. или от 800–1000 лей/день).\nОценка бота для клиента: Предоставление жилья и еды расширяет круг поиска бригад за пределы южного региона.\nВыгодность для соискателя: Средняя (отсутствие бытовых расходов на выезде, но выгодность зависит от итоговой расценки за погонаж).",
-      "eval": "",
+      "text": "Salutare Caut echipa la construit un gard la Vulcănești Este loc de trai hrană tot Sunați și ne înțelegem la acest număr [номер в кнопке Контакты]\n\nViber Tehnica Agricola Buna 15:45 Лучшие строители Молдовы",
+      "eval": "Строительство забора на выезде в Вулканештах с полным обеспечением (жильё + питание); сдельная оплата зависит от материала (кладка/бетон/профнастил — от 350–700 лей/п.м. или от 800–1000 лей/день). Оценка бота для клиента: Предоставление жилья и еды расширяет круг поиска бригад за пределы южного региона. Выгодность для соискателя: Средняя ",
       "above_market": "",
       "viber_note": "",
       "views": 0,
       "has_phone": true,
       "phone_preview": "+373 67 *** *45",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301119"
     },
     {
@@ -5850,26 +6534,30 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *50",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_55738267"
     },
     {
       "id": 78301118,
       "dt": "2026-11-30 15:42:00",
       "title": "Caut băieți la desfăcut motoare și alumin achit 700 ziua + mîncare Obligatoriu să po…",
-      "text": "Caut băieți la desfăcut motoare și alumin achit 700 ziua + mîncare Obligatoriu să poata lucra cu bulgarca Sunați la acest număr [номер в кнопке Контакты] Lucru se alfa strada Doina 199\n\nViber Tehnica Agricola Buna 15:42 Лучшие строители Молдовы\n\nОценка бота для соискателя: 700 лей/день + бесплатное питание за разборку двигателей и резку алюминия болгаркой (эквивалент ~800 лей чистыми).\nОценка бота для клиента: Оптимальная базовая ставка для сортировки и разборки металла с бонусом в виде обеда.\nВыгодность для соискателя: Средняя (грязная и травмоопасная работа с болгаркой, но наличие питания выравнивает ставку по низу рынка).",
-      "eval": "",
+      "text": "Caut băieți la desfăcut motoare și alumin achit 700 ziua + mîncare Obligatoriu să poata lucra cu bulgarca Sunați la acest număr [номер в кнопке Контакты] Lucru se alfa strada Doina 199\n\nViber Tehnica Agricola Buna 15:42 Лучшие строители Молдовы",
+      "eval": "700 лей/день + бесплатное питание за разборку двигателей и резку алюминия болгаркой (эквивалент ~800 лей чистыми). Оценка бота для клиента: Оптимальная базовая ставка для сортировки и разборки металла с бонусом в виде обеда. Выгодность для соискателя: Средняя (грязная и травмоопасная работа с болгаркой, но наличие питания выравнивает став",
       "above_market": "",
       "viber_note": "",
       "views": 1,
       "has_phone": true,
       "phone_preview": "+373 60 *** *50",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301118"
     },
     {
@@ -5884,26 +6572,30 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *50",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_51365832"
     },
     {
       "id": 78301117,
       "dt": "2026-11-30 13:42:00",
       "title": "salutare grup am nevoie de băieți în construcții la fațade ventilate România Bucureș…",
-      "text": "salutare grup am nevoie de băieți în construcții la fațade ventilate România București mai multe detalii le discutăm în privat am nevoie după sărbătorile de iarnă\n\nViber Costin 13:42 Лучшие строители Молдовы\n\nОценка бота для соискателя: Вентилируемые фасады в Бухаресте приносят мастерам в среднем 1500–2200 €/мес (в зависимости от выработки за м² и предоставления жилья).\nОценка бота для клиента: Заблаговременный набор людей на январь позволяет спокойно сформировать бригаду без срочной переплаты.\nВыгодность для соискателя: Средняя (близкая локация — Румыния, старт после зимних праздников, но нет конкретики по расценкам за м²).",
-      "eval": "",
+      "text": "salutare grup am nevoie de băieți în construcții la fațade ventilate România București mai multe detalii le discutăm în privat am nevoie după sărbătorile de iarnă\n\nViber Costin 13:42 Лучшие строители Молдовы",
+      "eval": "Вентилируемые фасады в Бухаресте приносят мастерам в среднем 1500–2200 €/мес (в зависимости от выработки за м² и предоставления жилья). Оценка бота для клиента: Заблаговременный набор людей на январь позволяет спокойно сформировать бригаду без срочной переплаты. Выгодность для соискателя: Средняя (близкая локация — Румыния, старт после зи",
       "above_market": "",
       "viber_note": "",
       "views": 0,
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301117"
     },
     {
@@ -5918,9 +6610,11 @@
       "has_phone": true,
       "phone_preview": "+373 67 *** *45",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42788178"
     },
     {
@@ -5935,26 +6629,30 @@
       "has_phone": true,
       "phone_preview": "+373 60 *** *05",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_51955259"
     },
     {
       "id": 78301116,
       "dt": "2026-11-30 13:04:00",
       "title": "Căutăm echipe de montare borduri mari, sectorul Botanica, mun. Chișinău. Pentru deta…",
-      "text": "Căutăm echipe de montare borduri mari, sectorul Botanica, mun. Chișinău. Pentru detalii, apelați Tel: [номер в кнопке Контакты]\n\nViber Dumitrița SVM 13:04 Лучшие строители Молдовы\n\nОценка бота для соискателя: Установка дорожного бордюра по рынку Кишинёва оценивается от 90–140 лей/п.м. за труд бригады (при подаче спецтехникой).\nОценка бота для клиента: Прямой поиск готовых бригад на объём от стройкомпании на Ботанике.\nВыгодность для соискателя: Средняя / Высокая (выгодно для сработанных звеньев при больших погонных объёмах и своевременной подаче бетона/бордюра).",
-      "eval": "",
+      "text": "Căutăm echipe de montare borduri mari, sectorul Botanica, mun. Chișinău. Pentru detalii, apelați Tel: [номер в кнопке Контакты]\n\nViber Dumitrița SVM 13:04 Лучшие строители Молдовы",
+      "eval": "Установка дорожного бордюра по рынку Кишинёва оценивается от 90–140 лей/п.м. за труд бригады (при подаче спецтехникой). Оценка бота для клиента: Прямой поиск готовых бригад на объём от стройкомпании на Ботанике. Выгодность для соискателя: Средняя / Высокая (выгодно для сработанных звеньев при больших погонных объёмах и своевременной подач",
       "above_market": "",
       "viber_note": "",
       "views": 1,
       "has_phone": true,
       "phone_preview": "+373 60 *** *05",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301116"
     },
     {
@@ -5969,10 +6667,962 @@
       "has_phone": false,
       "phone_preview": "",
       "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
       "is_advertiser": false,
       "photos_count": 0,
-      "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48220587"
+    },
+    {
+      "id": 78301115,
+      "dt": "2026-11-30 12:49:00",
+      "title": "Требуется сантехник для запрессовки повреждённых труб тёплого пола из сшитого полиэт…",
+      "text": "Требуется сантехник для запрессовки повреждённых труб тёплого пола из сшитого полиэтилена . Также необходимо будет выполнить монтаж канализационной трубы (диаметр 50), монтаж магнитного фильтра , опрессовка системы.\n\nViber Евгений 12:49 Лучшие строители Молдовы",
+      "eval": "Аксиальная запрессовка муфт с экспандером, монтаж канализации Ø50, магнитного фильтра и опрессовка — квалифицированный выезд на 2000–3500 лей за работу. Оценка бота для клиента: Грамотное ТЗ; поиск частного сантехника с профильным инструментом обойдётся дешевле вызова крупной сервисной фирмы. Выгодность для соискателя: Высокая (высокомарж",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301115"
+    },
+    {
+      "id": 29584716,
+      "dt": "2026-11-30 12:49:00",
+      "title": "Требуется сантехник для запрессовки повреждённых труб тёплого пола из сшитого полиэт…",
+      "text": "Требуется сантехник для запрессовки повреждённых труб тёплого пола из сшитого полиэтилена. Также необходимо будет выполнить монтаж канализационной трубы (диаметр 50), монтаж магнитного фильтра, опрессовка системы.\n\nЕвгений, 12:49 — Лучшие строители Кишинева",
+      "eval": "👷 Для соискателя: хороший профильный заказ для сантехника со своим пресс-инструментом под PEX и ручным опрессовщиком. 💼 Для заказчика: грамотное и подробное техзадание сразу отсеивает случайных разнорабочих, но круг мастеров сужается из-за наличия специнструмента. 💰 Выгодность: выше среднего за счёт узкой специализации — рыночный чек за т",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_29584716"
+    },
+    {
+      "id": 24476592,
+      "dt": "2026-11-30 11:43:49",
+      "title": "Căutăm tâmplar pentru lemn masiv 🪵 cu experiență în acest domeniu, persoană responsa…",
+      "text": "Căutăm tâmplar pentru lemn masiv 🪵 cu experiență în acest domeniu, persoană responsabilă și atentă. Atelierul se află în Sireț. Pentru mai multe detalii apelați [номер в кнопке Контакты].",
+      "eval": "Ставка в объявлении не указана: опытный столяр по массиву дерева в цеху обычно зарабатывает 1000–1500 лей/день или 18 000–28 000 лей/месяц в зависимости от выработки. При звонке уточните расценки за изделия и условия проезда до села Сирець.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 78 *** *55",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_24476592"
+    },
+    {
+      "id": 26819152,
+      "dt": "2026-11-30 11:15:48",
+      "title": "LFR CONSTRUCT ANGAJEAZĂ / CAUTĂ MUNCITORI",
+      "text": "LFR CONSTRUCT ANGAJEAZĂ / CAUTĂ MUNCITORI\nCăutăm 10 băieți serioși și responsabili pentru colaborări în domeniul construcțiilor și diferitelor lucrări.\nOferim posibilitatea de a lucra la diferite obiecte, în funcție de disponibilitate și experiență.\nCe oferim:\n* Lucrări constante, în funcție de comenzile disponibile;\n* Plata de la 800 la 1.000 lei/zi, în funcție de tipul și dificultatea lucrării;\n* Posibilitate de colaborare pe termen lung;\n* Lucrări în Chișinău și împrejurimi.\nCerințe:\n* Seriozitate și responsabilitate;\n* Punctualitate;\n* Dorință de muncă;\n* Experiența în construcții constituie un avantaj.\nCei interesați sunt rugați să ne contacteze în privat.",
+      "eval": "Предложенная ставка 800–1000 лей/день является хорошей рыночной оплатой для разнорабочих и подсобников на стройках Кишинёва (средний рынок 650–1000 лей/день). Рекомендуется заранее уточнить график расчёта (ежедневно или раз в неделю) и обеспечение транспортом на объекты в пригороде.",
+      "above_market": "",
+      "viber_note": "Viber: D.L, 11:15",
+      "views": 5,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_26819152"
+    },
+    {
+      "id": 78301114,
+      "dt": "2026-11-30 10:26:00",
+      "title": "ANGAJĂM SUDOR - CHIȘINĂU Angajăm sudor pe termen lung, pentru lucru permanent în ate…",
+      "text": "ANGAJĂM SUDOR - CHIȘINĂU Angajăm sudor pe termen lung, pentru lucru permanent în atelier în Chișinău. Cerințe: • Experiență în sudură semiautomată (MIG/MAG) • Citirea desenelor tehnice • Seriozitate, punctualitate și respectarea termenelor de livrare Ce oferim: • Salariu de la 23.000 lei/lună • Sau plată în acord (la bucată), în funcție de volumul de lucru • Program stabil: luni - vineri, 08:30 - 17:00 • Lucru permanent, volum constant de comenzi • Plată la timp! [номер в кнопке Контакты]\n\nViber Яков 10:26 Лучшие строители Молдовы",
+      "eval": "От 23 000 лей/мес (около 1050+ лей/смена) или сдельная оплата при графике 5/2 с 08:30 до 17:00 в тёплом цеху — уверенное рыночное предложение. Оценка бота для клиента: Чёткие требования (MIG/MAG + чтение чертежей) подкреплены конкурентной зарплатой выше среднего по цехам. Выгодность для соискателя: Высокая (нормированный 8-часовой график ",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *03",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301114"
+    },
+    {
+      "id": 76851092,
+      "dt": "2026-11-30 09:37:31",
+      "title": "Buna ziua am nevoie de o doamnă sau domn la maleca. În orașul Călărași dar meșteri d…",
+      "text": "Buna ziua am nevoie de o doamnă sau domn la maleca. În orașul Călărași dar meșteri detalii la Nr [номер в кнопке Контакты]",
+      "eval": "Заказ на малярные работы в Калараше без указания объёма и бюджета. Рыночные расценки на шпаклёвку и покраску составляют в среднем 100–180 лей/м² (или от 800–1200 лей/день для опытного мастера с учётом выезда в район).",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *01",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76851092"
+    },
+    {
+      "id": 78301112,
+      "dt": "2026-11-30 09:37:00",
+      "title": "Buna ziua am nevoie de o doamnă sau domn la maleca. În orașul Călărași dar meșteri d…",
+      "text": "Buna ziua am nevoie de o doamnă sau domn la maleca. În orașul Călărași dar meșteri detalii la Nr [номер в кнопке Контакты]\n\nViber Dan 09:37 Лучшие строители Молдовы",
+      "eval": "Малярные работы в Калараше по низу рынка — от 90–140 лей/м² (шпаклёвка + покраска — от 150–200 лей/м²). Оценка бота для клиента: Удобно найти мастера из Калараша или окрестностей без переплаты за транспорт из Кишинёва. Выгодность для соискателя: Средняя (хороший вариант для местных мастеров из Калараша).",
+      "above_market": "",
+      "viber_note": "",
+      "views": 2,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *01",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301112"
+    },
+    {
+      "id": 78301111,
+      "dt": "2026-11-30 09:20:00",
+      "title": "Добрый день Нужен парень для командировки во францию на 3 месяца на фасад Официально…",
+      "text": "Добрый день Нужен парень для командировки во францию на 3 месяца на фасад Официальное трудоустройство Детали в личку Avem nevoie de un baiet pentru lukru in Franța, lukru oficiala Facem contract\n\nViber Валерий 09:20 Лучшие строители Молдовы",
+      "eval": "Фасадные работы во Франции по контракту приносят в среднем 2000–2800 €/мес (важно проверять, кто оплачивает жильё, дорогу и налоги). Оценка бота для клиента: Набор напрямую через группу экономит бюджет субподрядчика, но без указания ставки отсеиваются опытные фасадчики. Выгодность для соискателя: Средняя / Высокая (при официальном контрак",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301111"
+    },
+    {
+      "id": 78301110,
+      "dt": "2026-11-30 09:11:00",
+      "title": "Companie de construcție este in căutare de: Șofer ( Cat, C, E). 📍 Chișinău Oferim sa…",
+      "text": "Companie de construcție este in căutare de: Șofer ( Cat, C, E). 📍 Chișinău Oferim salariu motivant! 📞Pentru detalii telefonați: [номер в кнопке Контакты]\n\nViber Dumitrița SVM 09:11 Лучшие строители Молдовы",
+      "eval": "Рыночная зарплата водителя категорий C, E в стройкомпаниях Кишинёва — от 18 000 до 26 000 лей/мес. Оценка бота для клиента: Вакансия от строительной компании без конкретных цифр; поток звонков будет средним. Выгодность для соискателя: Средняя (официальная стабильная работа по городу/стройкам, но ставка скрыта).",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *05",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301110"
+    },
+    {
+      "id": 35907756,
+      "dt": "2026-11-30 09:04:17",
+      "title": "Требуется сварщик MIG/MAG в Кишинев. Зарплата от 23 000 леев в месяц или сдельная. Г…",
+      "text": "Требуется сварщик MIG/MAG в Кишинев. Зарплата от 23 000 леев в месяц или сдельная. График с 8:30 до 17:00. [номер в кнопке Контакты]",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *03",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35907756"
+    },
+    {
+      "id": 78301109,
+      "dt": "2026-11-30 09:02:00",
+      "title": "Здравствуйте, ищу человека кто может качественно установить входную дверь , Кишинев",
+      "text": "Здравствуйте, ищу человека кто может качественно установить входную дверь , Кишинев\n\nViber Dima 09:02 Лучшие строители Молдовы",
+      "eval": "Качественный монтаж одной входной металлической двери по Кишинёву стоит от 900 до 1500 лей (плюс демонтаж/доборы отдельно) за 2–3 часа работы. Оценка бота для клиента: Стандартный разовый заказ; рыночная цена за аккуратную установку — около 1000–1400 лей. Выгодность для соискателя: Высокая (короткий понятный заказ с хорошей оплатой за вые",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301109"
+    },
+    {
+      "id": 73910462,
+      "dt": "2026-11-30 09:02:00",
+      "title": "Здравствуйте, ищу человека кто может качественно установить входную дверь , Кишинев",
+      "text": "Здравствуйте, ищу человека кто может качественно установить входную дверь , Кишинев\n\nDima, 09:02 — Лучшие строители Кишинева",
+      "eval": "👷 Для соискателя: понятный разовый заказ для профильного установщика дверей с быстрым расчётом сразу по сдаче работы. 💼 Для заказчика: акцент на качестве привлечёт толковых мастеров, но без фото проёма, веса двери и района придётся долго уточнять детали в переписке. 💰 Выгодность: цена договорная; стандартный монтаж входной двери в Кишинёв",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_73910462"
+    },
+    {
+      "id": 78301108,
+      "dt": "2026-11-30 08:36:00",
+      "title": "Salutare, noi extindem atelierul de confecții metalice sunt meșteri sudori pe aici î…",
+      "text": "Salutare, noi extindem atelierul de confecții metalice sunt meșteri sudori pe aici în Chișinău?\n\nViber Vadim 08:36 Лучшие строители Молдовы",
+      "eval": "Постоянная работа сварщиком в цеху металлоконструкций в Кишинёве оценивается по рынку от 18 000 – 25 000 лей/мес (или 900–1300 лей/смена). Оценка бота для клиента: Прямой поиск мастеров под расширение цеха без указания вилки зарплаты — придётся конкурировать с открытыми вакансиями от 23 000 лей. Выгодность для соискателя: Средняя (стабиль",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301108"
+    },
+    {
+      "id": 60060199,
+      "dt": "2026-11-30 08:02:31",
+      "title": "❗❗❗Ремонт квартир под ключ. Качественно и в срок!❗❗❗",
+      "text": "❗❗❗Ремонт квартир под ключ. Качественно и в срок!❗❗❗\nМечтаете о ремонте без головной боли? Меня зовут Михаил, и я занимаюсь комплексной отделкой квартир и домов уже более 15 лет.\n🔴 Беру на себя всё: от демонтажа старых перегородок до чистовой установки розеток. Вам не нужно искать пять разных бригад — за всё качество отвечаю я! 🔴\nЧто я предлагаю:\n✅ Полный цикл: Электрика, сантехника, штукатурка, стяжка, плитка, обои, ламинат.\n✅ Помощь с материалами: Подскажу, на чем можно сэкономить, а на чем категорически нельзя.\n✅ Чистота: После себя оставляю порядок!\n✅ Соблюдаю «закон о тишине» (соседи будут спокойны).\n✅ Оплата поэтапная — только за выполненный результат.\n📱 Пишите в личные сообщения! Проконсультирую и при необходимости приеду на замер бесплатно в удобное для вас время!",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "Viber: A.P., 08:02, Лучшие Строители КИШИНЕВА",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_60060199"
+    },
+    {
+      "id": 18110831,
+      "dt": "2026-11-30 07:39:46",
+      "title": "Am nevoie de un baiat pe o ora sa incarc niste saci.",
+      "text": "Am nevoie de un baiat pe o ora sa incarc niste saci.",
+      "eval": "Оплата не указана; при стандартной ставке грузчика 80–120 лей/час за разовый короткий выезд на один час в Кишинёве обычно договариваются на минимальную сумму 150–250 лей с учётом дороги и веса мешков.",
+      "above_market": "",
+      "viber_note": "Viber: Huligan1, 07:39",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_18110831"
+    },
+    {
+      "id": 96967148,
+      "dt": "2026-11-30 07:34:00",
+      "title": "Bună dimineaţa!",
+      "text": "Bună dimineaţa!\n1-2 băieţi la circ.\n8.00-18.00 700 lei\n06958145 Iurie",
+      "eval": "Ставка 700 лей за 10-часовую смену (8:00–18:00) находится у нижней границы рынка Кишинёва (около 70–75 лей/час). Для несложной подсобной работы цена приемлемая, однако за тяжёлый физический труд разнорабочие обычно берут 800–1000 лей/день.",
+      "above_market": "",
+      "viber_note": "Viber: Iurie, 07:34, Лучшие Строители КИШИНЕВА",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_96967148"
+    },
+    {
+      "id": 42835252,
+      "dt": "2026-11-30 07:33:50",
+      "title": "Требуется сантехник для аксиальной запрессовки повреждённых труб тёплого пола из сши…",
+      "text": "Требуется сантехник для аксиальной запрессовки повреждённых труб тёплого пола из сшитого полиэтилена при помощи надвижной гильзы.\nЕстественно, иметь необходимые инструменты: калибратор, экспандер, и т.д.\nТакже необходимо будет выполнить монтаж канализационной трубы (диаметр 50), монтаж магнитного фильтра , опрессовка системы.",
+      "eval": "Понятный заказ на специализированный сантехнический ремонт (аксиальная запрессовка PEX-труб, монтаж канализации d50, установка фильтра и опрессовка). По рынку Кишинёва такой комплекс работ со специнструментом оценивается ориентировочно в 1200–2500 лей в зависимости от количества повреждённых точек и доступа к трубам.",
+      "above_market": "",
+      "viber_note": "Viber: Евгений, 07:33, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42835252"
+    },
+    {
+      "id": 97058407,
+      "dt": "2026-11-30 07:32:46",
+      "title": "Bună dimineaţa!",
+      "text": "Bună dimineaţa!\n1-2 băieţi la circ .\n700 lei 8.00-18.00\n06958145 Iurie",
+      "eval": "Предложенная ставка 700 лей за 10-часовую смену (8:00–18:00) находится у нижней границы рынка Кишинёва для разнорабочих (обычно 650–1000 лей/день). Рекомендуется заранее уточнить характер и тяжесть работ, а для связи писать автору напрямую в Viber, так как в указанном номере телефона пропущена одна цифра.",
+      "above_market": "",
+      "viber_note": "Viber: Iurie, 07:32, Лучшие Строители КИШИНЕВА",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_97058407"
+    },
+    {
+      "id": 58533832,
+      "dt": "2026-11-29 23:43:49",
+      "title": "Электрик на осу нужен",
+      "text": "Электрик на осу нужен",
+      "eval": "Детали заказа и бюджет не указаны. В Кишинёве разовый вызов электрика для диагностики или мелкого ремонта стоит в среднем 300–600 лей, а при работе на полный день рыночная ставка мастера составляет около 1000–1500 лей.",
+      "above_market": "",
+      "viber_note": "Viber: Iurii, 23:43",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_58533832"
+    },
+    {
+      "id": 91238650,
+      "dt": "2026-11-29 22:14:15",
+      "title": "Hai băieți să facem curățenie",
+      "text": "Hai băieți să facem curățenie",
+      "eval": "В сообщении не указаны ни объём уборки, ни локация, ни предлагаемый бюджет. Справедливая рыночная оплата за уборку территории или вынос строймусора в Кишинёве составляет 80–120 лей/час либо 650–1000 лей за полный рабочий день.",
+      "above_market": "",
+      "viber_note": "Viber: Gheorghe Cojocaru, 22:14",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91238650"
+    },
+    {
+      "id": 37989950,
+      "dt": "2026-11-29 21:19:58",
+      "title": "Bună seara mîine dimineață am nevoie de doi băieți să fac curat în ogradă să stringe…",
+      "text": "Bună seara mîine dimineață am nevoie de doi băieți să fac curat în ogradă să stringem gunoiul și încărcat în gunoiește\nBăieți harnici achit 600 lei de dimineață",
+      "eval": "Если 600 лей платят каждому за утреннюю смену на 4–5 часов, то ставка вполне адекватная, но для полного рабочего дня разнорабочего в Кишинёве это ниже средней планки (обычно 650–900 лей/день). Обязательно уточните перед выездом, указана ли сумма на одного человека или на двоих, а также примерный объём и вес мусора.",
+      "above_market": "",
+      "viber_note": "Viber: Anastasyone, 21:19",
+      "views": 4,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37989950"
+    },
+    {
+      "id": 35378777,
+      "dt": "2026-11-29 20:39:43",
+      "title": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si a…",
+      "text": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si alte lucrari pe santier !\n700 lei ziua\n[номер в кнопке Контакты] Oleg",
+      "eval": "Предложенная ставка 700 лей/день за вынос строймусора в контейнер и подсобные работы на стройплощадке находится у нижней границы рынка Кишинёва (обычно разнорабочим платят 650–1000 лей/день). Оплата приемлема при умеренной нагрузке без тяжёлого спуска мешков по этажам вручную.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 3,
+      "has_phone": true,
+      "phone_preview": "+373 69 *** *74",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_35378777"
+    },
+    {
+      "id": 78301105,
+      "dt": "2026-11-29 20:39:00",
+      "title": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si a…",
+      "text": "Buna seara caut un baiat pe miine la diferite lucrari, carat gunoi la container si alte lucrari pe santier ! 700 lei ziua [номер в кнопке Контакты] Oleg\n\nViber Oleg 20:39 Лучшие строители Молдовы",
+      "eval": "Предложено 700 лей/день за вынос строймусора в контейнер и подсобные работы (рыночная норма на тяжёлой подсобке — 700–800 лей). Оценка бота для клиента: Бюджет 700 лей находится на нижней границе рынка Кишинёва — выгодно для закрытия разовой смены. Выгодность для соискателя: Низкая / Средняя (физически тяжёлая работа с мусором по минималь",
+      "above_market": "",
+      "viber_note": "",
+      "views": 4,
+      "has_phone": true,
+      "phone_preview": "+373 69 *** *74",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301105"
+    },
+    {
+      "id": 78301104,
+      "dt": "2026-11-29 19:50:00",
+      "title": "O cameră de făcut reparație la cheie. Rigips + finisaj. Dacă este o persoană sau dou…",
+      "text": "O cameră de făcut reparație la cheie. Rigips + finisaj. Dacă este o persoană sau două, scrieți și prețul aproximativ. 25 m2 pe podea undeva. Ghipsocarton + pod pereți + finisaj plus vopsirea + laminat de așezat.\n\nViber Oleg 19:50 Лучшие строители Молдовы",
+      "eval": "Комплекс по комнате 25 м² по полу (стены около 55–65 м²): ГКЛ, шпаклёвка, покраска и ламинат дадут по низу рынка около 22 000 – 32 000 лей за весь объём на 1–2 мастеров. Оценка бота для клиента: Чётко расписан состав работ; адекватный рыночный бюджет за труд составит 900–1300 лей/м² по полу. Выгодность для соискателя: Высокая (хороший ком",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301104"
+    },
+    {
+      "id": 67817621,
+      "dt": "2026-11-29 19:06:38",
+      "title": "Bună seara , am nevoie pe mîine de 2 băieți la Sculeanca",
+      "text": "Bună seara , am nevoie pe mîine de 2 băieți la Sculeanca\nAjutori de meșter nui lucru greu\nDe la 8:30 -16:00 - 800 lei",
+      "eval": "Предложенная ставка 800 лей за 7,5 часов нетяжёлой подсобной работы (около 105–115 лей/час) — хорошая рыночная оплата по Кишинёву, при условии, что сумма указана на каждого человека.",
+      "above_market": "",
+      "viber_note": "Viber: Александр, 19:06, Лучшие Строители КИШИНЕВА",
+      "views": 4,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67817621"
+    },
+    {
+      "id": 34752318,
+      "dt": "2026-11-29 18:53:14",
+      "title": "Buna seara baeti trebu un baiat care se pricepe la reparatii in interior incepind de…",
+      "text": "Buna seara baeti trebu un baiat care se pricepe la reparatii in interior incepind de mine!",
+      "eval": "Конкретный перечень работ и бюджет не указаны. Для мастера-универсала по внутренней отделке в Кишинёве справедливая дневная ставка составляет 1000–1500 лей/день либо оплата за объём (шпаклёвка/покраска — 100–180 лей/м², ламинат — 60–90 лей/м², плитка — 250–380 лей/м²).",
+      "above_market": "",
+      "viber_note": "Viber: Vitali Rosca, 18:53, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_34752318"
+    },
+    {
+      "id": 22908910,
+      "dt": "2026-11-29 16:46:41",
+      "title": "Este nevoe de 2 patsobnisi pe perioada lunga achitare 700 lei odat la 2 saptamini [н…",
+      "text": "Este nevoe de 2 patsobnisi pe perioada lunga achitare 700 lei odat la 2 saptamini [номер в кнопке Контакты]",
+      "eval": "Предложенная ставка 700 лей/день находится у нижней границы рынка Кишинёва для подсобников (обычно 650–1000 лей/день), что приемлемо при гарантированной долгосрочной загрузке. Учитывая расчёт раз в две недели, рекомендуется заранее уточнить тяжесть работ и надёжность работодателя.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *96",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_22908910"
+    },
+    {
+      "id": 78301103,
+      "dt": "2026-11-29 12:36:00",
+      "title": "Buna ziua. Este vreo persoană care poate sami repare conditionerul, nu are freon",
+      "text": "Buna ziua. Este vreo persoană care poate sami repare conditionerul, nu are freon\n\nViber Maricika 12:36 Лучшие строители Молдовы",
+      "eval": "Диагностика утечки, вакуумирование и дозаправка фреоном по рынку Кишинёва приносят от 600 до 1200 лей за выезд (1–2 часа работы). Оценка бота для клиента: Стандартная стоимость заправки с поиском причины утечки — 700–1200 лей (если потребуется пайка трассы — дороже). Выгодность для соискателя: Высокая (быстрый сервисный выезд с хорошей ча",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301103"
+    },
+    {
+      "id": 78301102,
+      "dt": "2026-11-29 11:10:00",
+      "title": "Caut un mester pentru montarea unui tavan",
+      "text": "Caut un mester pentru montarea unui tavan\n\nViber Dumitru 11:10 Лучшие строители Молдовы",
+      "eval": "Монтаж потолка (ГКЛ или натяжной) оценивается по низу рынка от 150–220 лей/м², на малом объёме — фикс от 1000–1500 лей. Оценка бота для клиента: Не указаны площадь и тип потолка; ориентировочный бюджет по рынку — от 180–250 лей/м² только за работу. Выгодность для соискателя: Средняя (зависит от площади и типа конструкции).",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301102"
+    },
+    {
+      "id": 26386127,
+      "dt": "2026-11-29 08:56:05",
+      "title": "Требуется сантехник для аксиальной запрессовки повреждённых труб тёплого пола из сши…",
+      "text": "Требуется сантехник для аксиальной запрессовки повреждённых труб тёплого пола из сшитого полиэтилена при помощи надвижной гильзы.\nЕстественно, иметь необходимые инструменты: калибратор, экспандер, и т.д.\nТакже необходимо будет выполнить монтаж канализационной трубы (диаметр 50), монтаж магнитного фильтра , опрессовка системы.",
+      "eval": "Бюджет не указан; комплексный выезд сантехника со специнструментом (ремонт трубы тёплого пола надвижной гильзой с опрессовкой системы, установка магнитного фильтра и монтаж канализации Ø50) по рынку Кишинёва оценивается примерно в 1200–2500 лей в зависимости от количества повреждённых точек и метража.",
+      "above_market": "",
+      "viber_note": "Viber: Евгений, 08:56, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_26386127"
+    },
+    {
+      "id": 67386634,
+      "dt": "2026-11-29 08:23:56",
+      "title": "Здравствуйте, нужен плиточник",
+      "text": "Здравствуйте, нужен плиточник\nСрочно 🚨",
+      "eval": "Рыночная расценка на укладку плитки в Кишинёве составляет в среднем 250–380 лей/м² в зависимости от формата и подготовки основания. С учётом срочности перед выездом уточните объём работ: на мелкий заказ выгоднее договариваться на фиксированную ставку от 1000–1500 лей за выход.",
+      "above_market": "",
+      "viber_note": "Viber: Стас, 08:23, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_67386634"
+    },
+    {
+      "id": 78301101,
+      "dt": "2026-11-29 08:23:00",
+      "title": "Здравствуйте, нужен плиточник Срочно 🚨",
+      "text": "Здравствуйте, нужен плиточник Срочно 🚨\n\nViber Стас 08:23 Лучшие строители Молдовы",
+      "eval": "Рыночная ставка укладки плитки по Кишинёву — от 220–300 лей/м² (за срочность и малый объём возможна договорная надбавка). Оценка бота для клиента: Срочный поиск без указания квадратуры и района — мастера назовут цену по верхней границе рынка или за день работы (от 1200–1500 лей). Выгодность для соискателя: Средняя / Высокая (срочный заказ",
+      "above_market": "",
+      "viber_note": "",
+      "views": 2,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301101"
+    },
+    {
+      "id": 91630482,
+      "dt": "2026-11-28 18:29:00",
+      "title": "Человек нужен в контактах для взятия объектов под ключ от демонтажа ,периодая работа",
+      "text": "Человек нужен в контактах для взятия объектов под ключ от демонтажа ,периодая работа",
+      "eval": "комплексное ведение объектов под ключ от демонтажа — бюджетный среднерыночный прайс по работе в Кишинёве составляет от 1800–2300 лей/м² по полу (или 1000–1300 лей/день мастеру-универсалу на этапах). Что хорошо для соискателя: дополнительный источник готовых комплексных объектов без затрат на собственную рекламу и поиск клиентов. Что хорош",
+      "above_market": "",
+      "viber_note": "Viber: Sasa Musu, 18:29",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_91630482"
+    },
+    {
+      "id": 56888691,
+      "dt": "2026-11-28 18:29:00",
+      "title": "Человек нужен в контактах для взятия объектов под ключ от демонтажа ,периодая работа",
+      "text": "Человек нужен в контактах для взятия объектов под ключ от демонтажа ,периодая работа",
+      "eval": "Расценки в объявлении не указаны: в Кишинёве комплексный ремонт «под ключ» от демонтажа оценивается в среднем в 1800–3500 лей/м² по полу (либо сдельно по видам работ: демонтаж 700–1000 лей/день, шпаклёвка/покраска 100–180 лей/м², плитка 250–380 лей/м²). Поскольку ищут подрядчика на периодическую передачу объектов, заранее уточните комисси",
+      "above_market": "",
+      "viber_note": "",
+      "views": 1,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *89",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_56888691"
+    },
+    {
+      "id": 97560072,
+      "dt": "2026-11-28 17:50:46",
+      "title": "Добрый вечер.",
+      "text": "Добрый вечер.\nНужен мастер который чинит двери(пластиковые)",
+      "eval": "Бюджет не указан; в Кишинёве выезд мастера и стандартная регулировка пластиковой двери стоят 300–500 лей, а более сложный ремонт с переклинкой створки или заменой замка/петель — 500–900 лей (без учёта стоимости запчастей). Рекомендуется заранее запросить фото или видео поломки, чтобы взять нужную фурнитуру.",
+      "above_market": "",
+      "viber_note": "Viber: Олег Карауш, 17:50, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_97560072"
+    },
+    {
+      "id": 27491068,
+      "dt": "2026-11-28 17:50:00",
+      "title": "Добрый вечер. Нужен мастер который чинит двери(пластиковые)",
+      "text": "Добрый вечер. Нужен мастер который чинит двери(пластиковые)",
+      "eval": "регулировка и ремонт металлопластиковых (ПВХ) дверей — бюджетный среднерыночный выезд мастера с регулировкой составляет 250–400 лей, переклинка просевшей створки или замена замка-рейки/петель — 500–800 лей за работу без запчастей. Что хорошо для соискателя: чистый сервисный выезд на 30–60 минут с компактным ручным инструментом и быстрым р",
+      "above_market": "",
+      "viber_note": "Viber: Олег Карауш, 17:50",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_27491068"
+    },
+    {
+      "id": 53918402,
+      "dt": "2026-11-28 17:35:00",
+      "title": "Caut un meșter care poate face padon cu trap pentru o cabină de duș",
+      "text": "Caut un meșter care poate face padon cu trap pentru o cabină de duș\n\nОценка: изготовление строительного душевого поддона с монтажом трапа (разуклонка, гидроизоляция, облицовка плиткой) — бюджетная среднерыночная цена узла под ключ по работе составляет 2500–3500 лей.\nЧто хорошо для соискателя: компактный хорошо оплачиваемый узел на 2–3 коротких заезда с паузами на сушку, удобно совмещать с основным ремонтом.\nЧто хорошо для заказчика: можно нанять аккуратного плиточника точечно на самый ответственный мокрый узел без заказа ремонта всей ванной.\nВердикт: выгодный небольшой заказ для опытного плиточника — уточните в ЛС высоту канализационного отвода и куплен ли уже трап.",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "Viber: Valeriu, 17:35",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_53918402"
+    },
+    {
+      "id": 89490550,
+      "dt": "2026-11-28 16:54:22",
+      "title": "Нужен на завтра парень загрузить кирпич с одной стены на часа2 работы",
+      "text": "Нужен на завтра парень загрузить кирпич с одной стены на часа2 работы",
+      "eval": "Оплата в объявлении не указана. С учётом короткого выезда на 2 часа и физической тяжести погрузки кирпича справедливая рыночная цена составит около 300–450 лей за вызов (зависит от этажности и расстояния до машины).",
+      "above_market": "",
+      "viber_note": "",
+      "views": 3,
+      "has_phone": true,
+      "phone_preview": "+373 60 *** *89",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89490550"
+    },
+    {
+      "id": 87420159,
+      "dt": "2026-11-28 15:43:00",
+      "title": "Caut 10 baieți lucru pe croaziera cu biometricu sau cu românu salariul motivant",
+      "text": "Caut 10 baieți lucru pe croaziera cu biometricu sau cu românu salariul motivant",
+      "eval": "набор 10 работников на круизный лайнер / судоремонт за рубежом — стартовый бюджетный уровень на рядовых и ремонтных позициях на судах в ЕС составляет от 1200–1600 евро/мес при бесплатном питании и каюте. Что хорошо для соискателя: валютный заработок зимой с полным пансионом на борту и возможность выезда большой группой. Что хорошо для зак",
+      "above_market": "",
+      "viber_note": "Viber: Vasea, 15:43",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_87420159"
+    },
+    {
+      "id": 88969074,
+      "dt": "2026-11-28 14:05:14",
+      "title": "Bună ziua am nevoie de persoane care să se ocupe cu malearka. scrieți în privat",
+      "text": "Bună ziua am nevoie de persoane care să se ocupe cu malearka. scrieți în privat",
+      "eval": "Объём работ и расценки в объявлении не указаны. Справедливая рыночная стоимость малярных работ в Кишинёве составляет в среднем 100–180 лей/м² за отдельный этап (шпаклёвка или покраска) либо 180–280 лей/м² за комплексную подготовку и покраску в зависимости от требуемого качества.",
+      "above_market": "",
+      "viber_note": "Viber: Victoria, 14:05, Лучшие Строители КИШИНЕВА",
+      "views": 2,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_88969074"
+    },
+    {
+      "id": 89384187,
+      "dt": "2026-11-28 12:32:55",
+      "title": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire",
+      "text": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire\nCalitate nu trebuie\nÎi angar\nOfer 60lei m2\nSau 700lei ziu",
+      "eval": "Предложенные 60 лей/м² за черновую цементно-песчаную штукатурку без маяков и требований к качеству — на нижней границе рынка (обычно 75–100 лей/м²), но на большом объёме в ангаре сдельная оплата выгоднее. Дневная ставка 700 лей/день соответствует уровню подсобника, тогда как для штукатура норма составляет 1000–1300 лей/день.",
+      "above_market": "",
+      "viber_note": "Viber: Vasea, 12:32, Лучшие Строители КИШИНЕВА",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_89384187"
+    },
+    {
+      "id": 19384726,
+      "dt": "2026-11-28 12:32:00",
+      "title": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire Calit…",
+      "text": "Am de facut ştucaturca nesip ciment, dupa ploscastea la parete cit mai subțire Calitate nu trebuie Îi angar Ofer 60lei m2 Sau 700lei ziu",
+      "eval": "тонкослойная черновая цементно-песчаная обмазка стен ангара по плоскости без маяков — бюджетный среднерыночный ориентир на простую протяжку составляет 70–90 лей/м² или 900–1100 лей/день; заказчик предлагает 60 лей/м² либо 700 лей/день. Что хорошо для соискателя: не требуют уровня и чистового качества — на ровной кладке с готовым раствором",
+      "above_market": "",
+      "viber_note": "Viber: Vasea, 12:32",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_19384726"
+    },
+    {
+      "id": 76363569,
+      "dt": "2026-11-28 12:22:46",
+      "title": "Разнорабочий на строительстве 27 nov. 2026, 13:45",
+      "text": "Разнорабочий на строительстве 27 nov. 2026, 13:45",
+      "eval": "Ставка в объявлении не указана; справедливая рыночная оплата для разнорабочего на стройке в Кишинёве составляет 650–1000 лей за смену в зависимости от тяжести задач. Перед выходом уточните характер работ, продолжительность рабочего дня и периодичность выплат.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 8,
+      "has_phone": true,
+      "phone_preview": "+373 62 *** *76",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_76363569"
+    },
+    {
+      "id": 74485724,
+      "dt": "2026-11-28 12:22:07",
+      "title": "Требуются опытные каменщики У вас есть опыт работы в строительстве и вы хотите найти…",
+      "text": "Требуются опытные каменщики У вас есть опыт работы в строительстве и вы хотите найти стабильную работу? Приглашаем вас на строительный объект! Место работы: строительный объект в Кишинёве. Требование: опыт выполнения кладочных работ. Официальное трудоустройство с оформлением всех необходимых документов согласно законодательству. За подробной информацией об условиях работы звоните по телефону. Если у вас есть опыт и вы ищете работу, будем рады видеть вас в нашей команде!",
+      "eval": "Расценки в вакансии не указаны: по рынку Кишинёва труд опытного каменщика оплачивается в среднем по 600–900 лей/м³ кладки (или 150–250 лей/м² за перегородки), что эквивалентно 1000–1600 леям за смену. Перед выходом на объект уточните расценку за кубатуру, наличие подсобников и крана для подачи материалов, а также сумму чистыми на руки пос",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 69 *** *87",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_74485724"
+    },
+    {
+      "id": 39823272,
+      "dt": "2026-11-28 12:21:46",
+      "title": "Гипсокартонщик Нужен гипсокартонщик или помощник, хорошие условия для серьезных люде…",
+      "text": "Гипсокартонщик Нужен гипсокартонщик или помощник, хорошие условия для серьезных людей",
+      "eval": "Оплата в объявлении не указана. По рынку Кишинёва монтаж гипсокартона оценивается в среднем в 140–250 лей/м² (или 1000–1400 лей/день для мастера), а дневная ставка помощника составляет 700–1000 лей.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 78 *** *49",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_39823272"
+    },
+    {
+      "id": 63130153,
+      "dt": "2026-11-28 10:59:25",
+      "title": "Trebuie un băiat acum ciocana pe o oră",
+      "text": "Trebuie un băiat acum ciocana pe o oră",
+      "eval": "Оплата в объявлении не указана. При стандартной ставке подсобника 80–120 лей/час за срочный разовый выезд всего на 1 час в сектор Чеканы разумно просить минималку 150–250 лей с учётом времени на дорогу и тяжести работ.",
+      "above_market": "",
+      "viber_note": "Viber: Vitalie, 10:59, Лучшие Строители КИШИНЕВА",
+      "views": 1,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_63130153"
+    },
+    {
+      "id": 52686099,
+      "dt": "2026-11-28 10:31:45",
+      "title": "Нужны рабочие на штукатурку или делать откосы в чимишлии звоните [номер в кнопке Кон…",
+      "text": "Нужны рабочие на штукатурку или делать откосы в чимишлии звоните [номер в кнопке Контакты]",
+      "eval": "Расценки в объявлении не указаны; по рынку штукатурка по маякам стоит 120–180 лей/м², а устройство откосов — 120–200 лей за погонный метр (или 1000–1400 лей/день для мастера). Поскольку объект находится в Чимишлии, мастерам из Кишинёва стоит заранее оговорить оплату дорожных расходов или проживание.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 79 *** *07",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52686099"
+    },
+    {
+      "id": 48603608,
+      "dt": "2026-11-28 10:31:16",
+      "title": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m",
+      "text": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m",
+      "eval": "Крупный объём штукатурных работ (2000 м²) в Чимишлии, однако расценка в объявлении не указана. Справедливая рыночная цена за работу на таком объёме составляет около 110–170 лей/м² (в зависимости от машинного или ручного способа), также на выезде важно уточнить условия проживания и компенсацию транспорта.",
+      "above_market": "",
+      "viber_note": "Viber: Ivan, 10:31, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48603608"
+    },
+    {
+      "id": 65038291,
+      "dt": "2026-11-28 10:31:00",
+      "title": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m Pe urmă me…",
+      "text": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m Pe urmă merge și malearca lucru pe toată iarna\n\nОценка: штукатурка большого объёма 2000 м² в г. Чимишлия с переходом на малярку — бюджетная среднерыночная оптовая цена на таком объёме составляет 90–115 лей/м² за штукатурку (весь этап на 180 000–230 000 лей) и 90–120 лей/м² на последующую шпаклёвку/малярку.\nЧто хорошо для соискателя: гарантированная загрузка на всю зиму для 1–2 бригад на одном крупном объекте без простоев между штукатуркой и маляркой.\nЧто хорошо для заказчика: большой гарантированный метраж 2000 м² позволяет привлечь сработанные бригады по оптовому прайсу за квадрат.\nВердикт: отличный зимний объём для укомплектованного звена — перед выездом обговорите проживание в Чимишлии, отопление объекта и закрытие оплаты этапами каждые 150–200 м².",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "Viber: Ivan, 10:31",
+      "views": 2,
+      "has_phone": true,
+      "phone_preview": "+373 76 *** *22",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65038291"
+    },
+    {
+      "id": 42619385,
+      "dt": "2026-11-28 10:30:00",
+      "title": "Добрый день надо подключть электроплиту Евролюкс Кто может сделать",
+      "text": "Добрый день надо подключть электроплиту Евролюкс Кто может сделать\n\nОценка: подключение бытовой электроплиты к готовой силовой точке — бюджетный среднерыночный выезд электрика по Кишинёву составляет 350–500 лей за работу без материалов (если требуется тянуть отдельную линию от щитка — от 800–1200 лей).\nЧто хорошо для соискателя: чистая квартирная заявка на 30–40 минут без пыли, штробления и тяжёлого инструмента.\nЧто хорошо для заказчика: грамотная коммутация перемычек на клеммнике мастером бережёт новую технику и сохраняет гарантию производителя.\nВердикт: удобный быстрый заказ для электрика — заранее попросите фото розетки и клеммной колодки плиты, чтобы захватить нужную вилку и кабель.",
+      "eval": "",
+      "above_market": "",
+      "viber_note": "Viber: Lidia, 10:30",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_42619385"
     }
   ]
 }
