@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-12 06:58:45",
+  "updated_at": "2026-12-12 08:38:57",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,23 @@
   ],
   "total": 350,
   "orders": [
+    {
+      "id": 37906817,
+      "dt": "2026-12-12 08:37:07",
+      "title": "Salut Angajam echipa de electromontori, lucrari interioare si exterioare, iluminat s…",
+      "text": "Salut Angajam echipa de electromontori, lucrari interioare si exterioare, iluminat stradal, LEAI 0,22 kV, PT, PTA, ect. Oferim salariu din volum, instrument si totul necesar. Oferim CAZARE. Lucrul in deplasari echipa poate fi de pe tot teritoriul din MOLDOVA. Oferim transport gratuit, deplasari, masina de serviciu. Pachet social. AVEM VOLUME DE LUCRARI PE TOT TERITORILU MOLDOVEI. (NORD, SUD, CENTRU) Experienta in domeniu CITIȚI atent anuntul, este nevoie de echipa",
+      "eval": "Для бригады электромонтажников (ЛЭП 0,22 кВ, ТП, уличное освещение) с авто и инструментом компании норма — 1200–1800 лей/день на мастера. Оплата сдельная от объёма, заранее согласуйте прайс и суточные.",
+      "above_market": "",
+      "viber_note": "Viber: Ion, 08:37, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "source": "viber",
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_37906817"
+    },
     {
       "id": 45686660,
       "dt": "2026-12-11 16:55:25",
@@ -5956,23 +5973,6 @@
       "photos_count": 0,
       "source": "",
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_78301116"
-    },
-    {
-      "id": 48220587,
-      "dt": "2026-11-30 12:49:07",
-      "title": "Требуется сантехник для запрессовки повреждённых труб тёплого пола из сшитого полиэт…",
-      "text": "Требуется сантехник для запрессовки повреждённых труб тёплого пола из сшитого полиэтилена .\nТакже необходимо будет выполнить монтаж канализационной трубы (диаметр 50), монтаж магнитного фильтра , опрессовка системы.",
-      "eval": "Комплексный выезд сантехника со специнструментом (пресс для сшитого полиэтилена и опрессовщик) в Кишинёве оценивается ориентировочно в 1500–2800 лей за весь объём, в зависимости от количества повреждённых участков трубы и метража канализации.",
-      "above_market": "",
-      "viber_note": "Viber: Евгений, 12:49, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "source": "",
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48220587"
     }
   ]
 }
