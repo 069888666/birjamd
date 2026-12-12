@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-12 14:14:23",
+  "updated_at": "2026-12-12 14:16:37",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,25 @@
   ],
   "total": 400,
   "orders": [
+    {
+      "id": 10795163,
+      "dt": "2026-12-12 14:15:36",
+      "title": "Нужен ЭКСКАВАТОРЩИК 150лей в Час⚙️",
+      "text": "Нужен ЭКСКАВАТОРЩИК 150лей в Час⚙️",
+      "eval": "Ставка 150 лей/час (1200–1500 лей за смену) — стандартная рыночная оплата для машиниста на технике работодателя (норма по рынку 130–180 лей/час в зависимости от типа экскаватора).",
+      "above_market": "",
+      "viber_note": "Viber: Serega, 14:15, Лучшие Строители КИШИНЕВА",
+      "views": 0,
+      "has_phone": false,
+      "phone_preview": "",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_10795163"
+    },
     {
       "id": 88703166,
       "dt": "2026-12-12 14:12:46",
@@ -7604,25 +7623,6 @@
       "is_advertiser": false,
       "photos_count": 0,
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48603608"
-    },
-    {
-      "id": 65038291,
-      "dt": "2026-11-28 10:31:00",
-      "title": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m Pe urmă me…",
-      "text": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m Pe urmă merge și malearca lucru pe toată iarna\n\nОценка: штукатурка большого объёма 2000 м² в г. Чимишлия с переходом на малярку — бюджетная среднерыночная оптовая цена на таком объёме составляет 90–115 лей/м² за штукатурку (весь этап на 180 000–230 000 лей) и 90–120 лей/м² на последующую шпаклёвку/малярку.\nЧто хорошо для соискателя: гарантированная загрузка на всю зиму для 1–2 бригад на одном крупном объекте без простоев между штукатуркой и маляркой.\nЧто хорошо для заказчика: большой гарантированный метраж 2000 м² позволяет привлечь сработанные бригады по оптовому прайсу за квадрат.\nВердикт: отличный зимний объём для укомплектованного звена — перед выездом обговорите проживание в Чимишлии, отопление объекта и закрытие оплаты этапами каждые 150–200 м².",
-      "eval": "",
-      "above_market": "",
-      "viber_note": "Viber: Ivan, 10:31",
-      "views": 2,
-      "has_phone": true,
-      "phone_preview": "+373 76 *** *22",
-      "open_phone": "",
-      "tel_url": "",
-      "viber_url": "",
-      "whatsapp_url": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_65038291"
     }
   ]
 }
