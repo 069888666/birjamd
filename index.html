@@ -1,1782 +1,1444 @@
 <!DOCTYPE html>
-<!-- HTML-ГЛАВА 1 | МОБИЛЬНАЯ ВИТРИНА BIRJAMD, ПОИСК И ФИЛЬТРЫ RU↔RO, ПОДАЧА ЗАКАЗА НА /EXEC (T611=3) -->
-<!-- Концепция проекта: Участники, строители и заказчики — самые лучшие! -->
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>Строительная Биржа Молдовы — Свежие заказы и мастера (Кишинёв и вся РМ)</title>
-  <meta name="description" content="Прямые строительные заказы в Кишинёве и Молдове каждый день. Бесплатное размещение заказа, оценка сметы ИИ и быстрый отклик проверенных мастеров в Telegram и Viber.">
-  <meta name="theme-color" content="#0f172a">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Строительная Биржа Молдовы — Свежие заказы и мастера (@stroy373)</title>
+  <!-- # HTML-ГЛАВА 1 | АДАПТИВНАЯ МОБИЛЬНАЯ ВИТРИНА BIRJAMD (IFRAME GOOGLE SITES), ШАПКА @STROY373 И ФОРМА T611=3 -->
+  <!-- Концепция проекта: Участники, строители и заказчики — самые лучшие! -->
   <style>
+    /* HTML-Глава 1, функция №01 из 04 в этой главе | Уникальный номер: 101 */
     :root {
-      --bg-main: #f1f5f9;
-      --bg-card: #ffffff;
-      --bg-header: #0f172a;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --text-light: #94a3b8;
-      --accent-blue: #2563eb;
-      --accent-blue-hover: #1d4ed8;
-      --accent-amber: #f59e0b;
-      --accent-amber-bg: #fffbeb;
-      --accent-green: #16a34a;
-      --accent-green-bg: #f0fdf4;
-      --accent-fire: #dc2626;
-      --accent-fire-bg: #fef2f2;
-      --accent-viber: #7360f2;
-      --border-soft: #e2e8f0;
-      --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.06);
-      --radius-lg: 14px;
-      --radius-md: 10px;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --brand: #1d4ed8;
+      --brand-hover: #1e40af;
+      --tg: #0284c7;
+      --viber: #7360f2;
+      --wa: #16a34a;
+      --accent: #ea580c;
+      --ok: #15803d;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
     }
-
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
-
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body {
       margin: 0;
       padding: 0;
-      background: var(--bg-main);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      font-size: 15px;
-      line-height: 1.5;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.48 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
     }
+    a { color: var(--brand); text-decoration: none; }
+    button, input, textarea { font-family: inherit; }
 
-    a {
-      color: var(--accent-blue);
-      text-decoration: none;
+    .birja-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 11px 12px 12px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.18);
     }
-
-    .top-header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #f8fafc;
-      padding: 16px 14px 18px;
-      border-bottom: 3px solid var(--accent-amber);
-    }
-
-    .container {
-      max-width: 960px;
+    .birja-topbar-inner {
+      max-width: 880px;
       margin: 0 auto;
-      padding: 0 12px;
     }
-
-    .header-row {
+    .birja-brand-row {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
     }
-
-    .brand-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .brand-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 11px;
-      background: var(--accent-amber);
-      color: #0f172a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 22px;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    .brand-title {
-      margin: 0;
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: -0.01em;
-      line-height: 1.2;
-    }
-
-    .brand-sub {
-      margin: 2px 0 0;
-      font-size: 12.5px;
-      color: #cbd5e1;
-    }
-
-    .header-controls {
+    .birja-title-wrap {
       display: flex;
       align-items: center;
       gap: 8px;
       flex-wrap: wrap;
+      min-width: 0;
     }
-
-    .lang-switch {
+    .birja-title {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+    .birja-badge-30d {
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.16);
+      color: #e2e8f0;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .birja-lang-switch {
       display: inline-flex;
-      background: rgba(255, 255, 255, 0.1);
-      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 9px;
       padding: 2px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      gap: 2px;
     }
-
-    .lang-btn {
+    .btn-lang {
       border: none;
       background: transparent;
       color: #cbd5e1;
       font-size: 12px;
-      font-weight: 700;
-      padding: 5px 9px;
-      border-radius: 6px;
-      cursor: pointer;
-    }
-
-    .lang-btn.active {
-      background: var(--accent-amber);
-      color: #0f172a;
-    }
-
-    .btn-post-order {
-      border: none;
-      background: var(--accent-amber);
-      color: #0f172a;
       font-weight: 800;
-      font-size: 13.5px;
-      padding: 9px 14px;
-      border-radius: 10px;
+      padding: 5px 9px;
+      border-radius: 7px;
+      cursor: pointer;
+      min-height: 30px;
+    }
+    .btn-lang.active {
+      background: #ffffff;
+      color: #0f172a;
+    }
+    .birja-cta-row {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr 1fr;
+      gap: 7px;
+      margin-top: 9px;
+    }
+    .btn-primary-order {
+      min-height: 44px;
+      background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+      color: #ffffff;
+      border: none;
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 800;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
-      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.32);
-      transition: transform 0.12s ease, background 0.15s ease;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.34);
+      text-align: center;
     }
-
-    .btn-post-order:hover {
-      background: #fbbf24;
-      transform: translateY(-1px);
-    }
-
-    .eco-links-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 13px;
-      align-items: center;
-    }
-
-    .eco-pill {
+    .btn-primary-order:active { transform: translateY(1px); }
+    .btn-tg-nav {
+      min-height: 44px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 11px;
+      padding: 9px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 5px;
-      padding: 6px 11px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: #f8fafc;
-      background: rgba(255, 255, 255, 0.11);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      transition: background 0.15s ease;
+      text-align: center;
+      text-decoration: none;
     }
-
-    .eco-pill:hover {
-      background: rgba(255, 255, 255, 0.2);
+    .btn-tg-nav.group-stroy {
+      background: rgba(14, 165, 233, 0.26);
+      border-color: rgba(125, 211, 252, 0.52);
     }
+    .btn-tg-nav:hover { background: rgba(255, 255, 255, 0.24); text-decoration: none; }
+    /* Конец HTML-Глава 1, функция №01 из 04 в этой главе | Уникальный номер: 101C */
 
-    .eco-pill.tg-bot {
-      background: rgba(37, 99, 235, 0.85);
-      border-color: rgba(96, 165, 250, 0.5);
+    /* HTML-Глава 1, функция №02 из 04 в этой главе | Уникальный номер: 102 */
+    .birja-container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 12px 10px 34px;
     }
-
-    .eco-pill.viber-comm {
-      background: rgba(115, 96, 242, 0.82);
-      border-color: rgba(167, 139, 250, 0.45);
+    .birja-search-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 11px;
+      box-shadow: var(--shadow);
+      margin-bottom: 10px;
     }
-
-    .live-stat-badge {
-      margin-left: auto;
-      font-size: 12px;
-      color: #94a3b8;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #22c55e;
-      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.22);
-    }
-
-    .filter-panel {
-      background: var(--bg-card);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-card);
-      border: 1px solid var(--border-soft);
-      padding: 13px;
-      margin: 14px auto 12px;
-    }
-
-    .search-row {
-      display: flex;
-      gap: 8px;
-      align-items: center;
-    }
-
-    .search-input-wrap {
+    .birja-search-wrap {
       position: relative;
-      flex: 1;
+      display: flex;
+      align-items: center;
     }
-
-    .search-input {
+    .birja-search-input {
       width: 100%;
-      padding: 10px 34px 10px 36px;
-      border: 1.5px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      font-size: 14.5px;
-      color: var(--text-main);
-      background: #f8fafc;
+      min-height: 46px;
+      padding: 10px 42px 10px 13px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 11px;
+      font-size: 16px !important;
+      color: var(--ink);
+      background: var(--surface-2);
       outline: none;
-      transition: border-color 0.15s ease, background 0.15s ease;
     }
-
-    .search-input:focus {
-      border-color: var(--accent-blue);
+    .birja-search-input:focus {
+      border-color: var(--brand);
       background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
     }
-
-    .search-icon {
+    .birja-clear-btn {
       position: absolute;
-      left: 11px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 15px;
-      color: var(--text-light);
-      pointer-events: none;
-    }
-
-    .search-clear-btn {
-      position: absolute;
-      right: 8px;
+      right: 7px;
       top: 50%;
       transform: translateY(-50%);
       border: none;
       background: #e2e8f0;
       color: #334155;
-      width: 22px;
-      height: 22px;
+      width: 30px;
+      height: 30px;
       border-radius: 50%;
-      font-size: 13px;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1;
       cursor: pointer;
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 0;
     }
-
-    .chips-scroll {
+    .birja-chips-row {
       display: flex;
-      gap: 7px;
+      gap: 6px;
       overflow-x: auto;
-      padding: 10px 2px 4px;
+      padding-top: 9px;
+      padding-bottom: 3px;
+      -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
     }
-
-    .chips-scroll::-webkit-scrollbar {
-      display: none;
-    }
-
-    .cat-chip {
-      border: 1px solid var(--border-soft);
-      background: #f8fafc;
-      color: var(--text-muted);
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 6px 11px;
+    .birja-chips-row::-webkit-scrollbar { display: none; }
+    .birja-chip {
+      flex: 0 0 auto;
+      min-height: 36px;
+      border: 1px solid var(--line);
+      background: var(--surface-2);
+      color: #334155;
       border-radius: 999px;
-      white-space: nowrap;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
       cursor: pointer;
-      transition: all 0.14s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
     }
-
-    .cat-chip.active {
-      background: var(--accent-blue);
+    .birja-chip.active {
+      background: var(--brand);
+      border-color: var(--brand);
       color: #ffffff;
-      border-color: var(--accent-blue);
     }
-
-    .cat-chip.fire-chip.active {
-      background: var(--accent-fire);
-      border-color: var(--accent-fire);
-    }
-
-    .filter-toggles-row {
+    .birja-meta-bar {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-top: 9px;
-      padding-top: 9px;
-      border-top: 1px dashed var(--border-soft);
-    }
-
-    .toggle-group {
-      display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
+      margin: 6px 2px 10px;
+      font-size: 13px;
+      color: var(--muted);
     }
-
-    .chk-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 12.5px;
-      color: var(--text-muted);
-      font-weight: 600;
-      cursor: pointer;
-      user-select: none;
-    }
-
-    .sub-tg-banner {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: 8px;
+    .btn-subscribe-word {
+      min-height: 38px;
+      border: 1px solid #93c5fd;
       background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      color: #1d4ed8;
+      color: #1e40af;
+      border-radius: 9px;
+      padding: 6px 11px;
       font-size: 12.5px;
       font-weight: 700;
-    }
-
-    .sub-tg-banner:hover {
-      background: #dbeafe;
-    }
-
-    .orders-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 18px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 5px;
     }
 
     .order-card {
-      background: var(--bg-card);
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border-soft);
-      box-shadow: var(--shadow-card);
-      padding: 14px 15px;
-      transition: border-color 0.15s ease;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 13px;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow);
+      word-wrap: break-word;
+      overflow-wrap: anywhere;
     }
-
-    .order-card.above-market {
-      border-left: 4px solid var(--accent-fire);
+    .order-card.is-advertiser {
+      border-color: #fdba74;
+      background: linear-gradient(180deg, #fff7ed 0%, #ffffff 42%);
     }
-
-    .order-card.advertiser-card {
-      border-left: 4px solid var(--accent-amber);
-      background: linear-gradient(180deg, #fffdf7 0%, #ffffff 48%);
-    }
-
-    .card-meta-top {
+    .order-card-head {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      gap: 7px;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
       font-size: 12px;
-      color: var(--text-muted);
-      margin-bottom: 8px;
+      color: var(--muted);
+      margin-bottom: 7px;
     }
-
-    .meta-badge {
+    .order-pills-wrap {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .order-pill {
       display: inline-flex;
       align-items: center;
       gap: 4px;
       padding: 3px 8px;
-      border-radius: 6px;
-      font-weight: 600;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
       background: #f1f5f9;
       color: #334155;
     }
-
-    .meta-badge.demand-free {
-      background: var(--accent-green-bg);
-      color: var(--accent-green);
+    .order-pill.hot { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+    .order-pill.partner { background: #ffedd5; color: #c2410c; border: 1px solid #fed7aa; }
+    .order-card-body {
+      margin: 0;
+      white-space: pre-line;
+      font-size: 15px;
+      line-height: 1.5;
+      color: #0f172a;
     }
-
-    .meta-badge.demand-hot {
-      background: var(--accent-fire-bg);
-      color: var(--accent-fire);
-    }
-
-    .meta-badge.adv-badge {
-      background: var(--accent-amber-bg);
-      color: #b45309;
-      border: 1px solid #fde68a;
-    }
-
-    .above-market-pill {
+    .btn-expand-text {
+      margin-top: 6px;
+      padding: 6px 10px;
+      min-height: 36px;
+      border: 1px solid #dbeafe;
+      background: #f8fafc;
+      color: var(--brand);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 7px;
-      background: var(--accent-fire-bg);
-      color: var(--accent-fire);
-      font-weight: 800;
-      font-size: 12.5px;
-      margin-bottom: 8px;
+      gap: 4px;
     }
-
-    .card-body-text {
-      font-size: 15px;
-      line-height: 1.52;
-      color: var(--text-main);
-      white-space: pre-line;
-      word-break: break-word;
-      margin: 0 0 10px;
-    }
-
-    .card-body-lead {
-      font-weight: 700;
-    }
-
-    .card-viber-note {
-      font-size: 12.5px;
-      color: #64748b;
-      font-style: italic;
-      margin-bottom: 9px;
-    }
-
-    .card-ai-eval {
-      background: #f8fafc;
-      border-left: 3px solid var(--accent-blue);
-      padding: 8px 11px;
-      border-radius: 0 8px 8px 0;
+    .order-ai-box {
+      margin-top: 9px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: #f0fdf4;
+      border-left: 3px solid #16a34a;
       font-size: 13px;
-      color: #334155;
-      margin-bottom: 11px;
+      line-height: 1.42;
+      color: #14532d;
+      font-style: italic;
     }
-
-    .card-actions-row {
+    .order-viber-tag {
+      margin-top: 7px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .order-card-foot {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 9px;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 11px;
       padding-top: 10px;
       border-top: 1px solid #f1f5f9;
     }
-
-    .phone-mask-hint {
-      font-size: 13px;
+    .btn-contact-open {
+      min-height: 44px;
+      background: var(--brand);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 14px;
       font-weight: 700;
-      color: #334155;
-      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-    }
-
-    .btn-contact-tg {
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 9px 15px;
-      border-radius: 9px;
-      background: var(--accent-blue);
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 13.5px;
-      transition: background 0.15s ease;
+      text-decoration: none;
     }
-
-    .btn-contact-tg:hover {
-      background: var(--accent-blue-hover);
-    }
-
-    .btn-call-open {
-      background: var(--accent-green);
-    }
-
-    .btn-call-open:hover {
-      background: #15803d;
-    }
-
-    .btn-load-more {
-      display: block;
+    .btn-contact-open:hover { background: var(--brand-hover); text-decoration: none; }
+    .partner-actions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
       width: 100%;
-      padding: 12px;
-      border-radius: var(--radius-md);
-      border: 1.5px solid #cbd5e1;
-      background: var(--bg-card);
-      color: var(--text-main);
-      font-weight: 700;
-      font-size: 14px;
-      cursor: pointer;
-      margin-bottom: 24px;
     }
-
-    .btn-load-more:hover {
-      background: #f8fafc;
-      border-color: var(--accent-blue);
-    }
-
-    .empty-box {
-      background: var(--bg-card);
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--border-soft);
-      padding: 28px 16px;
-      text-align: center;
-      color: var(--text-muted);
-    }
-
-    .site-footer {
-      text-align: center;
-      padding: 18px 12px 82px;
-      color: var(--text-muted);
-      font-size: 13px;
-    }
-
-    .mobile-sticky-cta {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(15, 23, 42, 0.96);
-      backdrop-filter: blur(8px);
-      padding: 9px 12px;
-      display: none;
-      gap: 8px;
-      z-index: 900;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .mobile-sticky-cta .btn-post-order {
-      flex: 1;
-      justify-content: center;
-    }
-
-    .mobile-sticky-cta .btn-open-bot {
-      padding: 9px 13px;
+    .btn-partner-act {
+      min-height: 44px;
       border-radius: 10px;
-      background: var(--accent-blue);
-      color: #ffffff;
-      font-weight: 700;
+      padding: 8px 8px;
       font-size: 13px;
+      font-weight: 800;
+      color: #ffffff;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 5px;
+      text-decoration: none;
+      text-align: center;
+    }
+    .btn-partner-act:hover { opacity: 0.93; text-decoration: none; }
+    .btn-partner-act.tel { background: #15803d; }
+    .btn-partner-act.vib { background: var(--viber); }
+    .btn-partner-act.wa { background: #16a34a; }
+    .order-meta-right {
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    /* Конец HTML-Глава 1, функция №02 из 04 в этой главе | Уникальный номер: 102C */
+
+    /* HTML-Глава 1, функция №03 из 04 в этой главе | Уникальный номер: 103 */
+    .birja-load-more {
+      width: 100%;
+      min-height: 46px;
+      margin: 6px 0 14px;
+      background: var(--surface);
+      color: var(--brand);
+      border: 1.5px solid #bfdbfe;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: none;
+    }
+    .birja-empty-box {
+      background: var(--surface);
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius);
+      padding: 24px 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .birja-footer {
+      margin-top: 18px;
+      padding: 14px 12px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .birja-footer-groups {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .birja-group-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      min-height: 34px;
+      border-radius: 999px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e40af;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
     }
 
-    /* Модальное окно подачи заказа (t611=3) */
-    .modal-backdrop {
+    .birja-modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.68);
-      z-index: 1000;
+      z-index: 120;
+      background: rgba(15, 23, 42, 0.62);
       display: none;
-      align-items: flex-start;
+      align-items: center;
       justify-content: center;
-      padding: 18px 12px;
+      padding: 12px;
       overflow-y: auto;
     }
-
-    .modal-backdrop.open {
-      display: flex;
+    .birja-modal-backdrop.open { display: flex; }
+    body.in-iframe .birja-modal-backdrop {
+      align-items: flex-start;
+      padding-top: 14px;
     }
-
-    .modal-card {
-      background: var(--bg-card);
+    .birja-modal {
       width: 100%;
-      max-width: 520px;
+      max-width: 480px;
+      background: var(--surface);
       border-radius: 16px;
-      padding: 18px;
-      box-shadow: 0 18px 42px rgba(15, 23, 42, 0.3);
-      margin: auto 0;
+      padding: 16px 15px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.34);
+      margin: 0 auto;
     }
-
-    .modal-head {
+    .birja-modal-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
       margin-bottom: 10px;
     }
-
-    .modal-title {
+    .birja-modal-head h2 {
       margin: 0;
       font-size: 17px;
       font-weight: 800;
     }
-
-    .modal-close {
+    .btn-modal-close {
       border: none;
       background: #f1f5f9;
       color: #334155;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      font-size: 18px;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: 700;
       cursor: pointer;
     }
-
-    .form-group {
-      margin-bottom: 12px;
-    }
-
-    .form-label {
+    .birja-field { margin-bottom: 11px; }
+    .birja-field label {
       display: block;
       font-size: 13px;
       font-weight: 700;
-      margin-bottom: 5px;
-      color: #1e293b;
+      margin-bottom: 4px;
+      color: #334155;
     }
-
-    .form-control {
+    .birja-field input,
+    .birja-field textarea {
       width: 100%;
-      border: 1.5px solid var(--border-soft);
-      border-radius: 10px;
+      min-height: 44px;
       padding: 10px 12px;
-      font-size: 14.5px;
-      font-family: inherit;
-      color: var(--text-main);
-      background: #f8fafc;
-      outline: none;
-    }
-
-    .form-control:focus {
-      border-color: var(--accent-blue);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 16px !important;
+      line-height: 1.42;
+      color: var(--ink);
       background: #ffffff;
     }
-
-    textarea.form-control {
-      min-height: 112px;
-      resize: vertical;
+    .birja-field textarea { min-height: 116px; resize: vertical; }
+    .birja-hp-trap {
+      position: absolute !important;
+      left: -9999px !important;
+      width: 1px !important;
+      height: 1px !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
     }
-
-    .form-hint {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    .btn-submit-web {
+    .birja-submit-btn {
       width: 100%;
-      border: none;
-      border-radius: 10px;
-      padding: 12px 16px;
-      background: var(--accent-blue);
+      min-height: 46px;
+      background: var(--brand);
       color: #ffffff;
+      border: none;
+      border-radius: 11px;
+      padding: 11px 14px;
       font-size: 15px;
       font-weight: 800;
       cursor: pointer;
     }
-
-    .btn-submit-web:disabled {
-      opacity: 0.65;
-      cursor: wait;
-    }
-
-    .web-toast {
-      position: fixed;
-      left: 50%;
-      bottom: 72px;
-      transform: translateX(-50%);
-      background: #0f172a;
-      color: #ffffff;
-      padding: 10px 16px;
-      border-radius: 10px;
+    .birja-submit-btn:disabled { opacity: 0.62; cursor: wait; }
+    .birja-form-status {
+      margin-top: 10px;
       font-size: 13.5px;
-      font-weight: 600;
-      z-index: 1200;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.32);
-      display: none;
-      max-width: 92vw;
-      text-align: center;
+      line-height: 1.45;
+      color: var(--ok);
+    }
+    .birja-form-status.err { color: #b91c1c; }
+    .btn-claim-tg {
+      margin-top: 8px;
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: #0284c7;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-decoration: none;
     }
 
-    .web-toast.error {
-      background: #b91c1c;
+    @media (max-width: 640px) {
+      .birja-topbar { padding: 9px 8px 10px; }
+      .birja-title { font-size: 15.5px; }
+      .birja-cta-row {
+        grid-template-columns: 1fr 1fr;
+      }
+      .btn-primary-order {
+        grid-column: 1 / -1;
+        font-size: 14.5px;
+      }
+      .birja-container { padding: 8px 6px 26px; }
+      .birja-search-card { padding: 9px; border-radius: 12px; }
+      .order-card { padding: 12px 11px; border-radius: 12px; }
+      .btn-contact-open { width: 100%; }
+      .partner-actions-grid { grid-template-columns: 1fr 1fr 1fr; gap: 5px; }
+      .btn-partner-act { font-size: 12.5px; padding: 8px 4px; }
     }
-
-    @media (max-width: 680px) {
-      .mobile-sticky-cta {
-        display: flex;
-      }
-      .header-controls .btn-post-order {
-        display: none;
-      }
-      .live-stat-badge {
-        width: 100%;
-        margin-left: 0;
-        margin-top: 2px;
-      }
+    @media (max-width: 359px) {
+      .birja-cta-row { grid-template-columns: 1fr; }
+      .partner-actions-grid { grid-template-columns: 1fr; }
     }
+    /* Конец HTML-Глава 1, функция №03 из 04 в этой главе | Уникальный номер: 103C */
   </style>
 </head>
 <body>
-
-  <header class="top-header">
-    <div class="container">
-      <div class="header-row">
-        <div class="brand-box">
-          <div class="brand-icon">🏗</div>
-          <div>
-            <h1 class="brand-title" id="ui-brand-title">Строительная Биржа Молдовы</h1>
-            <p class="brand-sub" id="ui-brand-sub">Участники, строители и заказчики — самые лучшие!</p>
-          </div>
+  <!-- HTML-Глава 1, функция №04 из 04 в этой главе | Уникальный номер: 104 -->
+  <header class="birja-topbar" id="birjaTopbar">
+    <div class="birja-topbar-inner">
+      <div class="birja-brand-row">
+        <div class="birja-title-wrap">
+          <h1 class="birja-title" id="uiHeaderTitle">🏗 Строительная Биржа Молдовы</h1>
+          <span class="birja-badge-30d" id="uiBadge30d">Актуально 30 дней</span>
         </div>
-
-        <div class="header-controls">
-          <div class="lang-switch" role="group" aria-label="Язык интерфейса">
-            <button type="button" class="lang-btn active" id="btn-lang-ru" data-lang="ru">RU</button>
-            <button type="button" class="lang-btn" id="btn-lang-ro" data-lang="ro">RO</button>
-          </div>
-          <button type="button" class="btn-post-order" id="btn-open-modal-top">
-            <span>➕</span> <span id="ui-btn-post-top">Разместить заказ бесплатно</span>
-          </button>
+        <div class="birja-lang-switch" role="group" aria-label="Язык / Limba">
+          <button type="button" class="btn-lang active" id="btnLangRu">RU</button>
+          <button type="button" class="btn-lang" id="btnLangRo">RO</button>
         </div>
       </div>
-
-      <div class="eco-links-bar" id="eco-links-bar">
-        <a href="https://t.me/BirjaStroy_bot" target="_blank" rel="noopener noreferrer" class="eco-pill tg-bot" id="link-tg-bot">
-          ✈️ <span id="ui-pill-bot">Telegram-бот Биржи</span>
-        </a>
-        <a href="https://t.me/stroy373" target="_blank" rel="noopener noreferrer" class="eco-pill" id="link-tg-group">
-          📢 <span id="ui-pill-tggroup">Группа заказов @stroy373</span>
-        </a>
-        <a href="https://invite.viber.com/" target="_blank" rel="noopener noreferrer" class="eco-pill viber-comm" id="link-viber-comm">
-          💜 <span id="ui-pill-viber">Сообщество Viber</span>
-        </a>
-        <span class="live-stat-badge">
-          <span class="pulse-dot"></span>
-          <span id="ui-live-stat">Загрузка свежих заказов...</span>
-        </span>
+      <div class="birja-cta-row">
+        <button type="button" class="btn-primary-order" id="btnOpenOrderModal">➕ Разместить заказ бесплатно</button>
+        <a class="btn-tg-nav group-stroy" id="btnOpenGroupMain" href="https://t.me/stroy373" target="_blank" rel="noopener noreferrer">✈️ Группа заказов @stroy373</a>
+        <a class="btn-tg-nav" id="btnOpenBotMain" href="https://t.me/BirjaStroy_bot" target="_blank" rel="noopener noreferrer">🤖 Бот @BirjaStroy_bot</a>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="filter-panel" aria-label="Поиск и фильтры заказов">
-      <div class="search-row">
-        <div class="search-input-wrap">
-          <span class="search-icon">🔍</span>
-          <input type="search" id="search-orders-input" class="search-input" autocomplete="off"
-                 placeholder="Плитка, сантехник, крыша, бетон, teracotă, instalator...">
-          <button type="button" id="btn-clear-search" class="search-clear-btn" aria-label="Очистить">✕</button>
-        </div>
+  <main class="birja-container">
+    <section class="birja-search-card">
+      <div class="birja-search-wrap">
+        <input type="search" id="searchInput" class="birja-search-input" placeholder="🔍 Поиск работ и районов (RU / RO): плитка, Чеканы, Ciocana, teracotă..." autocomplete="off" />
+        <button type="button" id="btnClearSearch" class="birja-clear-btn" aria-label="Очистить">×</button>
       </div>
-
-      <div class="chips-scroll" id="category-chips-bar">
-        <button type="button" class="cat-chip active" data-cat="all" id="chip-all">Все заказы</button>
-        <button type="button" class="cat-chip fire-chip" data-cat="above" id="chip-above">🔥 Выше рынка</button>
-        <button type="button" class="cat-chip" data-cat="штукатурка" id="chip-finish">Отделка / Малярка</button>
-        <button type="button" class="cat-chip" data-cat="плитка" id="chip-tile">Плитка / Брусчатка</button>
-        <button type="button" class="cat-chip" data-cat="сантехник" id="chip-plumb">Сантехника</button>
-        <button type="button" class="cat-chip" data-cat="электрик" id="chip-elec">Электрика</button>
-        <button type="button" class="cat-chip" data-cat="бетон" id="chip-conc">Бетон / Фундамент</button>
-        <button type="button" class="cat-chip" data-cat="кладка" id="chip-brick">Кладка / Котелец</button>
-        <button type="button" class="cat-chip" data-cat="крыша" id="chip-roof">Крыша / Фасад</button>
-        <button type="button" class="cat-chip" data-cat="гипсокартон" id="chip-gips">Гипсокартон</button>
-        <button type="button" class="cat-chip" data-cat="сварщик" id="chip-weld">Сварка / Забор</button>
-        <button type="button" class="cat-chip" data-cat="разнорабочий" id="chip-labor">Разнорабочие / Демонтаж</button>
-      </div>
-
-      <div class="filter-toggles-row">
-        <div class="toggle-group">
-          <label class="chk-label">
-            <input type="checkbox" id="chk-only-phone">
-            <span id="ui-chk-phone">📲 Только с прямым номером</span>
-          </label>
-          <label class="chk-label">
-            <input type="checkbox" id="chk-only-above">
-            <span id="ui-chk-above">🔥 Только выше рынка</span>
-          </label>
-        </div>
-
-        <a href="https://t.me/BirjaStroy_bot" target="_blank" rel="noopener noreferrer" class="sub-tg-banner" id="link-sub-keyword">
-          🔔 <span id="ui-sub-keyword-text">Получать новые заказы в Telegram</span>
-        </a>
+      <div class="birja-chips-row" id="categoryChips">
+        <button type="button" class="birja-chip active" data-cat="" data-ru="Все заказы" data-ro="Toate comenzile">Все заказы</button>
+        <button type="button" class="birja-chip" data-cat="плитка" data-ru="Плитка" data-ro="Teracotă / Pavaj">Плитка</button>
+        <button type="button" class="birja-chip" data-cat="сантехник" data-ru="Сантехник" data-ro="Instalator">Сантехник</button>
+        <button type="button" class="birja-chip" data-cat="штукатурка" data-ru="Штукатурка / Малярка" data-ro="Tencuială / Zugrav">Штукатурка / Малярка</button>
+        <button type="button" class="birja-chip" data-cat="электрик" data-ru="Электрик" data-ro="Electrician">Электрик</button>
+        <button type="button" class="birja-chip" data-cat="стяжка" data-ru="Бетон / Стяжка" data-ro="Beton / Șapă">Бетон / Стяжка</button>
+        <button type="button" class="birja-chip" data-cat="крыша" data-ru="Крыша" data-ro="Acoperiș">Крыша</button>
+        <button type="button" class="birja-chip" data-cat="гипсокартон" data-ru="Гипсокартон" data-ro="Rigips">Гипсокартон</button>
+        <button type="button" class="birja-chip" data-cat="разнорабочий" data-ru="Разнорабочие" data-ro="Salahori / Hamali">Разнорабочие</button>
+        <button type="button" class="birja-chip" data-cat="чеканы" data-ru="📍 Чеканы" data-ro="📍 Ciocana">📍 Чеканы</button>
+        <button type="button" class="birja-chip" data-cat="ботаника" data-ru="📍 Ботаника" data-ro="📍 Botanica">📍 Ботаника</button>
+        <button type="button" class="birja-chip" data-cat="рышкановка" data-ru="📍 Рышкановка" data-ro="📍 Rîșcani">📍 Рышкановка</button>
+        <button type="button" class="birja-chip" data-cat="буюканы" data-ru="📍 Буюканы" data-ro="📍 Buiucani">📍 Буюканы</button>
+        <button type="button" class="birja-chip" data-cat="📢" data-ru="📢 Партнёры" data-ro="📢 Parteneri">📢 Партнёры</button>
       </div>
     </section>
 
-    <section id="orders-grid" class="orders-grid" aria-live="polite">
-      <div class="empty-box" id="initial-loading-box">⏳ Загружаем актуальные строительные заказы...</div>
-    </section>
+    <div class="birja-meta-bar">
+      <span id="ordersCounterText">Загрузка свежих заказов...</span>
+      <button type="button" id="btnSubscribeWord" class="btn-subscribe-word">🔔 Получать такие заказы в Telegram</button>
+    </div>
 
-    <button type="button" id="btn-load-more" class="btn-load-more" style="display:none;">
-      ➡️ Показать ещё заказы
-    </button>
+    <div id="ordersFeedList"></div>
+    <button type="button" id="btnLoadMoreOrders" class="birja-load-more">Показать ещё заказы ▾</button>
+
+    <footer class="birja-footer">
+      <div class="birja-footer-groups" id="footerGroupsBar">
+        <a class="birja-group-pill" id="footerMainGroupLink" href="https://t.me/stroy373" target="_blank" rel="noopener noreferrer">✈️ Группа заказов @stroy373</a>
+      </div>
+      <div id="footerConceptText">Участники, строители и заказчики — самые лучшие!</div>
+    </footer>
   </main>
 
-  <footer class="site-footer">
-    <div id="ui-footer-concept">Строительная Биржа Молдовы • Участники, строители и заказчики — самые лучшие!</div>
-    <div style="margin-top:4px;font-size:12px;" id="ui-footer-ver">Витрина активных заказов за 30 дней • Автообновление каждые 2 мин</div>
-  </footer>
-
-  <div class="mobile-sticky-cta">
-    <button type="button" class="btn-post-order" id="btn-open-modal-bottom">
-      ➕ <span id="ui-btn-post-bottom">Разместить заказ</span>
-    </button>
-    <a href="https://t.me/BirjaStroy_bot" target="_blank" rel="noopener noreferrer" class="btn-open-bot" id="link-tg-bot-bottom">
-      ✈️ Бот
-    </a>
-  </div>
-
-  <!-- Модальное окно бесплатной подачи заказа с сайта (t611 = 3 -> ИИ Gemini -> рассылка) -->
-  <div class="modal-backdrop" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="ui-modal-title">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h2 class="modal-title" id="ui-modal-title">➕ Разместить строительный заказ</h2>
-        <button type="button" class="modal-close" id="btn-close-modal" aria-label="Закрыть">✕</button>
+  <div class="birja-modal-backdrop" id="orderModalBackdrop" aria-hidden="true">
+    <div class="birja-modal" id="orderModalCard" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+      <div class="birja-modal-head">
+        <h2 id="orderModalTitle">➕ Разместить заказ бесплатно</h2>
+        <button type="button" class="btn-modal-close" id="btnCloseOrderModal" aria-label="Закрыть">×</button>
       </div>
-
-      <form id="web-order-form" novalidate>
-        <p class="form-hint" id="ui-modal-lead" style="margin:0 0 12px;">
-          Размещение полностью бесплатное. ИИ-сметчик проверит заказ, добавит рыночный ориентир в леях и мгновенно разошлёт его свободным мастерам.
-        </p>
-
-        <!-- Антиспам-ловушка для ботов -->
-        <div style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true">
-          <input type="text" id="web-order-hp" name="website_url_hp" tabindex="-1" autocomplete="off">
+      <form id="newOrderForm" novalidate>
+        <input type="text" id="orderHpInput" name="hp" class="birja-hp-trap" tabindex="-1" autocomplete="off" />
+        <div class="birja-field">
+          <label for="orderNameInput" id="lblOrderName">Ваше имя (необязательно)</label>
+          <input type="text" id="orderNameInput" maxlength="48" placeholder="Например: Андрей" autocomplete="name" />
         </div>
-
-        <div class="form-group">
-          <label class="form-label" for="web-order-text" id="ui-lbl-desc">1. Что нужно сделать, район и бюджет *</label>
-          <textarea id="web-order-text" class="form-control" maxlength="1800" required
-                    placeholder="Например: Нужно положить плитку в ванной 22 м², Кишинёв (Ботаника), приступить можно в понедельник, бюджет договорной..."></textarea>
+        <div class="birja-field">
+          <label for="orderPhoneInput" id="lblOrderPhone">Мобильный телефон (Молдова: 06.. / 07.. / +373..)*</label>
+          <input type="tel" id="orderPhoneInput" inputmode="tel" required placeholder="069 000 000" autocomplete="tel" />
         </div>
-
-        <div class="form-group">
-          <label class="form-label" for="web-order-phone" id="ui-lbl-phone">2. Ваш мобильный номер (Молдова) *</label>
-          <input type="tel" id="web-order-phone" class="form-control" maxlength="20" required
-                 placeholder="069 123 456 или +373 69 123 456">
-          <div class="form-hint" id="ui-hint-phone">Номер скрыт от спам-ботов на витрине и открывается только зарегистрированным мастерам Биржи.</div>
+        <div class="birja-field">
+          <label for="orderTextInput" id="lblOrderText">Что нужно сделать, район/город, объём и бюджет*</label>
+          <textarea id="orderTextInput" required maxlength="2400" placeholder="Например: Нужен плиточник в Кишинёве (Чеканы), санузел 6 м², 350 лей/м², приступить можно завтра..."></textarea>
         </div>
-
-        <div class="form-group">
-          <label class="form-label" for="web-order-name" id="ui-lbl-name">3. Ваше имя (по желанию)</label>
-          <input type="text" id="web-order-name" class="form-control" maxlength="48" placeholder="Например: Александр">
-        </div>
-
-        <button type="submit" class="btn-submit-web" id="btn-submit-web-order">
-          ✅ Опубликовать заказ бесплатно
-        </button>
+        <button type="submit" class="birja-submit-btn" id="btnSubmitOrder">Отправить заказ на публикацию</button>
+        <div class="birja-form-status" id="orderFormStatus"></div>
       </form>
-
-      <div id="web-order-success-box" style="display:none;text-align:center;padding:8px 4px;">
-        <div style="font-size:38px;margin-bottom:6px;">✅</div>
-        <h3 style="margin:0 0 8px;font-size:17px;" id="ui-succ-title">Заказ принят и передан на публикацию!</h3>
-        <p style="font-size:13.5px;color:#475569;margin:0 0 14px;" id="ui-succ-desc">
-          В течение пары минут ИИ-сметчик Биржи оценит заявку и отправит её подходящим мастерам и в строительные группы.
-        </p>
-        <a href="https://t.me/BirjaStroy_bot" target="_blank" rel="noopener noreferrer"
-           class="btn-contact-tg" id="link-claim-order-tg" style="width:100%;padding:11px 14px;margin-bottom:8px;">
-          ✈️ Управлять заказом / Закрыть в 1 клик в Telegram
-        </a>
-        <button type="button" class="btn-load-more" id="btn-done-modal" style="margin:4px 0 0;padding:9px;">
-          Вернуться к витрине заказов
-        </button>
-      </div>
     </div>
   </div>
-
-  <div id="web-toast" class="web-toast" role="status" aria-live="polite"></div>
-
+  <!-- Конец HTML-Глава 1, функция №04 из 04 в этой главе | Уникальный номер: 104C -->
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <!-- # HTML-ГЛАВА 2 | КЛИЕНТСКИЙ ДВИЖОК ВИТРИНЫ: ПОИСК РАБОТ И РАЙОНОВ RU↔RO, СВОРАЧИВАНИЕ >320 СИМВ., 3 КНОПКИ ПАРТНЁРОВ 📢 И RU/RO -->
   <script>
-    "use strict";
+    (function () {
+      "use strict";
 
-    const BIRJA_WEB_CONFIG = {
-      botUsername: "BirjaStroy_bot",
-      botUrl: "https://t.me/BirjaStroy_bot",
-      gatewayUrl: "https://script.google.com/macros/s/AKfycbwZlmOiWl2lxlOfNmVXF0z3HYhk0AL0KYmNPs3VX-EPVHSTXZRvsqqJs4-USikIuYvohg/exec",
-      githubFeedUrl: "https://069888666.github.io/birjamd/orders_feed.json",
-      defaultTgGroupUrl: "https://t.me/stroy373",
-      defaultViberUrl: "https://invite.viber.com/",
-      pageSize: 15,
-      maxWindowDays: 30,
-      autoRefreshMs: 120000,
-      submitCooldownMs: 45000
-    };
+      var DEFAULT_EXEC_GATEWAY = "https://script.google.com/macros/s/AKfycbwZlmOiWl2lxlOfNmVXF0z3HYhk0AL0KYmNPs3VX-EPVHSTXZRvsqqJs4-USikIuYvohg/exec";
+      var STROY373_GROUP_URL = "https://t.me/stroy373";
+      var EXCLUDED_SITE_GROUPS = { "@bookingmd": true, "bookingmd": true };
+      var PAGE_RENDER_STEP = 25;
 
-    const BIRJA_WEB_STATE = {
-      lang: "ru",
-      orders: [],
-      filtered: [],
-      shownCount: 15,
-      searchQuery: "",
-      activeCategory: "all",
-      onlyDirectPhone: false,
-      onlyAboveMarket: false,
-      updatedAt: "",
-      lastSubmitTs: 0
-    };
+      var STATE = {
+        lang: (localStorage.getItem("birja_ui_lang") === "ro") ? "ro" : "ru",
+        orders: [],
+        filtered: [],
+        shownLimit: PAGE_RENDER_STEP,
+        activeCat: "",
+        query: "",
+        collapseChars: 320,
+        maxDays: 30,
+        botUsername: "BirjaStroy_bot",
+        botUrl: "https://t.me/BirjaStroy_bot",
+        groupUrl: STROY373_GROUP_URL,
+        groupLabelRu: "Группа заказов @stroy373",
+        gatewayUrl: DEFAULT_EXEC_GATEWAY,
+        modalOpenedAt: 0,
+        lastOpenTapY: 40,
+        expandedIds: {}
+      };
 
-    const _WEB_CHAR_NORM = {
-      "ё": "е", "ă": "a", "â": "a", "î": "i", "ș": "s", "ş": "s", "ț": "t", "ţ": "t"
-    };
-
-    const _WEB_SYNONYM_GROUPS = [
-      ["сантехник", "сантехника", "водопровод", "канализация", "труб", "смесител", "instalator", "apeduct", "canalizare", "tevi", "robinet"],
-      ["плитка", "плиточник", "кафель", "керамогранит", "брусчатка", "тротуарн", "teracota", "gresie", "faianta", "plitca", "pavaj", "bordur"],
-      ["крыша", "кровля", "кровельщик", "шифер", "металлочерепица", "водосток", "acoperis", "tigla", "sindrila", "jgheab"],
-      ["стяжка", "бетон", "бетонщик", "опалубка", "фундамент", "арматура", "монолит", "sapa", "beton", "betonist", "cofraj", "apalofca", "fundatie", "armatura"],
-      ["штукатурка", "штукатур", "шпаклевка", "шпатлевка", "маляр", "покраска", "обои", "tencuiala", "spaclu", "zugrav", "vopsit", "tapet", "tinca", "slefuit", "girafa"],
-      ["электрик", "электрика", "проводка", "электромонтаж", "розетк", "щиток", "electrician", "electric", "cablu", "prize"],
-      ["гипсокартон", "перегородк", "потолок", "rigips", "gips", "gipscarton", "tavan", "perete"],
-      ["кладка", "каменщик", "кирпич", "котелец", "газоблок", "фортан", "zidarie", "zidar", "cladit", "caramida", "cotilet", "bca", "fortan"],
-      ["фасад", "фасадчик", "утепление", "пенопласт", "минвата", "короед", "fatada", "fasada", "termoizolare", "penoplast", "polistiren", "vata"],
-      ["сварщик", "сварка", "металлоконструкц", "забор", "ворота", "навес", "sudor", "sudura", "sudat", "gard", "poarta", "copertina"],
-      ["разнорабочий", "разнорабочие", "подсобник", "грузчик", "копка", "траншея", "демонтаж", "строймусор", "уборка", "salahor", "hamal", "hamali", "muncitor", "baieti", "baiat", "flaca", "sapat", "sant", "demolare", "gunoi", "curatenie"],
-      ["плотник", "столяр", "ламинат", "паркет", "вагонка", "двери", "окна", "dulgher", "tamplar", "laminat", "parchet", "vagonca", "usi", "ferestre", "geamuri"]
-    ];
-
-    function _normWebText(raw) {
-      let s = String(raw || "").toLowerCase().replace(/\u00a0/g, " ");
-      for (const k in _WEB_CHAR_NORM) {
-        if (s.indexOf(k) !== -1) s = s.split(k).join(_WEB_CHAR_NORM[k]);
-      }
-      return s.replace(/\s+/g, " ").trim();
-    }
-
-    function _safeStorageGet(key, fallbackVal) {
-      try {
-        const v = window.localStorage.getItem(key);
-        return v !== null ? v : fallbackVal;
-      } catch (_e) {
-        return fallbackVal;
-      }
-    }
-
-    function _safeStorageSet(key, val) {
-      try {
-        window.localStorage.setItem(key, String(val));
-      } catch (_e) {}
-    }
-
-    // ==============================================================================
-    // БЛОК PUBLIC API HTML-ГЛАВЫ 1 (Инициализация витрины, загрузка фида, двуязычный поиск RU↔RO и подача t611=3)
-    // ==============================================================================
-
-    // HTML-Глава 1, функция №01 из 04 в этой главе | Уникальный номер: 101
-    function initBirjaWebVitrina() {
-      /* Инициализирует мобильную витрину birjamd (как автономно на GitHub Pages, так и внутри iframe Google Sites),
-         подключает живой поиск RU↔RO, чипы категорий, переключатель языка и автообновление ленты каждые 2 минуты.
-         Участники, строители и заказчики — самые лучшие! */
-      const savedLang = _safeStorageGet("birja_web_lang", "ru") === "ro" ? "ro" : "ru";
-      switchInterfaceLanguage(savedLang, true);
-
-      document.getElementById("btn-lang-ru").addEventListener("click", function () { switchInterfaceLanguage("ru", false); });
-      document.getElementById("btn-lang-ro").addEventListener("click", function () { switchInterfaceLanguage("ro", false); });
-
-      const searchInp = document.getElementById("search-orders-input");
-      const clearBtn = document.getElementById("btn-clear-search");
-      let debounceTimer = null;
-
-      searchInp.addEventListener("input", function () {
-        const q = String(searchInp.value || "").trim();
-        clearBtn.style.display = q ? "inline-flex" : "none";
-        clearTimeout(debounceTimer);
-        debounceTimer = setTimeout(function () {
-          BIRJA_WEB_STATE.searchQuery = q;
-          updateSubscribeBarUI();
-          renderOrdersGridAndPagination(true);
-        }, 140);
-      });
-
-      clearBtn.addEventListener("click", function () {
-        searchInp.value = "";
-        clearBtn.style.display = "none";
-        BIRJA_WEB_STATE.searchQuery = "";
-        updateSubscribeBarUI();
-        renderOrdersGridAndPagination(true);
-      });
-
-      const chipsBar = document.getElementById("category-chips-bar");
-      chipsBar.addEventListener("click", function (ev) {
-        const btn = ev.target.closest(".cat-chip");
-        if (!btn) return;
-        const cat = String(btn.getAttribute("data-cat") || "all");
-        BIRJA_WEB_STATE.activeCategory = cat;
-        Array.from(chipsBar.querySelectorAll(".cat-chip")).forEach(function (el) {
-          el.classList.toggle("active", el === btn);
-        });
-        updateSubscribeBarUI();
-        renderOrdersGridAndPagination(true);
-      });
-
-      document.getElementById("chk-only-phone").addEventListener("change", function (ev) {
-        BIRJA_WEB_STATE.onlyDirectPhone = Boolean(ev.target.checked);
-        renderOrdersGridAndPagination(true);
-      });
-
-      document.getElementById("chk-only-above").addEventListener("change", function (ev) {
-        BIRJA_WEB_STATE.onlyAboveMarket = Boolean(ev.target.checked);
-        renderOrdersGridAndPagination(true);
-      });
-
-      document.getElementById("btn-load-more").addEventListener("click", function () {
-        BIRJA_WEB_STATE.shownCount += BIRJA_WEB_CONFIG.pageSize;
-        renderOrdersGridAndPagination(false);
-      });
-
-      openOrderModalAndBindForm("init");
-      updateSubscribeBarUI();
-      loadOrdersFeedWithFallback(false);
-
-      setInterval(function () {
-        loadOrdersFeedWithFallback(true);
-      }, BIRJA_WEB_CONFIG.autoRefreshMs);
-    }
-    // Конец HTML-Глава 1, функция №01 из 04 в этой главе | Уникальный номер: 101C
-
-    // HTML-Глава 1, функция №02 из 04 в этой главе | Уникальный номер: 102
-    async function loadOrdersFeedWithFallback(isSilent) {
-      /* Загружает свежий пакет активных заказов orders_feed.json (локальный домен GitHub Pages -> абсолютный URL
-         069888666.github.io/birjamd/orders_feed.json для iframe Google Sites -> резервный запрос к шлюзу /exec).
-         Участники, строители и заказчики — самые лучшие! */
-      const bust = "t=" + Math.floor(Date.now() / 30000);
-      const host = String(location.hostname || "").toLowerCase();
-      const urlsToTry = [];
-
-      if (host.indexOf("github.io") !== -1 || host === "localhost" || host === "127.0.0.1") {
-        urlsToTry.push("./orders_feed.json?" + bust);
-      }
-      urlsToTry.push(BIRJA_WEB_CONFIG.githubFeedUrl + "?" + bust);
-
-      if (BIRJA_WEB_CONFIG.gatewayUrl.indexOf("https://script.google.com/macros/s/") === 0) {
-        const sep = BIRJA_WEB_CONFIG.gatewayUrl.indexOf("?") !== -1 ? "&" : "?";
-        urlsToTry.push(BIRJA_WEB_CONFIG.gatewayUrl + sep + "action=public_orders_feed&" + bust);
-      }
-
-      let loadedPayload = null;
-      for (let i = 0; i < urlsToTry.length; i++) {
-        try {
-          const resp = await fetch(urlsToTry[i], { method: "GET", cache: "no-store" });
-          if (!resp.ok) continue;
-          const data = await resp.json();
-          if (data && Array.isArray(data.orders)) {
-            loadedPayload = data;
-            break;
-          }
-        } catch (_err) {}
-      }
-
-      if (!loadedPayload) {
-        if (!isSilent && BIRJA_WEB_STATE.orders.length === 0) {
-          const grid = document.getElementById("orders-grid");
-          const msgEmpty = BIRJA_WEB_STATE.lang === "ro"
-            ? "⚠️ Conexiune temporară cu serverul. Deschideți comenzile direct în Telegram-bot!"
-            : "⚠️ Обновляем витрину заказов. Все свежие заявки уже доступны напрямую в нашем Telegram-боте!";
-          grid.innerHTML = `<div class="empty-box">${escapeHtmlSafe(msgEmpty)}<div style="margin-top:12px;"><a class="btn-contact-tg" href="${escapeHtmlSafe(BIRJA_WEB_CONFIG.botUrl)}" target="_blank" rel="noopener noreferrer">✈️ @${escapeHtmlSafe(BIRJA_WEB_CONFIG.botUsername)}</a></div></div>`;
+      var I18N = {
+        ru: {
+          headerTitle: "🏗 Строительная Биржа Молдовы",
+          badgeDays: "Актуально {d} дней",
+          addOrderBtn: "➕ Разместить заказ бесплатно",
+          groupBtn: "✈️ {lbl}",
+          botBtn: "🤖 Бот @{bot}",
+          searchPh: "🔍 Поиск работ и районов (RU / RO): плитка, Чеканы, Ciocana, teracotă...",
+          loading: "Загрузка свежих заказов...",
+          foundCount: "Найдено актуальных заказов: {n}",
+          subWordBtn: "🔔 Получать «{w}» в Telegram",
+          loadMore: "Показать ещё заказы ({rem}) ▾",
+          emptySearch: "По вашему запросу сейчас нет активных заказов за {d} дней. Попробуйте другое слово или подпишитесь на уведомления в Telegram-боте.",
+          expandMore: "Развернуть полностью ▾",
+          collapseLess: "Свернуть ▴",
+          aiPrefix: "💡 Ориентир Биржи: ",
+          partnerBadge: "📢 Проверенный партнёр",
+          photosBadge: "📸 Фото: {n}",
+          viewsBadge: "👀 {n}",
+          openContactsTg: "📞 Позвонить / Контакты",
+          callNow: "📞 Позвонить",
+          viberBtn: "💬 Viber",
+          waBtn: "🟢 WhatsApp",
+          modalTitle: "➕ Разместить заказ бесплатно",
+          lblName: "Ваше имя (необязательно)",
+          phName: "Например: Андрей",
+          lblPhone: "Мобильный телефон (Молдова: 06.. / 07.. / +373..)*",
+          phPhone: "069 000 000",
+          lblText: "Что нужно сделать, район/город, объём и бюджет*",
+          phText: "Например: Нужен плиточник в Кишинёве (Чеканы), санузел 6 м², 350 лей/м², приступить можно завтра...",
+          submitBtn: "Отправить заказ на публикацию",
+          sendingBtn: "⏳ Отправляем заявку...",
+          errPhone: "Укажите корректный мобильный номер Молдовы (06... / 07... / +373...).",
+          errText: "Опишите подробнее, какую строительную работу нужно выполнить (минимум 6 букв).",
+          errNet: "Не удалось связаться с сервером. Проверьте интернет и попробуйте ещё раз.",
+          okSaved: "✅ Заказ №{id} принят! После быстрой проверки ИИ (обычно до 1 мин) он появится в группе @stroy373, у мастеров и на сайте.",
+          claimBtn: "✈️ Управлять / закрыть заказ №{id} в Telegram"
+        },
+        ro: {
+          headerTitle: "🏗 Bursa Construcțiilor din Moldova",
+          badgeDays: "Actual {d} zile",
+          addOrderBtn: "➕ Plasează comandă gratuit",
+          groupBtn: "✈️ Grup comenzi @stroy373",
+          botBtn: "🤖 Bot @{bot}",
+          searchPh: "🔍 Caută lucrări și sectoare (RO / RU): teracotă, Ciocana, instalator...",
+          loading: "Se încarcă comenzile recente...",
+          foundCount: "Comenzi active găsite: {n}",
+          subWordBtn: "🔔 Abonare la «{w}» în Telegram",
+          loadMore: "Arată mai multe comenzi ({rem}) ▾",
+          emptySearch: "Nu s-au găsit comenzi active în ultimele {d} zile. Încercați alt cuvânt sau abonați-vă în botul Telegram.",
+          expandMore: "Vezi tot textul ▾",
+          collapseLess: "Restrânge ▴",
+          aiPrefix: "💡 Estimare Bursă: ",
+          partnerBadge: "📢 Partener verificat",
+          photosBadge: "📸 Foto: {n}",
+          viewsBadge: "👀 {n}",
+          openContactsTg: "📞 Sună / Contacte",
+          callNow: "📞 Sună",
+          viberBtn: "💬 Viber",
+          waBtn: "🟢 WhatsApp",
+          modalTitle: "➕ Plasează o comandă gratuit",
+          lblName: "Numele dvs. (opțional)",
+          phName: "De exemplu: Andrei",
+          lblPhone: "Telefon mobil (Moldova: 06.. / 07.. / +373..)*",
+          phPhone: "069 000 000",
+          lblText: "Ce trebuie de făcut, sector/oraș, volum și buget*",
+          phText: "De exemplu: Caut meșter faianțar în Chișinău (Ciocana), baie 6 m², 350 lei/m²...",
+          submitBtn: "Trimite comanda spre publicare",
+          sendingBtn: "⏳ Se trimite...",
+          errPhone: "Introduceți un număr mobil valid din Moldova (06... / 07... / +373...).",
+          errText: "Descrieți mai detaliat lucrarea de construcție necesară.",
+          errNet: "Eroare de conexiune. Verificați internetul și încercați din nou.",
+          okSaved: "✅ Comanda №{id} a fost recepționată! După verificarea AI va apărea în @stroy373, la meșteri și pe site.",
+          claimBtn: "✈️ Gestionează / închide comanda №{id} în Telegram"
         }
-        return false;
+      };
+
+      var SYNONYM_GROUPS = [
+        ["сантехник", "сантехника", "водопровод", "канализация", "труб", "смесител", "отопление", "котел", "радиатор", "бойлер", "instalator", "santehnic", "apeduct", "canalizare", "tevi", "robinet", "cazan", "calorifer", "boiler"],
+        ["плитка", "плиточник", "кафель", "керамогранит", "брусчатка", "тротуарн", "затирка", "teracota", "gresie", "faianta", "plitca", "pavaj", "bordur", "zatirca"],
+        ["крыша", "кровля", "кровельщик", "шифер", "металлочерепица", "водосток", "рубероид", "acoperis", "tigla", "sindrila", "jgheab", "ruberoid"],
+        ["стяжка", "бетон", "бетонщик", "опалубка", "фундамент", "арматура", "монолит", "перекрытие", "sapa", "steasca", "beton", "betonist", "cofraj", "apalofca", "apalovca", "fundatie", "temelie", "armatura", "planseu"],
+        ["штукатурка", "штукатур", "шпаклевка", "шпатлевка", "маляр", "малярка", "покраска", "обои", "шлифовка", "откос", "tencuiala", "stucaturca", "spaclu", "gletuire", "zugrav", "malearca", "maliar", "vopsit", "tapet", "tinca", "slefuit", "scurit", "girafa"],
+        ["электрик", "электрика", "проводка", "электромонтаж", "розетк", "щиток", "кабел", "electrician", "electric", "cablu", "prize", "panou"],
+        ["гипсокартон", "перегородк", "потолок", "армстронг", "rigips", "gips", "gipscarton", "ghipsocarton", "tavan", "perete", "perigaroci"],
+        ["кладка", "каменщик", "кирпич", "котелец", "газоблок", "фортан", "zidarie", "zidar", "cladit", "clatca", "kladca", "caramida", "cotilet", "bca", "beciaua", "fortan"],
+        ["фасад", "фасадчик", "утепление", "пенопласт", "минвата", "короед", "альпинист", "высотник", "fatada", "fasada", "termoizolare", "penoplast", "polistiren", "vata", "alpinist"],
+        ["сварщик", "сварка", "металлоконструкц", "забор", "ворота", "навес", "болгарк", "слесарь", "sudor", "sudura", "sudat", "confectii metalice", "gard", "poarta", "copertina", "bulgarca"],
+        ["разнорабочий", "разнорабочие", "подсобник", "грузчик", "копка", "траншея", "демонтаж", "строймусор", "мусор", "уборка", "salahor", "patsobnic", "hamal", "hamali", "muncitor", "auxiliar", "baieti", "baiat", "sapat", "sant", "demolare", "demolari", "stroimusor", "gunoi", "curatenie"],
+        ["плотник", "столяр", "ламинат", "паркет", "вагонка", "двери", "окна", "стеклопакет", "dulgher", "tamplar", "timplar", "laminat", "parchet", "vagonca", "usi", "ferestre", "geamuri", "steclopachet"],
+        ["экскаватор", "спецтехника", "бобкат", "манипулятор", "автолифт", "бус", "excavator", "bobcat", "manipulator", "autolift"],
+        ["чеканы", "чекан", "ciocana", "cicana"],
+        ["рышкановка", "рышкановк", "riscani", "riscanovca", "riscanova"],
+        ["ботаника", "ботаник", "botanica", "botanika"],
+        ["буюканы", "буюкан", "buiucani", "buicani"],
+        ["центр", "центре", "centru"],
+        ["телецентр", "скиноаса", "telecentru", "schinoasa"],
+        ["скулянка", "скулянк", "sculeanca", "sculeni"],
+        ["старая почта", "пошта веке", "posta veche", "psta veche"],
+        ["дурлешты", "дурлешт", "durlesti"],
+        ["ставчены", "ставчен", "stauceni"],
+        ["яловены", "яловен", "ialoveni"],
+        ["кодру", "костюжены", "codru", "costiujeni"],
+        ["бубуечь", "бубуечи", "bubuieci", "bubueci"],
+        ["данчены", "данчен", "danceni"],
+        ["бачой", "сатул жерман", "bacioi", "satul german", "satu german"],
+        ["гидигич", "трушены", "ватра", "ghidighici", "truseni", "vatra"],
+        ["страшены", "страшен", "сирець", "сирец", "straseni", "sireti", "siret"],
+        ["мерены", "мирены", "новые анены", "анены", "mereni", "mireni", "anenii noi", "aneni noi"],
+        ["бельцы", "бельц", "balti"],
+        ["оргеев", "орхей", "orhei"],
+        ["унгены", "унген", "ungheni"],
+        ["калараш", "calarasi"],
+        ["чимишлия", "cimislia"]
+      ];
+
+      // HTML-Глава 2, функция №01 из 04 в этой главе | Уникальный номер: 201
+      function escapeHtmlSafe(rawStr) {
+        return String(rawStr === null || rawStr === undefined ? "" : rawStr)
+          .replace(/&/g, "\x26amp;")
+          .replace(/</g, "\x26lt;")
+          .replace(/>/g, "\x26gt;")
+          .replace(/"/g, "\x26quot;")
+          .replace(/'/g, "\x26#39;");
       }
 
-      if (loadedPayload.bot_username) {
-        BIRJA_WEB_CONFIG.botUsername = String(loadedPayload.bot_username).replace(/^@+/, "");
-        BIRJA_WEB_CONFIG.botUrl = "https://t.me/" + BIRJA_WEB_CONFIG.botUsername;
+      function t(key, vars) {
+        var pack = I18N[STATE.lang] || I18N.ru;
+        var s = pack[key] || I18N.ru[key] || key;
+        if (vars) {
+          Object.keys(vars).forEach(function (k) {
+            s = s.split("{" + k + "}").join(String(vars[k]));
+          });
+        }
+        return s;
       }
-      if (loadedPayload.gateway_url && String(loadedPayload.gateway_url).indexOf("https://script.google.com/") === 0) {
-        BIRJA_WEB_CONFIG.gatewayUrl = String(loadedPayload.gateway_url).trim();
+
+      function normSearchStr(raw) {
+        return String(raw || "").toLowerCase()
+          .replace(/ё/g, "е").replace(/[ăâ]/g, "a").replace(/î/g, "i")
+          .replace(/[șş]/g, "s").replace(/[țţ]/g, "t")
+          .replace(/\s+/g, " ").trim();
       }
-      if (loadedPayload.community_tg_url) {
-        document.getElementById("link-tg-group").href = String(loadedPayload.community_tg_url);
-      }
-      if (loadedPayload.community_viber_url) {
-        document.getElementById("link-viber-comm").href = String(loadedPayload.community_viber_url);
-      }
-      document.getElementById("link-tg-bot").href = BIRJA_WEB_CONFIG.botUrl;
-      document.getElementById("link-tg-bot-bottom").href = BIRJA_WEB_CONFIG.botUrl;
 
-      BIRJA_WEB_STATE.orders = loadedPayload.orders || [];
-      BIRJA_WEB_STATE.updatedAt = String(loadedPayload.updated_at || "");
-      updateSubscribeBarUI();
-      renderOrdersGridAndPagination(!isSilent);
-      return true;
-    }
-    // Конец HTML-Глава 1, функция №02 из 04 в этой главе | Уникальный номер: 102C
-
-    // HTML-Глава 1, функция №03 из 04 в этой главе | Уникальный номер: 103
-    function filterOrdersBilingualRuRo(ordersList, queryStr, categoryKey, onlyAboveMarket, onlyDirectPhone) {
-      /* Отбирает активные заказы не старше 30 дней с поддержкой двуязычных синонимов RU↔RO и стройсленга Молдовы
-         («плитка» ↔ «teracotă / gresie / pavaj», «крыша» ↔ «acoperiș», «сантехник» ↔ «instalator», «стяжка» ↔ «șapă»).
-         Участники, строители и заказчики — самые лучшие! */
-      const list = Array.isArray(ordersList) ? ordersList : [];
-      const cutoffMs = Date.now() - BIRJA_WEB_CONFIG.maxWindowDays * 86400 * 1000;
-
-      function _expandTerms(seedTerm) {
-        const cleanSeed = _normWebText(seedTerm);
-        if (!cleanSeed) return [];
-        const parts = cleanSeed.split(/[,;\s]+/).filter(Boolean);
-        const expanded = [];
-
-        for (let i = 0; i < parts.length; i++) {
-          const tok = parts[i];
-          const stem = tok.length >= 5 ? tok.replace(/(?:ами|ями|ого|его|ому|ему|ыми|ими|ей|ой|ый|ий|ая|ое|ые|ие|ов|ев|ам|ям|ом|ем|ую|а|я|о|е|ы|и|у|ю|ь|ilor|ului|uri|ele|ile|ul|le)$/i, "") : tok;
-          const groupSet = new Set([tok]);
-          if (stem.length >= 4) groupSet.add(stem);
-
-          for (let g = 0; g < _WEB_SYNONYM_GROUPS.length; g++) {
-            const grp = _WEB_SYNONYM_GROUPS[g];
-            const hit = grp.some(function (w) {
-              return w === tok || (stem.length >= 4 && (w.indexOf(stem) === 0 || stem.indexOf(w) === 0));
-            });
-            if (hit) {
-              for (let k = 0; k < grp.length; k++) groupSet.add(grp[k]);
+      function expandQueryTerms(termNorm) {
+        var out = [termNorm];
+        for (var i = 0; i < SYNONYM_GROUPS.length; i++) {
+          var grp = SYNONYM_GROUPS[i];
+          var hit = false;
+          for (var j = 0; j < grp.length; j++) {
+            var gw = grp[j];
+            if (gw === termNorm || (termNorm.length >= 4 && gw.indexOf(termNorm) === 0) || (gw.length >= 4 && termNorm.indexOf(gw) === 0)) {
+              hit = true;
+              break;
             }
           }
-          expanded.push(Array.from(groupSet));
+          if (hit) {
+            for (var k = 0; k < grp.length; k++) {
+              if (out.indexOf(grp[k]) < 0) out.push(grp[k]);
+            }
+          }
         }
-        return expanded;
+        return out;
       }
 
-      const catGroups = (categoryKey && categoryKey !== "all" && categoryKey !== "above")
-        ? _expandTerms(categoryKey)
-        : [];
-      const queryGroups = queryStr ? _expandTerms(queryStr) : [];
-      const wantAbove = Boolean(onlyAboveMarket || categoryKey === "above");
-
-      return list.filter(function (item) {
-        if (!item || !item.text) return false;
-        if (item.dt) {
-          const parsedTs = Date.parse(String(item.dt).replace(" ", "T"));
-          if (!isNaN(parsedTs) && parsedTs < cutoffMs) return false;
+      function extractCleanCardParts(item) {
+        var body = String((item && item.text) || "").replace(/\r\n/g, "\n").trim();
+        var evalTxt = String((item && item.eval) || "").trim();
+        if (!evalTxt) {
+          var mLeg = body.match(/(?:\n\s*\n|\n)(?:💡\s*)?(?:оценка\s+бота(?:\s+для\s+соискателя)?\s*:|оценка\s+для\s+соискателя\s*:|оценка\s*:\s*(?=[0-9~≈околоотвсреднемрыноч]))([\s\S]*)$/i);
+          if (mLeg && mLeg.index > 10) {
+            evalTxt = mLeg[1].replace(/\s+/g, " ").trim().replace(/\)+$/, "");
+            body = body.slice(0, mLeg.index).trim();
+          }
         }
-        if (onlyDirectPhone && !item.has_phone && !item.open_phone) return false;
-        if (wantAbove && !item.above_market) return false;
+        return { body: body, eval: item && item.is_advertiser ? "" : evalTxt };
+      }
 
-        if (catGroups.length === 0 && queryGroups.length === 0) return true;
+      function getVisitorId() {
+        try {
+          var v = localStorage.getItem("birja_vid");
+          if (!v) {
+            v = "v" + Math.random().toString(36).slice(2, 11) + Date.now().toString(36).slice(-5);
+            localStorage.setItem("birja_vid", v);
+          }
+          return v;
+        } catch (_e) {
+          return "anon";
+        }
+      }
 
-        const hay = _normWebText((item.title || "") + " " + (item.text || ""));
-        if (catGroups.length > 0) {
-          const okCat = catGroups.every(function (synArr) {
-            return synArr.some(function (syn) { return hay.indexOf(syn) !== -1; });
+      function trackAdvertiserClick(oid) {
+        var cleanOid = String(oid || "").replace(/\D/g, "");
+        if (!cleanOid || !STATE.gatewayUrl) return;
+        var storageKey = "birja_adclk_" + cleanOid;
+        var nowMs = Date.now();
+        try {
+          var prevMs = Number(localStorage.getItem(storageKey) || "0");
+          if (prevMs > 0 && (nowMs - prevMs) < 21600000) return;
+          localStorage.setItem(storageKey, String(nowMs));
+        } catch (_eLs) {}
+
+        for (var i = 0; i < STATE.orders.length; i++) {
+          if (String(STATE.orders[i].id) === cleanOid) {
+            STATE.orders[i].views = Math.max(0, Number(STATE.orders[i].views || 0)) + 1;
+            var badgeEl = document.getElementById("views-pill-" + cleanOid);
+            if (badgeEl) badgeEl.textContent = t("viewsBadge", { n: STATE.orders[i].views });
+            break;
+          }
+        }
+        var sep = STATE.gatewayUrl.indexOf("?") >= 0 ? "&" : "?";
+        var pingUrl = STATE.gatewayUrl + sep + "action=track_web_ad_click&oid=" + encodeURIComponent(cleanOid) + "&vid=" + encodeURIComponent(getVisitorId());
+        try {
+          fetch(pingUrl, { method: "GET", mode: "no-cors", keepalive: true }).catch(function () {});
+        } catch (_eF) {}
+      }
+      // Конец HTML-Глава 2, функция №01 из 04 в этой главе | Уникальный номер: 201C
+
+      // HTML-Глава 2, функция №02 из 04 в этой главе | Уникальный номер: 202
+      function matchOrderByQuery(item, rawQuery) {
+        if (!rawQuery) return true;
+        if (rawQuery === "📢") return Boolean(item.is_advertiser);
+        var qNorm = normSearchStr(rawQuery);
+        if (!qNorm) return true;
+
+        var hay = normSearchStr([item.title || "", item.text || "", item.viber_note || ""].join(" "));
+        if (!hay) return false;
+        if (hay.indexOf(qNorm) >= 0) return true;
+
+        var multiPhrases = ["старая почта", "пошта веке", "posta veche", "psta veche", "сатул жерман", "satul german", "новые анены", "anenii noi"];
+        for (var m = 0; m < multiPhrases.length; m++) {
+          if (qNorm.indexOf(multiPhrases[m]) >= 0) {
+            var expM = expandQueryTerms(multiPhrases[m]);
+            var hitPhrase = expM.some(function (cand) { return hay.indexOf(cand) >= 0; });
+            if (hitPhrase) return true;
+          }
+        }
+
+        var parts = qNorm.split(/[,;/|\s]+/).filter(function (w) { return w.length >= 2; });
+        if (parts.length === 0) return true;
+
+        return parts.every(function (part) {
+          var cands = expandQueryTerms(part);
+          for (var c = 0; c < cands.length; c++) {
+            var cw = cands[c];
+            if (hay.indexOf(cw) >= 0) return true;
+            if (cw.length >= 5 && hay.indexOf(cw.slice(0, -1)) >= 0) return true;
+          }
+          return false;
+        });
+      }
+
+      function encodeTelegramSubParam(wordStr) {
+        var clean = String(wordStr || "").replace(/[^\w\sа-яА-ЯёЁăâîșşțţĂÂÎȘŞȚŢ-]/g, " ").replace(/\s+/g, " ").trim().slice(0, 26);
+        if (!clean || clean === "📢") return "";
+        try {
+          var utf8Bytes = encodeURIComponent(clean).replace(/%([0-9A-F]{2})/g, function (_m, p1) {
+            return String.fromCharCode(parseInt(p1, 16));
           });
-          if (!okCat) return false;
+          var b64 = btoa(utf8Bytes).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+          return ("sub_b64_" + b64).slice(0, 62);
+        } catch (_e) {
+          return "";
         }
-        if (queryGroups.length > 0) {
-          const okQ = queryGroups.every(function (synArr) {
-            return synArr.some(function (syn) { return hay.indexOf(syn) !== -1; });
+      }
+
+      function formatDisplayDate(dtStr) {
+        var s = String(dtStr || "").trim();
+        var m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{2}):(\d{2}))?/);
+        if (m) return m[3] + "." + m[2] + "." + m[1] + (m[4] ? (" " + m[4] + ":" + m[5]) : "");
+        return s;
+      }
+
+      function renderOrdersFeed() {
+        var combinedQuery = [STATE.activeCat, STATE.query].filter(Boolean).join(" ").trim();
+        if (STATE.activeCat === "📢") {
+          STATE.filtered = STATE.orders.filter(function (o) {
+            return Boolean(o.is_advertiser) && (!STATE.query || matchOrderByQuery(o, STATE.query));
           });
-          if (!okQ) return false;
+        } else {
+          STATE.filtered = STATE.orders.filter(function (o) {
+            return (!STATE.activeCat || matchOrderByQuery(o, STATE.activeCat)) && (!STATE.query || matchOrderByQuery(o, STATE.query));
+          });
         }
-        return true;
-      });
-    }
-    // Конец HTML-Глава 1, функция №03 из 04 в этой главе | Уникальный номер: 103C
 
-    // HTML-Глава 1, функция №04 из 04 в этой главе | Уникальный номер: 104
-    function openOrderModalAndBindForm(mode) {
-      /* Управляет модальным окном подачи бесплатного заказа с веб-витрины: проверяет телефон 373XXXXXXXX и стоп-слова,
-         соблюдает антифлуд-кулдаун и отправляет POST text/plain на шлюз /exec с кодом t611 = 3 (ИИ-проверка Gemini 4 Argon).
-         Участники, строители и заказчики — самые лучшие! */
-      const modal = document.getElementById("order-modal");
-      const formEl = document.getElementById("web-order-form");
-      const succBox = document.getElementById("web-order-success-box");
+        var counterEl = document.getElementById("ordersCounterText");
+        if (counterEl) counterEl.textContent = t("foundCount", { n: STATE.filtered.length });
 
-      function _openModal() {
-        formEl.style.display = "block";
-        succBox.style.display = "none";
-        modal.classList.add("open");
-      }
+        var subBtn = document.getElementById("btnSubscribeWord");
+        var activeWord = (STATE.query || (STATE.activeCat !== "📢" ? STATE.activeCat : "")).trim();
+        var subParam = encodeTelegramSubParam(activeWord);
+        if (subBtn) {
+          if (activeWord && subParam) {
+            subBtn.style.display = "inline-flex";
+            subBtn.textContent = t("subWordBtn", { w: activeWord.slice(0, 20) });
+            subBtn.onclick = function () {
+              window.open("https://t.me/" + STATE.botUsername + "?start=" + subParam, "_blank", "noopener,noreferrer");
+            };
+          } else {
+            subBtn.style.display = "none";
+          }
+        }
 
-      function _closeModal() {
-        modal.classList.remove("open");
-      }
+        var listEl = document.getElementById("ordersFeedList");
+        var moreBtn = document.getElementById("btnLoadMoreOrders");
+        if (!listEl) return;
 
-      if (mode === "open") {
-        _openModal();
-        return;
-      }
-
-      document.getElementById("btn-open-modal-top").addEventListener("click", _openModal);
-      document.getElementById("btn-open-modal-bottom").addEventListener("click", _openModal);
-      document.getElementById("btn-close-modal").addEventListener("click", _closeModal);
-      document.getElementById("btn-done-modal").addEventListener("click", _closeModal);
-      modal.addEventListener("click", function (ev) {
-        if (ev.target === modal) _closeModal();
-      });
-
-      formEl.addEventListener("submit", async function (ev) {
-        ev.preventDefault();
-        const isRo = BIRJA_WEB_STATE.lang === "ro";
-        const hpVal = String(document.getElementById("web-order-hp").value || "").trim();
-        if (hpVal) return;
-
-        const nowTs = Date.now();
-        if (nowTs - BIRJA_WEB_STATE.lastSubmitTs < BIRJA_WEB_CONFIG.submitCooldownMs) {
-          showWebToast(isRo ? "⏳ Așteptați 45 secunde înainte de a trimite o altă comandă." : "⏳ Пожалуйста, подождите 45 секунд перед повторной отправкой.", true);
+        if (STATE.filtered.length === 0) {
+          listEl.innerHTML = "<div class='birja-empty-box'>" + escapeHtmlSafe(t("emptySearch", { d: STATE.maxDays })) + "</div>";
+          if (moreBtn) moreBtn.style.display = "none";
           return;
         }
 
-        const rawDesc = String(document.getElementById("web-order-text").value || "").replace(/\s+\n/g, "\n").trim();
-        const rawPhone = String(document.getElementById("web-order-phone").value || "").trim();
-        const rawName = String(document.getElementById("web-order-name").value || "").replace(/\s+/g, " ").trim();
+        var slice = STATE.filtered.slice(0, STATE.shownLimit);
+        var limitChars = Math.max(160, Number(STATE.collapseChars || 320));
+        var htmlCards = [];
 
-        if (rawDesc.replace(/[^A-Za-zА-Яа-яЁёĂăÂâÎîȘșŞşȚțŢţ]/g, "").length < 10) {
-          showWebToast(isRo ? "⚠️ Descrieți lucrarea mai detaliat (volum, sector, termen)." : "⚠️ Опишите задачу подробнее (что сделать, объём и район).", true);
-          return;
-        }
+        for (var i = 0; i < slice.length; i++) {
+          var it = slice[i];
+          var oid = String(it.id || "");
+          var isAdv = Boolean(it.is_advertiser);
+          var parts = extractCleanCardParts(it);
+          var fullText = parts.body;
+          var isExpanded = Boolean(STATE.expandedIds[oid]);
+          var needCollapse = fullText.length > (limitChars + 38);
+          var shownText = fullText;
+          if (needCollapse && !isExpanded) {
+            var cut = fullText.slice(0, limitChars);
+            var lastSp = cut.lastIndexOf(" ");
+            if (lastSp > limitChars - 55) cut = cut.slice(0, lastSp);
+            shownText = cut.replace(/[.,;:\s]+$/, "") + "…";
+          }
 
-        const stopHit = checkWebOrderClientStopWords(rawDesc);
-        if (stopHit) {
-          showWebToast(
-            isRo
-              ? "ℹ️ Pe Bursă se publică gratuit doar comenzi directe pentru căutarea meșterilor (fără reclamă de servicii)."
-              : "ℹ️ На Бирже бесплатно размещаются только прямые заказы на поиск мастеров (для рекламы услуг откройте «👛 Кошелек» в боте).",
-            true
+          var pills = ["<span class='order-pill'>№" + escapeHtmlSafe(oid) + "</span>"];
+          if (isAdv) pills.push("<span class='order-pill partner'>" + escapeHtmlSafe(t("partnerBadge")) + "</span>");
+          if (it.above_market) pills.push("<span class='order-pill hot'>" + escapeHtmlSafe(it.above_market) + "</span>");
+          if (Number(it.photos_count || 0) > 0) pills.push("<span class='order-pill'>" + escapeHtmlSafe(t("photosBadge", { n: it.photos_count })) + "</span>");
+          pills.push("<span class='order-pill' id='views-pill-" + escapeHtmlSafe(oid) + "'>" + escapeHtmlSafe(t("viewsBadge", { n: Math.max(0, Number(it.views || 0)) })) + "</span>");
+
+          var openDigits = String(it.open_phone || "").replace(/\D/g, "");
+          if (!openDigits && isAdv && it.phone_preview && it.phone_preview.indexOf("*") < 0) {
+            openDigits = String(it.phone_preview).replace(/\D/g, "");
+          }
+
+          var footHtml = "";
+          if (isAdv && openDigits.length >= 8) {
+            var telHref = it.tel_url || ("tel:+" + openDigits);
+            var sepGw = STATE.gatewayUrl.indexOf("?") >= 0 ? "&" : "?";
+            var vibHref = it.viber_url || (STATE.gatewayUrl + sepGw + "action=viber_chat&phone=" + openDigits);
+            var waHref = it.whatsapp_url || ("https://wa.me/" + openDigits);
+            footHtml = "<div class='partner-actions-grid'>" +
+              "<a class='btn-partner-act tel' href='" + escapeHtmlSafe(telHref) + "' target='_top' data-ad-oid='" + escapeHtmlSafe(oid) + "'>" + escapeHtmlSafe(t("callNow")) + "</a>" +
+              "<a class='btn-partner-act vib' href='" + escapeHtmlSafe(vibHref) + "' target='_blank' rel='noopener noreferrer' data-ad-oid='" + escapeHtmlSafe(oid) + "'>" + escapeHtmlSafe(t("viberBtn")) + "</a>" +
+              "<a class='btn-partner-act wa' href='" + escapeHtmlSafe(waHref) + "' target='_blank' rel='noopener noreferrer' data-ad-oid='" + escapeHtmlSafe(oid) + "'>" + escapeHtmlSafe(t("waBtn")) + "</a>" +
+              "</div>";
+          } else {
+            var botHref = it.bot_url || ("https://t.me/" + STATE.botUsername + "?start=ord_" + oid);
+            var phHint = it.phone_preview ? ("<span class='order-meta-right'>📱 " + escapeHtmlSafe(it.phone_preview) + "</span>") : "";
+            footHtml = "<a class='btn-contact-open' href='" + escapeHtmlSafe(botHref) + "' target='_blank' rel='noopener noreferrer'>" + escapeHtmlSafe(t("openContactsTg")) + "</a>" + phHint;
+          }
+
+          htmlCards.push(
+            "<article class='order-card" + (isAdv ? " is-advertiser" : "") + "'>" +
+              "<div class='order-card-head'>" +
+                "<div class='order-pills-wrap'>" + pills.join("") + "</div>" +
+                "<span>" + escapeHtmlSafe(formatDisplayDate(it.dt)) + "</span>" +
+              "</div>" +
+              "<p class='order-card-body'>" + escapeHtmlSafe(shownText) + "</p>" +
+              (needCollapse ? ("<button type='button' class='btn-expand-text' data-toggle-oid='" + escapeHtmlSafe(oid) + "'>" + escapeHtmlSafe(isExpanded ? t("collapseLess") : t("expandMore")) + "</button>") : "") +
+              (parts.eval ? ("<div class='order-ai-box'>" + escapeHtmlSafe(t("aiPrefix") + parts.eval) + "</div>") : "") +
+              (it.viber_note ? ("<div class='order-viber-tag'>💬 " + escapeHtmlSafe(it.viber_note) + "</div>") : "") +
+              "<div class='order-card-foot'>" + footHtml + "</div>" +
+            "</article>"
           );
-          return;
         }
 
-        const phone373 = normalizeMoldovaPhoneWeb(rawPhone);
-        if (!phone373) {
-          showWebToast(isRo ? "📱 Introduceți un număr mobil valid din Moldova (06... sau 07...)." : "📱 Введите корректный мобильный номер Молдовы (06... или 07...).", true);
-          return;
+        listEl.innerHTML = htmlCards.join("");
+        if (moreBtn) {
+          var rem = STATE.filtered.length - slice.length;
+          if (rem > 0) {
+            moreBtn.style.display = "block";
+            moreBtn.textContent = t("loadMore", { rem: rem });
+          } else {
+            moreBtn.style.display = "none";
+          }
+        }
+      }
+      // Конец HTML-Глава 2, функция №02 из 04 в этой главе | Уникальный номер: 202C
+
+      // HTML-Глава 2, функция №03 из 04 в этой главе | Уникальный номер: 203
+      function applyLanguageUi() {
+        document.documentElement.lang = STATE.lang;
+        var bRu = document.getElementById("btnLangRu");
+        var bRo = document.getElementById("btnLangRo");
+        if (bRu) bRu.classList.toggle("active", STATE.lang === "ru");
+        if (bRo) bRo.classList.toggle("active", STATE.lang === "ro");
+
+        var setTxt = function (id, val) { var el = document.getElementById(id); if (el) el.textContent = val; };
+        var setPh = function (id, val) { var el = document.getElementById(id); if (el) el.placeholder = val; };
+
+        setTxt("uiHeaderTitle", t("headerTitle"));
+        setTxt("uiBadge30d", t("badgeDays", { d: STATE.maxDays }));
+        setTxt("btnOpenOrderModal", t("addOrderBtn"));
+        setTxt("btnOpenBotMain", t("botBtn", { bot: STATE.botUsername }));
+
+        var grpText = (STATE.lang === "ro") ? t("groupBtn") : t("groupBtn", { lbl: STATE.groupLabelRu });
+        var btnGrpMain = document.getElementById("btnOpenGroupMain");
+        if (btnGrpMain) {
+          btnGrpMain.href = STATE.groupUrl;
+          btnGrpMain.textContent = grpText;
+        }
+        var ftrGrp = document.getElementById("footerMainGroupLink");
+        if (ftrGrp) {
+          ftrGrp.href = STATE.groupUrl;
+          ftrGrp.textContent = grpText;
         }
 
-        const fullOrderText = rawName ? `${rawDesc}\n(Контакт: ${rawName})` : rawDesc;
-        const submitBtn = document.getElementById("btn-submit-web-order");
-        submitBtn.disabled = true;
+        setPh("searchInput", t("searchPh"));
+        setTxt("orderModalTitle", t("modalTitle"));
+        setTxt("lblOrderName", t("lblName"));
+        setPh("orderNameInput", t("phName"));
+        setTxt("lblOrderPhone", t("lblPhone"));
+        setPh("orderPhoneInput", t("phPhone"));
+        setTxt("lblOrderText", t("lblText"));
+        setPh("orderTextInput", t("phText"));
+        var subBtn = document.getElementById("btnSubmitOrder");
+        if (subBtn && !subBtn.disabled) subBtn.textContent = t("submitBtn");
+
+        var chips = document.querySelectorAll("#categoryChips .birja-chip");
+        for (var i = 0; i < chips.length; i++) {
+          var lbl = chips[i].getAttribute("data-" + STATE.lang);
+          if (lbl) chips[i].textContent = lbl;
+        }
+        if (STATE.orders.length > 0) renderOrdersFeed();
+      }
+
+      function applyFeedConfig(data) {
+        if (!data || !data.ok) return;
+        if (data.bot_username) STATE.botUsername = String(data.bot_username).replace(/^@/, "").trim() || "BirjaStroy_bot";
+        STATE.botUrl = data.bot_url || ("https://t.me/" + STATE.botUsername);
+        var btnBot = document.getElementById("btnOpenBotMain");
+        if (btnBot) btnBot.href = STATE.botUrl;
+
+        var rawGrpUrl = String(data.community_tg_url || "").trim();
+        if (!rawGrpUrl || rawGrpUrl.toLowerCase().indexOf("birjastroy_bot") >= 0 || rawGrpUrl.toLowerCase().indexOf(STATE.botUsername.toLowerCase()) >= 0) {
+          STATE.groupUrl = STROY373_GROUP_URL;
+        } else {
+          STATE.groupUrl = rawGrpUrl;
+        }
+        if (data.community_tg_group_label) STATE.groupLabelRu = String(data.community_tg_group_label).trim() || "Группа заказов @stroy373";
+        if (data.gateway_url && String(data.gateway_url).indexOf("https://script.google.com/macros/s/") === 0) {
+          STATE.gatewayUrl = String(data.gateway_url).trim();
+        }
+        if (Number(data.collapse_chars) >= 160) STATE.collapseChars = Number(data.collapse_chars);
+        if (Number(data.max_days) >= 1) STATE.maxDays = Number(data.max_days);
+        if (data.concept) {
+          var fc = document.getElementById("footerConceptText");
+          if (fc) fc.textContent = String(data.concept);
+        }
+
+        var ftrBar = document.getElementById("footerGroupsBar");
+        if (ftrBar) {
+          var pillsHtml = ["<a class='birja-group-pill' id='footerMainGroupLink' href='" + escapeHtmlSafe(STATE.groupUrl) + "' target='_blank' rel='noopener noreferrer'>✈️ " + escapeHtmlSafe(STATE.groupLabelRu) + "</a>"];
+          var seenUrls = {};
+          seenUrls[STATE.groupUrl.toLowerCase()] = true;
+          if (Array.isArray(data.groups)) {
+            data.groups.forEach(function (g) {
+              var addr = String((g && g.addr) || "").trim();
+              var gUrl = String((g && g.url) || "").trim();
+              if (!addr || !gUrl || EXCLUDED_SITE_GROUPS[addr.toLowerCase()] || seenUrls[gUrl.toLowerCase()]) return;
+              seenUrls[gUrl.toLowerCase()] = true;
+              pillsHtml.push("<a class='birja-group-pill' href='" + escapeHtmlSafe(gUrl) + "' target='_blank' rel='noopener noreferrer'>✈️ " + escapeHtmlSafe(addr) + "</a>");
+            });
+          }
+          if (data.community_viber_url && String(data.community_viber_url).indexOf("http") === 0 && String(data.community_viber_url) !== "https://invite.viber.com/") {
+            pillsHtml.push("<a class='birja-group-pill' href='" + escapeHtmlSafe(data.community_viber_url) + "' target='_blank' rel='noopener noreferrer'>💬 Viber</a>");
+          }
+          ftrBar.innerHTML = pillsHtml.join("");
+        }
+
+        STATE.orders = Array.isArray(data.orders) ? data.orders : [];
+        applyLanguageUi();
+        renderOrdersFeed();
+      }
+
+      function loadOrdersFeedWithFallback() {
+        var bust = "v=" + Math.floor(Date.now() / 45000);
+        fetch("./orders_feed.json?" + bust, { cache: "no-store" })
+          .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+          .then(function (data) { applyFeedConfig(data); })
+          .catch(function () {
+            var sep = STATE.gatewayUrl.indexOf("?") >= 0 ? "&" : "?";
+            fetch(STATE.gatewayUrl + sep + "action=public_orders_feed")
+              .then(function (r2) { return r2.json(); })
+              .then(function (data2) { applyFeedConfig(data2); })
+              .catch(function () {
+                var cnt = document.getElementById("ordersCounterText");
+                if (cnt) cnt.textContent = t("errNet");
+              });
+          });
+      }
+      // Конец HTML-Глава 2, функция №03 из 04 в этой главе | Уникальный номер: 203C
+
+      // HTML-Глава 2, функция №04 из 04 в этой главе | Уникальный номер: 204
+      function normalizeMoldovaPhoneInput(rawVal) {
+        var d = String(rawVal || "").replace(/\D/g, "");
+        if (d.indexOf("00373") === 0) d = d.slice(2);
+        if (d.length === 12 && d.indexOf("3730") === 0 && (d.charAt(4) === "6" || d.charAt(4) === "7")) d = "373" + d.slice(4);
+        else if (d.length === 9 && (d.indexOf("06") === 0 || d.indexOf("07") === 0)) d = "373" + d.slice(1);
+        else if (d.length === 8 && (d.charAt(0) === "6" || d.charAt(0) === "7")) d = "373" + d;
+        return /^373[67]\d{7}$/.test(d) ? d : "";
+      }
+
+      function initMobileVitrinaEvents() {
+        var inIframe = false;
+        try { inIframe = (window.self !== window.top); } catch (_eIf) { inIframe = true; }
+        if (inIframe) document.body.classList.add("in-iframe");
+
+        var searchEl = document.getElementById("searchInput");
+        var clearBtn = document.getElementById("btnClearSearch");
+        var moreBtn = document.getElementById("btnLoadMoreOrders");
+        var feedList = document.getElementById("ordersFeedList");
+        var modalBack = document.getElementById("orderModalBackdrop");
+        var modalCard = document.getElementById("orderModalCard");
+        var formEl = document.getElementById("newOrderForm");
+        var statusEl = document.getElementById("orderFormStatus");
+        var nameIn = document.getElementById("orderNameInput");
+        var phoneIn = document.getElementById("orderPhoneInput");
+        var textIn = document.getElementById("orderTextInput");
 
         try {
-          const reqPayload = {
-            action: "submit_web_order",
-            source: "web",
-            t611: 3,
-            t608: 1,
-            t612: 1,
-            phone: phone373,
-            t102: phone373,
-            name: rawName,
-            author: rawName,
-            client_name: rawName,
-            text: fullOrderText,
-            order_text: fullOrderText,
-            t603: fullOrderText,
-            honeypot: ""
-          };
+          if (nameIn && localStorage.getItem("birja_client_name")) nameIn.value = localStorage.getItem("birja_client_name");
+          if (phoneIn && localStorage.getItem("birja_client_phone")) phoneIn.value = localStorage.getItem("birja_client_phone");
+        } catch (_eSt) {}
 
-          const resp = await fetch(BIRJA_WEB_CONFIG.gatewayUrl, {
-            method: "POST",
-            headers: { "Content-Type": "text/plain;charset=utf-8" },
-            body: JSON.stringify(reqPayload),
-            redirect: "follow"
+        document.getElementById("btnLangRu").addEventListener("click", function () {
+          STATE.lang = "ru";
+          try { localStorage.setItem("birja_ui_lang", "ru"); } catch (_e) {}
+          applyLanguageUi();
+        });
+        document.getElementById("btnLangRo").addEventListener("click", function () {
+          STATE.lang = "ro";
+          try { localStorage.setItem("birja_ui_lang", "ro"); } catch (_e) {}
+          applyLanguageUi();
+        });
+
+        if (searchEl) {
+          searchEl.addEventListener("input", function () {
+            STATE.query = searchEl.value.trim();
+            STATE.shownLimit = PAGE_RENDER_STEP;
+            if (clearBtn) clearBtn.style.display = STATE.query ? "inline-flex" : "none";
+            renderOrdersFeed();
           });
-          const resJson = await resp.json();
+        }
+        if (clearBtn) {
+          clearBtn.addEventListener("click", function () {
+            searchEl.value = "";
+            STATE.query = "";
+            STATE.shownLimit = PAGE_RENDER_STEP;
+            clearBtn.style.display = "none";
+            renderOrdersFeed();
+          });
+        }
 
-          if (!resJson || resJson.ok === false) {
-            const errMsg = (resJson && (resJson.message || resJson.error)) || (isRo ? "Eroare la trimitere." : "Не удалось отправить заявку, попробуйте через минуту.");
-            showWebToast("⚠️ " + errMsg, true);
+        document.getElementById("categoryChips").addEventListener("click", function (ev) {
+          var btn = ev.target.closest(".birja-chip");
+          if (!btn) return;
+          var allChips = document.querySelectorAll("#categoryChips .birja-chip");
+          for (var i = 0; i < allChips.length; i++) allChips[i].classList.remove("active");
+          btn.classList.add("active");
+          STATE.activeCat = btn.getAttribute("data-cat") || "";
+          STATE.shownLimit = PAGE_RENDER_STEP;
+          renderOrdersFeed();
+        });
+
+        if (moreBtn) {
+          moreBtn.addEventListener("click", function () {
+            STATE.shownLimit += PAGE_RENDER_STEP;
+            renderOrdersFeed();
+          });
+        }
+
+        if (feedList) {
+          feedList.addEventListener("click", function (ev) {
+            var expBtn = ev.target.closest("[data-toggle-oid]");
+            if (expBtn) {
+              var oidT = expBtn.getAttribute("data-toggle-oid");
+              STATE.expandedIds[oidT] = !STATE.expandedIds[oidT];
+              renderOrdersFeed();
+              return;
+            }
+            var adLink = ev.target.closest("[data-ad-oid]");
+            if (adLink) {
+              trackAdvertiserClick(adLink.getAttribute("data-ad-oid"));
+            }
+          });
+        }
+
+        var openModalFn = function (ev) {
+          STATE.modalOpenedAt = Date.now();
+          if (statusEl) { statusEl.className = "birja-form-status"; statusEl.innerHTML = ""; }
+          if (modalCard) {
+            if (inIframe && window.innerHeight > 1050 && ev && typeof ev.clientY === "number") {
+              modalCard.style.marginTop = Math.max(8, Math.min(ev.clientY - 24, window.innerHeight - 480)) + "px";
+            } else {
+              modalCard.style.marginTop = "0px";
+            }
+          }
+          modalBack.classList.add("open");
+          modalBack.setAttribute("aria-hidden", "false");
+          modalBack.scrollTop = 0;
+          setTimeout(function () {
+            try { modalCard.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (_eS) {}
+            if (phoneIn && !phoneIn.value) phoneIn.focus();
+            else if (textIn) textIn.focus();
+          }, 60);
+        };
+
+        var closeModalFn = function () {
+          modalBack.classList.remove("open");
+          modalBack.setAttribute("aria-hidden", "true");
+        };
+
+        document.getElementById("btnOpenOrderModal").addEventListener("click", openModalFn);
+        document.getElementById("btnCloseOrderModal").addEventListener("click", closeModalFn);
+        modalBack.addEventListener("click", function (ev) { if (ev.target === modalBack) closeModalFn(); });
+
+        formEl.addEventListener("submit", function (ev) {
+          ev.preventDefault();
+          var cleanPh = normalizeMoldovaPhoneInput(phoneIn.value);
+          if (!cleanPh) {
+            statusEl.className = "birja-form-status err";
+            statusEl.textContent = t("errPhone");
+            phoneIn.focus();
+            return;
+          }
+          var txtVal = String(textIn.value || "").trim();
+          var letters = txtVal.match(/[A-Za-zА-Яа-яЁёĂăÂâÎîȘșŞşȚțŢţ]/g) || [];
+          if (letters.length < 6) {
+            statusEl.className = "birja-form-status err";
+            statusEl.textContent = t("errText");
+            textIn.focus();
             return;
           }
 
-          BIRJA_WEB_STATE.lastSubmitTs = Date.now();
-          formEl.reset();
+          var nameVal = String((nameIn && nameIn.value) || "").trim().slice(0, 48);
+          try {
+            localStorage.setItem("birja_client_phone", phoneIn.value.trim());
+            if (nameVal) localStorage.setItem("birja_client_name", nameVal);
+          } catch (_eSv) {}
 
-          const oid = Number(resJson.t601 || resJson.oid || resJson.order_id || 0);
-          const claimSig = String(resJson.claim_code || resJson.claim_sig || "").trim().toLowerCase();
-          let claimHref = String(resJson.claim_url || resJson.bot_claim_url || "").trim();
-          if (!claimHref) {
-            claimHref = (oid > 0 && claimSig)
-              ? `https://t.me/${BIRJA_WEB_CONFIG.botUsername}?start=claim_${oid}_${claimSig}`
-              : BIRJA_WEB_CONFIG.botUrl;
-          }
+          var subBtn = document.getElementById("btnSubmitOrder");
+          subBtn.disabled = true;
+          subBtn.textContent = t("sendingBtn");
+          statusEl.className = "birja-form-status";
+          statusEl.textContent = "";
 
-          document.getElementById("link-claim-order-tg").href = claimHref;
-          formEl.style.display = "none";
-          succBox.style.display = "block";
-        } catch (_netErr) {
-          showWebToast(
-            isRo
-              ? "⚠️ Eroare de rețea. Puteți trimite comanda direct în Telegram-bot!"
-              : "⚠️ Сбой сети браузера. Вы можете подать заказ за 10 секунд прямо в нашем Telegram-боте!",
-            true
-          );
-        } finally {
-          submitBtn.disabled = false;
-        }
-      });
-    }
-    // Конец HTML-Глава 1, функция №04 из 04 в этой главе | Уникальный номер: 104C
+          var payloadStr = JSON.stringify({
+            action: "submit_web_order",
+            name: nameVal,
+            phone: cleanPh,
+            text: txtVal,
+            hp: String((document.getElementById("orderHpInput") || {}).value || ""),
+            elapsed_ms: Math.max(1200, Date.now() - (STATE.modalOpenedAt || (Date.now() - 5000)))
+          });
 
+          var sendReq = function (attemptNum) {
+            fetch(STATE.gatewayUrl, {
+              method: "POST",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: payloadStr
+            })
+              .then(function (r) { return r.json(); })
+              .then(function (res) {
+                if (res && res.lock_busy && attemptNum < 1) {
+                  setTimeout(function () { sendReq(attemptNum + 1); }, 2000);
+                  return;
+                }
+                subBtn.disabled = false;
+                subBtn.textContent = t("submitBtn");
+                if (res && res.ok) {
+                  var oidSaved = res.t601 || "";
+                  textIn.value = "";
+                  statusEl.className = "birja-form-status";
+                  var claimHtml = res.claim_url
+                    ? ("<a class='btn-claim-tg' href='" + escapeHtmlSafe(res.claim_url) + "' target='_blank' rel='noopener noreferrer'>" + escapeHtmlSafe(t("claimBtn", { id: oidSaved })) + "</a>")
+                    : "";
+                  statusEl.innerHTML = escapeHtmlSafe(t("okSaved", { id: oidSaved })) + claimHtml;
+                } else {
+                  statusEl.className = "birja-form-status err";
+                  statusEl.textContent = String((res && res.error) || t("errNet"));
+                }
+              })
+              .catch(function () {
+                subBtn.disabled = false;
+                subBtn.textContent = t("submitBtn");
+                statusEl.className = "birja-form-status err";
+                statusEl.textContent = t("errNet");
+              });
+          };
+          sendReq(0);
+        });
 
-
-
-
-// ==============================================================================
-    // HTML-ГЛАВА 2 | РЕНДЕР КАРТОЧЕК, ПОДПИСКА ?START=SUB_B64_, ВАЛИДАТОР 373 И ПЕРЕКЛЮЧАТЕЛЬ RU/RO
-    // Концепция проекта: Участники, строители и заказчики — самые лучшие!
-    // ==============================================================================
-
-    const BIRJA_I18N = {
-      ru: {
-        brandTitle: "Строительная Биржа Молдовы",
-        brandSub: "Участники, строители и заказчики — самые лучшие!",
-        btnPostTop: "Разместить заказ бесплатно",
-        btnPostBottom: "Разместить заказ",
-        pillBot: "Telegram-бот Биржи",
-        pillTgGroup: "Группа заказов @stroy373",
-        pillViber: "Сообщество Viber",
-        searchPlaceholder: "Плитка, сантехник, крыша, бетон, teracotă, instalator...",
-        chipAll: "Все заказы",
-        chipAbove: "🔥 Выше рынка",
-        chipFinish: "Отделка / Малярка",
-        chipTile: "Плитка / Брусчатка",
-        chipPlumb: "Сантехника",
-        chipElec: "Электрика",
-        chipConc: "Бетон / Фундамент",
-        chipBrick: "Кладка / Котелец",
-        chipRoof: "Крыша / Фасад",
-        chipGips: "Гипсокартон",
-        chipWeld: "Сварка / Забор",
-        chipLabor: "Разнорабочие / Демонтаж",
-        chkPhone: "📲 Только с прямым номером",
-        chkAbove: "🔥 Только выше рынка",
-        subDefault: "Получать новые заказы в Telegram",
-        subWordTpl: "Подписаться в Telegram на «{word}»",
-        loadMoreTpl: "➡️ Показать ещё заказы (осталось {rem})",
-        emptyFiltered: "🔍 По выбранному фильтру пока нет активных заказов. Попробуйте сбросить фильтр или подпишитесь на уведомления в боте.",
-        liveStatTpl: "Активных заказов: {total} • Обновлено: {time}",
-        demandFree: "🟢 Свободно — будьте первым!",
-        demandOpenTpl: "👀 Контакты открыли: {n} чел.",
-        demandHotTpl: "🔥 Высокий спрос: {n} чел.",
-        modeDirectPhone: "📲 Прямой тел.",
-        modeViberChat: "💬 Чат Viber",
-        advBadge: "📢 Партнёр Биржи",
-        photosTpl: "📸 {n} фото",
-        aiEvalPrefix: "💡 Оценка Биржи: ",
-        btnContactTg: "📞 Позвонить / Контакты",
-        btnCallOpenTpl: "📞 Позвонить +{ph}",
-        chatHintNoPhone: "💬 Связь в чате через бота",
-        footerConcept: "Строительная Биржа Молдовы • Участники, строители и заказчики — самые лучшие!",
-        footerVer: "Витрина активных заказов за 30 дней • Автообновление каждые 2 мин",
-        modalTitle: "➕ Разместить строительный заказ",
-        modalLead: "Размещение бесплатное. ИИ-сметчик проверит заказ, добавит рыночный ориентир в леях и разошлёт его свободным мастерам.",
-        lblDesc: "1. Что нужно сделать, район и бюджет *",
-        phDesc: "Например: Нужно положить плитку в ванной 22 м², Кишинёв (Ботаника), приступить можно в понедельник, бюджет договорной...",
-        lblPhone: "2. Ваш мобильный номер (Молдова) *",
-        hintPhone: "Номер скрыт от спам-ботов на витрине и открывается только зарегистрированным мастерам Биржи.",
-        lblName: "3. Ваше имя (по желанию)",
-        phName: "Например: Александр",
-        btnSubmit: "✅ Опубликовать заказ бесплатно",
-        succTitle: "Заказ принят и передан на публикацию!",
-        succDesc: "После быстрой проверки ИИ-сметчиком заявка появится на витрине, в строительных группах и у подходящих мастеров.",
-        btnClaimTg: "✈️ Управлять заказом / Закрыть в 1 клик в Telegram",
-        btnBackVitrina: "Вернуться к витрине заказов"
-      },
-      ro: {
-        brandTitle: "Bursa Construcțiilor din Moldova",
-        brandSub: "Participanții, meșterii și clienții sunt cei mai buni!",
-        btnPostTop: "Adaugă comandă gratuit",
-        btnPostBottom: "Adaugă comandă",
-        pillBot: "Telegram-bot Bursă",
-        pillTgGroup: "Grup comenzi @stroy373",
-        pillViber: "Comunitatea Viber",
-        searchPlaceholder: "Teracotă, instalator, acoperiș, beton, плитка, сантехник...",
-        chipAll: "Toate comenzile",
-        chipAbove: "🔥 Peste piață",
-        chipFinish: "Finisaje / Zugrăveli",
-        chipTile: "Gresie / Pavaj",
-        chipPlumb: "Instalații sanitare",
-        chipElec: "Electricitate",
-        chipConc: "Beton / Fundație",
-        chipBrick: "Zidărie / Cotileț",
-        chipRoof: "Acoperiș / Fațadă",
-        chipGips: "Gips-carton",
-        chipWeld: "Sudură / Gard",
-        chipLabor: "Muncitori / Demolare",
-        chkPhone: "📲 Doar cu număr direct",
-        chkAbove: "🔥 Doar peste piață",
-        subDefault: "Primește comenzi noi în Telegram",
-        subWordTpl: "Abonează-te în Telegram la «{word}»",
-        loadMoreTpl: "➡️ Arată mai multe comenzi (încă {rem})",
-        emptyFiltered: "🔍 Nu s-au găsit comenzi active după acest filtru. Resetați căutarea sau abonați-vă la notificări în bot.",
-        liveStatTpl: "Comenzi active: {total} • Actualizat: {time}",
-        demandFree: "🟢 Liber — fiți primul!",
-        demandOpenTpl: "👀 Contacte deschise: {n}",
-        demandHotTpl: "🔥 Cerere mare: {n}",
-        modeDirectPhone: "📲 Tel. direct",
-        modeViberChat: "💬 Chat Viber",
-        advBadge: "📢 Partener Bursă",
-        photosTpl: "📸 {n} foto",
-        aiEvalPrefix: "💡 Estimare Bursă: ",
-        btnContactTg: "📞 Sună / Contacte",
-        btnCallOpenTpl: "📞 Sună +{ph}",
-        chatHintNoPhone: "💬 Contact în chat prin bot",
-        footerConcept: "Bursa Construcțiilor din Moldova • Participanții, meșterii și clienții sunt cei mai buni!",
-        footerVer: "Comenzi active din ultimele 30 zile • Actualizare automată la 2 min",
-        modalTitle: "➕ Plasează o comandă de construcții",
-        modalLead: "Publicarea este gratuită. AI-ul Bursei verifică anunțul, adaugă orientarea de preț în lei și îl trimite meșterilor liberi.",
-        lblDesc: "1. Ce trebuie de făcut, sectorul și bugetul *",
-        phDesc: "Exemplu: Trebuie de pus teracotă în baie 22 m², Chișinău (Botanica), începere luni, buget negociabil...",
-        lblPhone: "2. Numărul dvs. mobil (Moldova) *",
-        hintPhone: "Numărul este protejat contra spam-ului și este vizibil doar meșterilor înregistrați pe Bursă.",
-        lblName: "3. Numele dvs. (opțional)",
-        phName: "Exemplu: Alexandru",
-        btnSubmit: "✅ Publică comanda gratuit",
-        succTitle: "Comanda a fost recepționată!",
-        succDesc: "După verificarea rapidă AI, comanda va apărea pe site, în grupurile de construcții și la meșterii potriviți.",
-        btnClaimTg: "✈️ Gestionează / Închide comanda în 1 click în Telegram",
-        btnBackVitrina: "Înapoi la lista de comenzi"
-      }
-    };
-
- function escapeHtmlSafe(val) {
-      return String(val === undefined || val === null ? "" : val)
-        .replace(/&/g, "\x26amp;")
-        .replace(/</g, "\x26lt;")
-        .replace(/>/g, "\x26gt;")
-        .replace(/"/g, "\x26quot;")
-        .replace(/'/g, "\x26#39;");
-    }
-
-    function showWebToast(msgText, isError) {
-      const toast = document.getElementById("web-toast");
-      if (!toast) return;
-      toast.textContent = String(msgText || "");
-      toast.classList.toggle("error", Boolean(isError));
-      toast.style.display = "block";
-      clearTimeout(window.__birjaToastTimer);
-      window.__birjaToastTimer = setTimeout(function () {
-        toast.style.display = "none";
-      }, 4200);
-    }
-
-    function _formatWebOrderDate(rawDt) {
-      const s = String(rawDt || "").trim();
-      const m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/);
-      if (!m) return s || (BIRJA_WEB_STATE.lang === "ro" ? "Azi" : "Сегодня");
-      const hhmm = m[4] && m[5] ? `${m[4]}:${m[5]}` : "";
-      return hhmm ? `${m[3]}.${m[2]}.${m[1]}, ${hhmm}` : `${m[3]}.${m[2]}.${m[1]}`;
-    }
-
-    function _encodeUtf8ToUrlSafeB64(rawWord) {
-      try {
-        const bytes = new TextEncoder().encode(String(rawWord || "").trim());
-        let bin = "";
-        for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
-        return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-      } catch (_e) {
-        return "";
-      }
-    }
-
-    // HTML-Глава 2, функция №01 из 04 в этой главе | Уникальный номер: 201
-    function renderOrdersGridAndPagination(resetPage) {
-      /* Отрисовывает карточки отфильтрованных заказов с индикатором спроса, пометкой «🔥 ВЫШЕ РЫНКА»,
-         блоком «💡 Оценка Биржи», открытым телефоном для рекламодателей 📢 и переходом в @BirjaStroy_bot?start=ord_<id>.
-         Участники, строители и заказчики — самые лучшие! */
-      const dict = BIRJA_I18N[BIRJA_WEB_STATE.lang] || BIRJA_I18N.ru;
-      if (resetPage) {
-        BIRJA_WEB_STATE.shownCount = BIRJA_WEB_CONFIG.pageSize;
+        applyLanguageUi();
+        loadOrdersFeedWithFallback();
       }
 
-      BIRJA_WEB_STATE.filtered = filterOrdersBilingualRuRo(
-        BIRJA_WEB_STATE.orders,
-        BIRJA_WEB_STATE.searchQuery,
-        BIRJA_WEB_STATE.activeCategory,
-        BIRJA_WEB_STATE.onlyAboveMarket,
-        BIRJA_WEB_STATE.onlyDirectPhone
-      );
-
-      const liveStatEl = document.getElementById("ui-live-stat");
-      if (liveStatEl) {
-        const updShort = BIRJA_WEB_STATE.updatedAt ? _formatWebOrderDate(BIRJA_WEB_STATE.updatedAt) : "online";
-        liveStatEl.textContent = dict.liveStatTpl
-          .replace("{total}", String(BIRJA_WEB_STATE.orders.length))
-          .replace("{time}", updShort);
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initMobileVitrinaEvents);
+      } else {
+        initMobileVitrinaEvents();
       }
-
-      const grid = document.getElementById("orders-grid");
-      const moreBtn = document.getElementById("btn-load-more");
-      if (!grid) return;
-
-      const totalFiltered = BIRJA_WEB_STATE.filtered.length;
-      if (totalFiltered === 0) {
-        grid.innerHTML = `<div class="empty-box">${escapeHtmlSafe(dict.emptyFiltered)}</div>`;
-        if (moreBtn) moreBtn.style.display = "none";
-        return;
-      }
-
-      const visibleSlice = BIRJA_WEB_STATE.filtered.slice(0, BIRJA_WEB_STATE.shownCount);
-      const cardsHtml = [];
-
-      for (let i = 0; i < visibleSlice.length; i++) {
-        const item = visibleSlice[i];
-        const oid = Number(item.id || 0);
-        const isAdv = Boolean(item.is_advertiser);
-        const views = Math.max(0, Number(item.views || 0));
-        const hasPhone = Boolean(item.has_phone || item.open_phone);
-        const photosCnt = Math.max(0, Number(item.photos_count || 0));
-
-        let demandClass = "";
-        let demandTxt = "";
-        if (views <= 0) {
-          demandClass = "demand-free";
-          demandTxt = dict.demandFree;
-        } else if (views <= 3) {
-          demandTxt = dict.demandOpenTpl.replace("{n}", String(views));
-        } else {
-          demandClass = "demand-hot";
-          demandTxt = dict.demandHotTpl.replace("{n}", String(views));
-        }
-
-        const dtLabel = _formatWebOrderDate(item.dt);
-        const contactModeTxt = hasPhone ? dict.modeDirectPhone : dict.modeViberChat;
-
-        let badgesHtml = `<span class="meta-badge">📅 ${escapeHtmlSafe(dtLabel)}</span>`;
-        badgesHtml += `<span class="meta-badge ${demandClass}">${escapeHtmlSafe(demandTxt)}</span>`;
-        badgesHtml += `<span class="meta-badge">${escapeHtmlSafe(contactModeTxt)}</span>`;
-        if (photosCnt > 0) {
-          badgesHtml += `<span class="meta-badge">${escapeHtmlSafe(dict.photosTpl.replace("{n}", String(photosCnt)))}</span>`;
-        }
-        if (isAdv) {
-          badgesHtml += `<span class="meta-badge adv-badge">${escapeHtmlSafe(dict.advBadge)}</span>`;
-        }
-
-        const aboveHtml = item.above_market
-          ? `<div class="above-market-pill">${escapeHtmlSafe(item.above_market)}</div>`
-          : "";
-
-        const rawBody = String(item.text || "").trim();
-        const nlIdx = rawBody.indexOf("\n");
-        const firstLine = (nlIdx !== -1 ? rawBody.slice(0, nlIdx) : rawBody).trim();
-        const restLines = nlIdx !== -1 ? rawBody.slice(nlIdx + 1).trim() : "";
-        const leadIcon = isAdv ? "📢 " : "📌 ";
-
-        let bodyFormatted = "";
-        if (firstLine.length <= 85) {
-          bodyFormatted = `<span class="card-body-lead">${leadIcon}${escapeHtmlSafe(firstLine)}</span>`
-            + (restLines ? "\n" + escapeHtmlSafe(restLines) : "");
-        } else {
-          const cutPos = firstLine.lastIndexOf(" ", 78) > 18 ? firstLine.lastIndexOf(" ", 78) : 76;
-          bodyFormatted = `<span class="card-body-lead">${leadIcon}${escapeHtmlSafe(firstLine.slice(0, cutPos))}</span>`
-            + escapeHtmlSafe(firstLine.slice(cutPos))
-            + (restLines ? "\n" + escapeHtmlSafe(restLines) : "");
-        }
-
-        const viberHtml = item.viber_note
-          ? `<div class="card-viber-note">(${escapeHtmlSafe(item.viber_note)})</div>`
-          : "";
-
-        const evalHtml = (!isAdv && item.eval)
-          ? `<div class="card-ai-eval"><i>${escapeHtmlSafe(dict.aiEvalPrefix + item.eval)}</i></div>`
-          : "";
-
-        const openDigits = String(item.open_phone || "").replace(/\D/g, "");
-        const botDeepUrl = String(item.bot_url || `${BIRJA_WEB_CONFIG.botUrl}?start=ord_${oid}`);
-        const leftHint = item.phone_preview
-          ? `<span class="phone-mask-hint">${escapeHtmlSafe(item.phone_preview)}</span>`
-          : `<span class="form-hint" style="margin:0;">${escapeHtmlSafe(dict.chatHintNoPhone)}</span>`;
-
-        let actionBtnHtml = "";
-        if (isAdv && openDigits.length >= 8) {
-          const btnCallTxt = dict.btnCallOpenTpl.replace("{ph}", openDigits);
-          actionBtnHtml = `<a class="btn-contact-tg btn-call-open" href="tel:+${escapeHtmlSafe(openDigits)}">${escapeHtmlSafe(btnCallTxt)}</a>`;
-        } else {
-          actionBtnHtml = `<a class="btn-contact-tg" href="${escapeHtmlSafe(botDeepUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtmlSafe(dict.btnContactTg)}</a>`;
-        }
-
-        const cardCls = ["order-card"];
-        if (isAdv) cardCls.push("advertiser-card");
-        else if (item.above_market) cardCls.push("above-market");
-
-        cardsHtml.push(
-          `<article class="${cardCls.join(" ")}" data-oid="${oid}">` +
-            `<div class="card-meta-top">${badgesHtml}</div>` +
-            aboveHtml +
-            `<div class="card-body-text">${bodyFormatted}</div>` +
-            viberHtml +
-            evalHtml +
-            `<div class="card-actions-row">${leftHint}${actionBtnHtml}</div>` +
-          `</article>`
-        );
-      }
-
-      grid.innerHTML = cardsHtml.join("");
-
-      if (moreBtn) {
-        const rem = totalFiltered - visibleSlice.length;
-        if (rem > 0) {
-          moreBtn.style.display = "block";
-          moreBtn.textContent = dict.loadMoreTpl.replace("{rem}", String(rem));
-        } else {
-          moreBtn.style.display = "none";
-        }
-      }
-    }
-    // Конец HTML-Глава 2, функция №01 из 04 в этой главе | Уникальный номер: 201C
-
-    // HTML-Глава 2, функция №02 из 04 в этой главе | Уникальный номер: 202
-    function updateSubscribeBarUI() {
-      /* Формирует персональную ссылку подписки https://t.me/BirjaStroy_bot?start=sub_b64_<ключ>,
-         чтобы строитель в 1 нажатие добавил поисковое слово или рубрику в «Мои слова» (t117) в Telegram-боте.
-         Участники, строители и заказчики — самые лучшие! */
-      const dict = BIRJA_I18N[BIRJA_WEB_STATE.lang] || BIRJA_I18N.ru;
-      const subLink = document.getElementById("link-sub-keyword");
-      const subText = document.getElementById("ui-sub-keyword-text");
-      if (!subLink || !subText) return;
-
-      let targetWord = String(BIRJA_WEB_STATE.searchQuery || "").trim();
-      if (!targetWord && BIRJA_WEB_STATE.activeCategory && BIRJA_WEB_STATE.activeCategory !== "all" && BIRJA_WEB_STATE.activeCategory !== "above") {
-        targetWord = BIRJA_WEB_STATE.activeCategory;
-      }
-      targetWord = targetWord.replace(/[^\w\sа-яА-ЯёЁăâîșşțţĂÂÎȘŞȚŢ-]/g, " ").replace(/\s+/g, " ").trim().slice(0, 18).trim();
-
-      if (!targetWord) {
-        subLink.href = BIRJA_WEB_CONFIG.botUrl;
-        subText.textContent = dict.subDefault;
-        return;
-      }
-
-      const b64 = _encodeUtf8ToUrlSafeB64(targetWord);
-      const startParam = b64 ? `sub_b64_${b64}` : "";
-      subLink.href = (startParam && startParam.length <= 62)
-        ? `${BIRJA_WEB_CONFIG.botUrl}?start=${startParam}`
-        : BIRJA_WEB_CONFIG.botUrl;
-      subText.textContent = dict.subWordTpl.replace("{word}", targetWord);
-    }
-    // Конец HTML-Глава 2, функция №02 из 04 в этой главе | Уникальный номер: 202C
-
-    // HTML-Глава 2, функция №03 из 04 в этой главе | Уникальный номер: 203
-    function normalizeMoldovaPhoneWeb(rawPhone) {
-      /* Нормализует молдавский мобильный номер (06.., 07.., +373.., 00373.., 37306..) в формат 373XXXXXXXX
-         перед отправкой веб-заказа на шлюз /exec.
-         Участники, строители и заказчики — самые лучшие! */
-      const s = String(rawPhone || "").trim();
-      if (!s) return "";
-      let digits = s.replace(/\D/g, "");
-      if (digits.indexOf("00373") === 0) digits = digits.slice(2);
-      if (digits.length === 12 && digits.indexOf("3730") === 0 && (digits[4] === "6" || digits[4] === "7")) {
-        return "373" + digits.slice(4);
-      }
-      if (digits.length === 9 && (digits.indexOf("06") === 0 || digits.indexOf("07") === 0)) {
-        return "373" + digits.slice(1);
-      }
-      if (digits.length === 8 && (digits[0] === "6" || digits[0] === "7")) {
-        return "373" + digits;
-      }
-      if (digits.length === 11 && digits.indexOf("373") === 0 && (digits[3] === "6" || digits[3] === "7")) {
-        return digits;
-      }
-      return "";
-    }
-
-    function checkWebOrderClientStopWords(rawDesc) {
-      const norm = _normWebText(rawDesc);
-      if (!norm) return "";
-      const hardStops = [
-        "ищу работу", "ищю работу", "ишю работу", "ищем работу", "сижу без работы",
-        "caut de lucru", "caut lucru", "cautam de lucru", "baieti liberi", "echipa libera",
-        "продам", "продаю", "vand", "vind", "chirie scule", "работа в ес", "lucru in ue",
-        "казино", "1xbet", "крипта", "интим", "эскорт", "пробив данных"
-      ];
-      for (let i = 0; i < hardStops.length; i++) {
-        if (norm.indexOf(hardStops[i]) !== -1) return hardStops[i];
-      }
-      const vacMarkers = ["требуются", "требуется", "нужен", "нужны", "ищу мастера", "ищу бригаду", "cauta", "angajam", "trebuie", "avem nevoie"];
-      const hasVac = vacMarkers.some(function (m) { return norm.indexOf(m) !== -1; });
-      if (!hasVac) {
-        const softServiceStops = ["выполняем ремонт", "оказываем услуги", "предлагаем услуги", "oferim servicii", "prestam servicii", "executam lucrari"];
-        for (let j = 0; j < softServiceStops.length; j++) {
-          if (norm.indexOf(softServiceStops[j]) !== -1) return softServiceStops[j];
-        }
-      }
-      return "";
-    }
-    // Конец HTML-Глава 2, функция №03 из 04 в этой главе | Уникальный номер: 203C
-
-    // HTML-Глава 2, функция №04 из 04 в этой главе | Уникальный номер: 204
-    function switchInterfaceLanguage(langCode, isInit) {
-      /* Переключает все надписи витрины, чипы категорий и поля формы подачи заказа между RU и RO
-         с сохранением выбранного языка в localStorage и мгновенной перерисовкой карточек.
-         Участники, строители и заказчики — самые лучшие! */
-      const targetLang = langCode === "ro" ? "ro" : "ru";
-      BIRJA_WEB_STATE.lang = targetLang;
-      document.documentElement.lang = targetLang;
-      _safeStorageSet("birja_web_lang", targetLang);
-
-      const btnRu = document.getElementById("btn-lang-ru");
-      const btnRo = document.getElementById("btn-lang-ro");
-      if (btnRu) btnRu.classList.toggle("active", targetLang === "ru");
-      if (btnRo) btnRo.classList.toggle("active", targetLang === "ro");
-
-      const d = BIRJA_I18N[targetLang];
-      const textBindings = {
-        "ui-brand-title": d.brandTitle,
-        "ui-brand-sub": d.brandSub,
-        "ui-btn-post-top": d.btnPostTop,
-        "ui-btn-post-bottom": d.btnPostBottom,
-        "ui-pill-bot": d.pillBot,
-        "ui-pill-tggroup": d.pillTgGroup,
-        "ui-pill-viber": d.pillViber,
-        "chip-all": d.chipAll,
-        "chip-above": d.chipAbove,
-        "chip-finish": d.chipFinish,
-        "chip-tile": d.chipTile,
-        "chip-plumb": d.chipPlumb,
-        "chip-elec": d.chipElec,
-        "chip-conc": d.chipConc,
-        "chip-brick": d.chipBrick,
-        "chip-roof": d.chipRoof,
-        "chip-gips": d.chipGips,
-        "chip-weld": d.chipWeld,
-        "chip-labor": d.chipLabor,
-        "ui-chk-phone": d.chkPhone,
-        "ui-chk-above": d.chkAbove,
-        "ui-footer-concept": d.footerConcept,
-        "ui-footer-ver": d.footerVer,
-        "ui-modal-title": d.modalTitle,
-        "ui-modal-lead": d.modalLead,
-        "ui-lbl-desc": d.lblDesc,
-        "ui-lbl-phone": d.lblPhone,
-        "ui-hint-phone": d.hintPhone,
-        "ui-lbl-name": d.lblName,
-        "btn-submit-web-order": d.btnSubmit,
-        "ui-succ-title": d.succTitle,
-        "ui-succ-desc": d.succDesc,
-        "link-claim-order-tg": d.btnClaimTg,
-        "btn-done-modal": d.btnBackVitrina
-      };
-
-      for (const id in textBindings) {
-        const el = document.getElementById(id);
-        if (el) el.textContent = textBindings[id];
-      }
-
-      const searchInp = document.getElementById("search-orders-input");
-      if (searchInp) searchInp.placeholder = d.searchPlaceholder;
-      const descInp = document.getElementById("web-order-text");
-      if (descInp) descInp.placeholder = d.phDesc;
-      const nameInp = document.getElementById("web-order-name");
-      if (nameInp) nameInp.placeholder = d.phName;
-
-      if (!isInit) {
-        updateSubscribeBarUI();
-        renderOrdersGridAndPagination(false);
-      }
-    }
-
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", initBirjaWebVitrina);
-    } else {
-      initBirjaWebVitrina();
-    }
+    })();
     // Конец HTML-Глава 2, функция №04 из 04 в этой главе | Уникальный номер: 204C
   </script>
 </body>
 </html>
-
-
-
-
-
-
-
