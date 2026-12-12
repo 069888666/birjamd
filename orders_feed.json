@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updated_at": "2026-12-12 15:34:22",
+  "updated_at": "2026-12-12 16:21:25",
   "version": "v8.1-birja-mobile-search",
   "concept": "Участники, строители и заказчики — самые лучшие!",
   "bot_username": "BirjaStroy_bot",
@@ -24,6 +24,25 @@
   ],
   "total": 400,
   "orders": [
+    {
+      "id": 26192099,
+      "dt": "2026-12-12 16:20:51",
+      "title": "Buna seara Avem nevoie de Santehnic botanica",
+      "text": "Buna seara Avem nevoie de Santehnic botanica",
+      "eval": "Объём работ не указан. По Кишинёву минимальный выезд сантехника стоит от 400–500 лей, монтаж одной точки — 450–700 лей, либо 1000–1500 лей за рабочий день мастера.",
+      "above_market": "",
+      "viber_note": "",
+      "views": 0,
+      "has_phone": true,
+      "phone_preview": "+373 68 *** *32",
+      "open_phone": "",
+      "tel_url": "",
+      "viber_url": "",
+      "whatsapp_url": "",
+      "is_advertiser": false,
+      "photos_count": 0,
+      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_26192099"
+    },
     {
       "id": 10795163,
       "dt": "2026-12-12 14:15:36",
@@ -7604,25 +7623,6 @@
       "is_advertiser": false,
       "photos_count": 0,
       "bot_url": "https://t.me/BirjaStroy_bot?start=ord_52686099"
-    },
-    {
-      "id": 48603608,
-      "dt": "2026-11-28 10:31:16",
-      "title": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m",
-      "text": "Am nevoie la tencuială o echipă două lucru e la Cimișlia metraj de 2000 m",
-      "eval": "Крупный объём штукатурных работ (2000 м²) в Чимишлии, однако расценка в объявлении не указана. Справедливая рыночная цена за работу на таком объёме составляет около 110–170 лей/м² (в зависимости от машинного или ручного способа), также на выезде важно уточнить условия проживания и компенсацию транспорта.",
-      "above_market": "",
-      "viber_note": "Viber: Ivan, 10:31, Лучшие Строители КИШИНЕВА",
-      "views": 0,
-      "has_phone": false,
-      "phone_preview": "",
-      "open_phone": "",
-      "tel_url": "",
-      "viber_url": "",
-      "whatsapp_url": "",
-      "is_advertiser": false,
-      "photos_count": 0,
-      "bot_url": "https://t.me/BirjaStroy_bot?start=ord_48603608"
     }
   ]
 }
